@@ -1,0 +1,2540 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 6: A Visit to a School - Masterclass (English 7 Global Success)</title>
+<style>
+:root {
+  --primary: #1E40AF;
+  --primary-l: #EFF6FF;
+  --primary-dark: #1E3A8A;
+  --secondary: #D97706;
+  --secondary-l: #FEF3C7;
+  --blue: #2563EB;
+  --blue-l: #DBEAFE;
+  --green: #059669;
+  --green-l: #D1FAE5;
+  --amber: #F59E0B;
+  --amber-l: #FEF3C7;
+  --red: #EF4444;
+  --red-l: #FEE2E2;
+  --purple: #7C3AED;
+  --purple-l: #EDE9FE;
+  --teal: #0D9488;
+  --teal-l: #CCFBF1;
+  --gray: #4B5563;
+  --gray-l: #F3F4F6;
+  --bg: #F8FAFC;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { overflow-x: hidden; max-width: 100vw; }
+body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: #1E293B; line-height: 1.5; overflow-x: hidden; }
+.app { max-width: 960px; margin: 0 auto; background: #fff; min-height: 100vh; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.08); overflow-x: hidden; }
+
+/* HEADER */
+.hdr { background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 50%, #2563EB 100%); color: #fff; padding: 24px 20px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 3px 10px rgba(30,58,138,0.3); }
+.hdr h1 { font-size: 1.65rem; margin-bottom: 4px; font-weight: 800; letter-spacing: -0.02em; }
+.hdr p { font-size: 0.92rem; opacity: 0.95; }
+
+/* NAVIGATION */
+.nav { display: flex; overflow-x: auto; background: var(--primary-l); padding: 8px 10px; gap: 6px; border-bottom: 1px solid #BFDBFE; scrollbar-width: thin; }
+.nb { padding: 8px 14px; border: none; background: none; font-weight: 700; color: var(--primary); cursor: pointer; border-radius: 20px; white-space: nowrap; transition: all .2s; font-size: .88rem; }
+.nb.on, .nb:hover { background: var(--primary); color: #fff; box-shadow: 0 2px 4px rgba(30,64,175,.3); }
+
+/* MAIN CONTENT */
+.main { padding: 22px; }
+.sec { display: none; animation: fadeUp .3s ease-out; }
+.sec.on { display: block; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* CARDS & COMPONENTS */
+.card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 22px; margin-bottom: 22px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); overflow-x: hidden; }
+.sh { margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--gray-l); }
+.sh h2 { color: var(--primary); font-size: 1.3rem; display: flex; align-items: center; gap: 8px; font-weight: 800; }
+.sh p { font-size: .88rem; color: var(--gray); margin-top: 4px; }
+
+.btn { padding: 8px 16px; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: all .2s; display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; user-select: none; }
+.btn-p { background: var(--primary); color: #fff; } .btn-p:hover { background: var(--primary-dark); }
+.btn-b { background: var(--blue); color: #fff; } .btn-b:hover { background: #1D4ED8; }
+.btn-g { background: var(--green); color: #fff; } .btn-g:hover { background: #047857; }
+.btn-o { background: #fff; border: 1px solid #CBD5E1; color: var(--gray); } .btn-o:hover { background: var(--gray-l); }
+
+/* SUB-TABS */
+.tabs { display: flex; gap: 8px; border-bottom: 2px solid var(--gray-l); margin-bottom: 18px; overflow-x: auto; }
+.tb { padding: 8px 14px; border: none; background: none; font-weight: 700; color: var(--gray); cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; font-size: .9rem; }
+.tb.on { color: var(--primary); border-bottom-color: var(--primary); }
+.tpan { display: none; }
+.tpan.on { display: block; animation: fadeUp .3s; }
+
+/* ALERTS & BADGES */
+.al { padding: 12px 16px; border-radius: 10px; font-size: .88rem; line-height: 1.5; margin-bottom: 15px; }
+.al-i { background: var(--primary-l); border: 1px solid #BFDBFE; color: #1E3A8A; }
+.al-v { background: var(--amber-l); border: 1px solid #FDE68A; color: #92400E; }
+.al-j { background: var(--green-l); border: 1px solid #A7F3D0; color: #065F46; }
+.al-d { background: var(--purple-l); border: 1px solid #DDD6FE; color: #5B21B6; }
+
+/* PRE-VOCAB CONTEXT DISCOVERY STYLES */
+.pv-wrapper { background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%); border: 1.5px solid #BFDBFE; border-radius: 14px; padding: 22px; box-shadow: 0 3px 8px rgba(30,64,175,0.06); }
+.pv-progress-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.pv-progress-bar-bg { background: #E2E8F0; border-radius: 10px; height: 10px; overflow: hidden; margin-bottom: 18px; }
+.pv-progress-bar { background: linear-gradient(90deg, #1E40AF, #3B82F6); height: 100%; width: 0%; transition: width .3s ease; }
+.pv-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.03); }
+.pv-word-hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+.pv-word { font-size: 1.45rem; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 10px; }
+.pv-ipa { font-family: monospace; font-size: .92rem; color: #64748B; background: #F1F5F9; padding: 2px 8px; border-radius: 6px; }
+.pv-pos { font-size: .75rem; font-weight: 700; background: var(--secondary-l); color: var(--secondary); padding: 3px 9px; border-radius: 12px; text-transform: uppercase; }
+.pv-sentences-box { background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+.pv-sent { font-size: .95rem; margin-bottom: 8px; line-height: 1.5; display: flex; gap: 8px; }
+.pv-sent:last-child { margin-bottom: 0; }
+.pv-sent-num { background: var(--primary); color: #fff; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+.pv-sent strong { color: var(--primary-dark); font-weight: 800; background: #DBEAFE; padding: 1px 5px; border-radius: 4px; }
+.pv-opts { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 15px; }
+@media (min-width: 600px) { .pv-opts { grid-template-columns: 1fr 1fr; } }
+.pv-opt { padding: 12px 14px; border: 1.5px solid #E2E8F0; border-radius: 10px; cursor: pointer; font-size: .9rem; font-weight: 600; transition: all .15s; background: #fff; text-align: left; line-height: 1.35; }
+.pv-opt:hover { border-color: var(--primary); background: #EFF6FF; }
+.pv-opt.ok { background: var(--green-l); border-color: var(--green); color: #065F46; font-weight: 700; }
+.pv-opt.no { background: var(--red-l); border-color: var(--red); color: #991B1B; font-weight: 700; }
+.pv-feedback { padding: 14px; border-radius: 10px; font-size: .9rem; line-height: 1.45; margin-bottom: 14px; display: none; }
+.pv-feedback.ok { background: var(--green-l); border: 1px solid var(--green); color: #065F46; }
+.pv-feedback.no { background: var(--red-l); border: 1px solid var(--red); color: #991B1B; }
+.pv-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 640px) {
+  .card { padding: 14px 10px; }
+  .hdr { padding: 16px 12px; }
+  .hdr h1 { font-size: 1.35rem; }
+  .hdr p { font-size: .85rem; }
+  .nb { padding: 8px 12px; font-size: .82rem; }
+  .tb { padding: 8px 10px; font-size: .82rem; }
+  .fc-grid { grid-template-columns: 1fr; }
+  .zones { grid-template-columns: 1fr; }
+  .tour-grid { grid-template-columns: 1fr; }
+}
+
+/* FLASHCARDS 3D */
+.fc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 16px; }
+.fc { perspective: 1000px; height: 240px; cursor: pointer; }
+.fc-in { position: relative; width: 100%; height: 100%; transition: transform .6s; transform-style: preserve-3d; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+.fc.flip .fc-in { transform: rotateY(180deg); }
+.fc-f, .fc-b { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 12px; padding: 14px; text-align: center; }
+.fc-f { background: #fff; border: 2px solid #DBEAFE; }
+.fc-b { background: var(--primary); color: #fff; transform: rotateY(180deg); }
+.fc-w { font-size: 1.12rem; font-weight: 700; color: var(--primary); margin: 6px 0 2px; }
+.fc-ipa { font-size: .82rem; color: #64748B; font-family: monospace; }
+.fc-type { font-size: .72rem; background: var(--primary-l); color: var(--primary); padding: 2px 8px; border-radius: 10px; font-weight: 700; margin-top: 4px; }
+.fc-btn { position: absolute; top: 8px; right: 8px; background: none; border: none; cursor: pointer; font-size: 1.2rem; opacity: .7; transition: opacity .2s; }
+.fc-btn:hover { opacity: 1; transform: scale(1.1); }
+.fc-badge { position: absolute; top: 8px; left: 8px; font-size: .65rem; background: #EFF6FF; color: var(--primary); padding: 2px 6px; border-radius: 8px; font-weight: 700; }
+.fc-svg { margin-bottom: 6px; transition: transform .2s; }
+.fc:hover .fc-svg { transform: scale(1.05); }
+
+/* DRAG & DROP / CLICK ZONES */
+.zones { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 15px; }
+.zone { background: #F8FAFC; border: 2px dashed #94A3B8; border-radius: 10px; min-height: 140px; display: flex; flex-direction: column; transition: all .2s; }
+.zone.over { border-color: var(--primary); background: var(--primary-l); }
+.zh { background: #E2E8F0; padding: 8px 10px; text-align: center; font-weight: 700; font-size: .85rem; border-radius: 8px 8px 0 0; color: #334155; }
+.zh.bg-blue { background: var(--blue-l); color: var(--blue); }
+.zh.bg-amber { background: var(--amber-l); color: #B45309; }
+.zh.bg-green { background: var(--green-l); color: #047857; }
+.zh.bg-purple { background: var(--purple-l); color: #6D28D9; }
+.zb { padding: 10px; flex: 1; display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; }
+
+.tile { background: #fff; border: 1px solid #CBD5E1; padding: 6px 12px; border-radius: 16px; font-size: .84rem; cursor: grab; box-shadow: 0 1px 2px rgba(0,0,0,.06); transition: all .15s; user-select: none; font-weight: 600; }
+.tile:active { cursor: grabbing; }
+.tile.sel-tile { outline: 3px solid var(--primary)!important; box-shadow: 0 0 10px rgba(30,64,175,.4)!important; transform: scale(1.05)!important; }
+.tile.ok { background: var(--green-l); border-color: var(--green); color: #065F46; font-weight: 700; }
+.tile.no { background: var(--red-l); border-color: var(--red); color: #991B1B; font-weight: 700; }
+.src-area { padding: 14px; background: #fff; border: 1px solid #E2E8F0; border-radius: 10px; min-height: 60px; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px; }
+
+/* QUESTIONS & QUIZZES */
+.qq { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid var(--gray-l); }
+.qq:last-child { border-bottom: none; }
+.qn { font-size: .8rem; color: var(--gray); font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+.qt { font-weight: 600; margin-bottom: 10px; font-size: .95rem; line-height: 1.45; }
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opt { padding: 10px 14px; border: 1px solid #E2E8F0; border-radius: 8px; cursor: pointer; transition: all .15s; background: #fff; font-size: .9rem; text-align: left; }
+.opt:hover { border-color: var(--primary); background: var(--primary-l); }
+.opt.sel { border-color: var(--primary); background: var(--primary); color: #fff; font-weight: 600; }
+.opt.ok { border-color: var(--green); background: var(--green); color: #fff; font-weight: 600; }
+.opt.no { border-color: var(--red); background: var(--red); color: #fff; font-weight: 600; }
+
+/* UNDERLINED PARTS HIGHLIGHT */
+u, .u-part {
+  text-decoration: underline 2.5px solid var(--primary);
+  text-underline-offset: 3px;
+  font-weight: 700;
+  color: var(--primary);
+}
+.opt u, .opt .u-part {
+  color: inherit;
+  text-decoration: underline 2.5px solid currentColor;
+}
+.fb { margin-top: 10px; padding: 10px 12px; border-radius: 8px; font-size: .88rem; display: none; line-height: 1.4; }
+.fb.ok { background: var(--green-l); border: 1px solid var(--green); color: #065F46; }
+.fb.no { background: var(--red-l); border: 1px solid var(--red); color: #991B1B; }
+
+/* AUDIO PLAYER STYLING */
+.audio-card { background: linear-gradient(135deg, #F8FAFC 0%, #EFF6FF 100%); border: 1px solid #BFDBFE; border-radius: 14px; padding: 18px 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(30,64,175,0.06); }
+.audio-title { font-weight: 700; color: var(--primary); font-size: 1rem; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.player-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.p-btn { width: 44px; height: 44px; border-radius: 50%; background: var(--primary); color: #fff; border: none; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all .2s; box-shadow: 0 2px 5px rgba(30,64,175,.3); }
+.p-btn:hover { transform: scale(1.06); background: var(--primary-dark); }
+.p-seek { flex: 1; min-width: 150px; height: 6px; -webkit-appearance: none; appearance: none; background: #CBD5E1; border-radius: 3px; outline: none; cursor: pointer; }
+.p-seek::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--primary); cursor: pointer; }
+.p-time { font-size: .82rem; font-family: monospace; color: var(--gray); font-weight: 600; }
+.p-speed { font-size: .78rem; font-weight: 700; border: 1px solid #CBD5E1; background: #fff; padding: 4px 8px; border-radius: 6px; cursor: pointer; color: var(--gray); }
+
+/* CLUE BOX & LIGHTBULB BUTTON */
+.clue-btn { display: inline-flex; align-items: center; gap: 5px; background: #FEF3C7; color: #92400E; border: 1px solid #FCD34D; padding: 3px 10px; border-radius: 14px; font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: all 0.2s; margin-top: 4px; }
+.clue-btn:hover { background: #FDE68A; transform: translateY(-1px); box-shadow: 0 1px 3px rgba(245,158,11,0.2); }
+.clue-box { background: #FFFBEB; border-left: 3px solid #F59E0B; padding: 8px 12px; border-radius: 0 8px 8px 0; font-size: 0.84rem; color: #78350F; margin-top: 6px; line-height: 1.45; animation: fadeUp .2s ease-out; }
+.clue-box mark { background: #FDE047; color: #713F12; font-weight: 700; padding: 1px 5px; border-radius: 3px; }
+
+/* WORD FORMATION & TABLES */
+.wft { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: .84rem; }
+.wft th { background: linear-gradient(135deg, #0F172A, #1E3A8A); color: #fff; padding: 10px 8px; text-align: center; font-weight: 700; white-space: nowrap; }
+.wft td { padding: 8px 8px; border: 1px solid #E2E8F0; text-align: center; vertical-align: middle; }
+.wft tr:nth-child(even) td { background: #F8FAFC; }
+.wft tr:hover td { background: #F1F5F9; }
+.wft .rt { font-weight: 700; color: var(--primary); background: var(--primary-l)!important; }
+.pos-tag { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: .78rem; font-weight: 700; margin: 1px 2px; }
+.pos-tag.v { background: #FEF3C7; color: #92400E; border: 1px solid #FDE68A; }
+.pos-tag.n { background: #EFF6FF; color: #1E40AF; border: 1px solid #BFDBFE; }
+.pos-tag.adj { background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
+.pos-tag.adv { background: #FAF5FF; color: #6B21A8; border: 1px solid #E9D5FF; }
+.colloc-box { font-size: .8rem; color: #334155; line-height: 1.4; text-align: left; margin-top: 3px; }
+.colloc-box strong { color: var(--primary); }
+.clue-rule { font-size: .75rem; color: #64748B; background: #F8FAFC; padding: 3px 6px; border-radius: 4px; display: inline-block; border: 1px solid #E2E8F0; line-height: 1.35; }
+.wfi-cell { width: 95%; padding: 5px 6px; font-size: .83rem; font-weight: 700; border: 1.5px solid #CBD5E1; border-radius: 6px; text-align: center; outline: none; }
+.wfi-cell.ok { background: var(--green-l); border-color: var(--green); color: #065F46; }
+.wfi-cell.no { background: var(--red-l); border-color: var(--red); color: #991B1B; }
+
+/* GRAMMAR FUNNEL/FORMULA CARDS */
+.g-formula-card { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.g-formula-title { font-weight: 700; color: var(--primary); font-size: .95rem; margin-bottom: 6px; }
+.g-formula-box { background: #fff; border-left: 4px solid var(--primary); padding: 8px 12px; font-family: monospace; font-size: .88rem; margin-bottom: 6px; border-radius: 0 6px 6px 0; color: #1E293B; }
+
+/* PYRAMID / FUNNEL VISUAL */
+.funnel-container { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.funnel-level { padding: 10px 14px; border-radius: 8px; color: #fff; font-weight: 600; font-size: .88rem; transition: transform .2s; }
+.funnel-level:hover { transform: scale(1.01); }
+.f-in { background: #1E40AF; width: 100%; }
+.f-on { background: #2563EB; width: 85%; margin: 0 auto; }
+.f-at { background: #0D9488; width: 70%; margin: 0 auto; text-align: center; }
+
+/* CHAT ROLEPLAY */
+.chat-box { display: flex; flex-direction: column; gap: 14px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 16px; margin-bottom: 15px; max-height: 480px; overflow-y: auto; }
+.chat-msg { display: flex; gap: 10px; max-width: 85%; animation: fadeUp .25s ease-out; }
+.chat-msg.bot { align-self: flex-start; }
+.chat-msg.user { align-self: flex-end; flex-direction: row-reverse; }
+.chat-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .9rem; flex-shrink: 0; }
+.chat-msg.user .chat-avatar { background: var(--secondary); }
+.chat-bubble { background: #fff; border: 1px solid #E2E8F0; padding: 10px 14px; border-radius: 12px; font-size: .9rem; line-height: 1.4; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.chat-msg.user .chat-bubble { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+/* PARAGRAPH SCAFFOLDING CSS */
+.para-stepper { display: flex; gap: 8px; margin-bottom: 16px; overflow-x: auto; padding-bottom: 4px; }
+.step-item { flex: 1; min-width: 140px; padding: 8px 12px; border-radius: 8px; background: #F1F5F9; border: 1px solid #E2E8F0; font-size: 0.8rem; font-weight: 700; color: #64748B; display: flex; align-items: center; gap: 6px; cursor: pointer; transition: all 0.2s; user-select: none; }
+.step-item span { width: 20px; height: 20px; border-radius: 50%; background: #CBD5E1; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 0.72rem; }
+.step-item.active { background: var(--primary-l); border-color: var(--primary); color: var(--primary); box-shadow: 0 1px 4px rgba(30,64,175,0.15); }
+.step-item.active span { background: var(--primary); }
+.step-item.completed { background: var(--green-l); border-color: var(--green); color: #065F46; }
+.step-item.completed span { background: var(--green); }
+
+.scaffold-card { background: #fff; border: 1.5px solid #E2E8F0; border-radius: 10px; padding: 12px 14px; cursor: pointer; transition: all 0.2s; margin-bottom: 10px; display: flex; flex-direction: column; gap: 4px; }
+.scaffold-card:hover { border-color: var(--primary); background: #F8FAFC; transform: translateY(-2px); box-shadow: 0 3px 8px rgba(30,64,175,0.1); }
+.scaffold-card.selected { border-color: var(--primary); background: var(--primary-l); box-shadow: 0 0 0 2px var(--primary); }
+.scaffold-tag { display: inline-block; align-self: flex-start; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: #EFF6FF; color: var(--primary); margin-bottom: 4px; }
+.scaffold-en { font-size: 0.95rem; font-weight: 600; color: #1E293B; line-height: 1.45; }
+.scaffold-vn { font-size: 0.82rem; color: #64748B; font-style: italic; }
+.assembled-canvas { background: #EFF6FF; border: 1.5px dashed #93C5FD; border-radius: 10px; padding: 14px; line-height: 1.7; font-size: 0.95rem; }
+.para-sentence { padding: 2px 6px; border-radius: 4px; cursor: pointer; transition: all 0.2s; display: inline; font-weight: 500; }
+.para-sentence:hover { background: #BFDBFE; text-decoration: underline; }
+.para-sentence.s1 { color: #1E3A8A; }
+.para-sentence.s2 { color: #047857; }
+.para-sentence.s3 { color: #B45309; }
+.para-sentence.s4 { color: #6D28D9; }
+
+/* SCORE REPORT BADGE */
+.score-badge { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px; font-weight: 800; font-size: 1.2rem; background: var(--primary-l); color: var(--primary); border: 2px solid var(--primary); margin: 15px 0; }
+
+/* TOUR GUIDE SPOTS */
+.tour-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.tour-card { border: 1.5px solid #E2E8F0; border-radius: 10px; padding: 14px; background: #fff; cursor: pointer; transition: all .2s; }
+.tour-card:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: 0 3px 8px rgba(30,64,175,0.1); }
+.tour-card.active { border-color: var(--primary); background: var(--primary-l); }
+.tour-title { font-weight: 700; color: var(--primary); font-size: .95rem; margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; }
+.tour-desc { font-size: .84rem; color: #475569; line-height: 1.4; }
+.tour-hl { font-size: .75rem; font-weight: 700; color: var(--secondary); margin-top: 6px; display: inline-block; background: #FEF3C7; padding: 2px 6px; border-radius: 4px; }
+
+/* TIMER */
+.timer-box { display: inline-flex; align-items: center; gap: 8px; font-family: monospace; font-size: 1.15rem; font-weight: 800; background: #EFF6FF; color: var(--primary); padding: 6px 14px; border-radius: 20px; border: 1px solid #BFDBFE; }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="hdr">
+    <h1>Unit 6: A VISIT TO A SCHOOL</h1>
+    <p>Tiếng Anh 7 Global Success • Interactive Learning Platform • Masterclass</p>
+  </header>
+
+  <!-- TOP NAV -->
+  <nav class="nav">
+    <button class="nb on" onclick="nav('voc')">📚 Từ Vựng</button>
+    <button class="nb" onclick="nav('pro')">🔊 Phát Âm (/tʃ/ - /dʒ/)</button>
+    <button class="nb" onclick="nav('gra')">📝 Ngữ Pháp Giới Từ</button>
+    <button class="nb" onclick="nav('wf')">🧩 Word Forms & Cụm Từ</button>
+    <button class="nb" onclick="nav('rea')">📖 Đọc Hiểu</button>
+    <button class="nb" onclick="nav('lis')">🎧 Luyện Nghe</button>
+    <button class="nb" onclick="nav('spe')">💬 Luyện Nói</button>
+    <button class="nb" onclick="nav('wri')">✍️ Luyện Viết</button>
+    <button class="nb" onclick="nav('mt')">🏆 Đề Thi</button>
+  </nav>
+
+  <main class="main">
+
+    <!-- 1. VOCABULARY SECTION -->
+    <section id="sec-voc" class="sec on">
+      <div class="card">
+        <div class="sh">
+          <h2>📚 Vocabulary Mastery (Từ Vựng Trọng Tâm)</h2>
+          <p>Khám phá nghĩa qua ngữ cảnh, flashcards 3D, phân loại cơ sở vật chất & hoạt động, trắc nghiệm và câu hỏi tư duy sâu CCQ.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'voc-prevoc')">1. 🔍 Đoán Nghĩa Ngữ Cảnh</button>
+          <button class="tb" onclick="tab(this, 'voc-fc')">2. 🎴 Flashcards 3D</button>
+          <button class="tb" onclick="tab(this, 'voc-cat')">3. 🏫 Phân Loại Chủ Điểm</button>
+          <button class="tb" onclick="tab(this, 'voc-mc')">4. ✏️ Luyện Trắc Nghiệm</button>
+          <button class="tb" onclick="tab(this, 'voc-ccq')">5. 💡 Tình Huống CCQ</button>
+        </div>
+
+        <!-- 1.1 Pre-Vocab Discovery -->
+        <div id="voc-prevoc" class="tpan on">
+          <div class="pv-wrapper">
+            <div class="al al-i" style="margin-bottom:12px;">
+              💡 <strong>Phương pháp học tích cực (Student-Centered Discovery):</strong> Hãy đọc kỹ <strong>3 câu ví dụ ngữ cảnh</strong> bên dưới và tự mình suy luận để đoán nghĩa của từ khóa trước khi xem giải thích chi tiết nhé!
+            </div>
+            
+            <div class="pv-progress-row">
+              <span id="pv_counter_txt" style="font-weight:700; color:var(--primary); font-size:.9rem;">Đã khám phá: 0 / 16 từ</span>
+              <span id="pv_pct_txt" style="font-weight:800; color:var(--primary); font-size:.9rem;">0%</span>
+            </div>
+            <div class="pv-progress-bar-bg">
+              <div id="pv_progress_bar" class="pv-progress-bar"></div>
+            </div>
+
+            <!-- Dynamic Question Card -->
+            <div id="pv_card_box"></div>
+
+            <div class="pv-nav">
+              <button class="btn btn-o" onclick="pvPrevWord()">⬅️ Từ Trước</button>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span style="font-size:.85rem; color:var(--gray); font-weight:600;">Nhảy tới:</span>
+                <select id="pv_select" onchange="pvJump(this.value)" style="padding:6px 10px; border-radius:6px; border:1px solid #CBD5E1; font-weight:600; outline:none; font-size:.85rem;"></select>
+              </div>
+              <button id="pv_next_btn" class="btn btn-p" onclick="pvNextWord()">Từ Tiếp Theo ➡️</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1.2 Flashcards 3D -->
+        <div id="voc-fc" class="tpan">
+          <div class="al al-i" style="margin-bottom:15px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>💡 <strong>Hướng dẫn:</strong> Nhấp vào thẻ để <strong>lật xem nghĩa tiếng Việt & ví dụ</strong>. Bấm nút 🔊 để nghe phát âm.</div>
+            <span style="font-size:.76rem; background:#EFF6FF; color:var(--primary); font-weight:700; padding:3px 10px; border-radius:12px;">✨ 16 Trọng Tâm Unit 6</span>
+          </div>
+          <div class="fc-grid" id="voc_fc_c"></div>
+        </div>
+
+        <!-- 1.3 Categorization Drag & Drop -->
+        <div id="voc-cat" class="tpan">
+          <div class="al al-j">
+            🏫 <strong>Nhiệm vụ:</strong> Kéo hoặc <strong>nhấp chọn rồi nhấp vào ô</strong> để phân loại các từ vựng vào 3 nhóm chủ điểm:
+          </div>
+          <div class="zones">
+            <div class="zone" id="z_facilities" ondragover="event.preventDefault()" ondrop="vdDrop(event,'facilities')" onclick="vdZoneClick(this,'facilities')">
+              <div class="zh bg-blue">🏢 Cơ Sở Vật Chất (Facilities)</div>
+              <div class="zb" id="zb_facilities"></div>
+            </div>
+            <div class="zone" id="z_activities" ondragover="event.preventDefault()" ondrop="vdDrop(event,'activities')" onclick="vdZoneClick(this,'activities')">
+              <div class="zh bg-green">🏃 Hoạt Động & Kỳ Thi (Activities & Exams)</div>
+              <div class="zb" id="zb_activities"></div>
+            </div>
+            <div class="zone" id="z_heritage" ondragover="event.preventDefault()" ondrop="vdDrop(event,'heritage')" onclick="vdZoneClick(this,'heritage')">
+              <div class="zh bg-amber">🏛️ Trường Học & Di Tích (Schools & Heritage)</div>
+              <div class="zb" id="zb_heritage"></div>
+            </div>
+          </div>
+          <div style="font-size:.85rem; font-weight:700; color:var(--gray); margin-bottom:6px;">Từ cần phân loại:</div>
+          <div class="src-area" id="voc_drag_src"></div>
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-g" onclick="checkVocCat()">Kiểm Tra Kết Quả</button>
+            <button class="btn btn-o" onclick="resetVocCat()">Làm Lại</button>
+          </div>
+          <div id="voc_cat_fb" class="fb"></div>
+        </div>
+
+        <!-- 1.4 Multiple Choice -->
+        <div id="voc-mc" class="tpan">
+          <div class="al al-i">
+            ✏️ Chọn đáp án đúng nhất để hoàn thành các câu trắc nghiệm từ vựng Unit 6:
+          </div>
+          <div id="voc_mc_c"></div>
+          <button class="btn btn-b" onclick="checkVocMC()" style="margin-top:10px;">Chấm Điểm Trắc Nghiệm</button>
+          <div id="voc_mc_fb" class="fb"></div>
+        </div>
+
+        <!-- 1.5 Concept Checking Questions (CCQ) -->
+        <div id="voc-ccq" class="tpan">
+          <div class="al al-d">
+            💡 <strong>Tư duy sâu (CCQ):</strong> Trả lời các câu hỏi kiểm tra độ hiểu bản chất khái niệm để nắm vững cách dùng từ:
+          </div>
+          <div id="voc_ccq_c"></div>
+          <button class="btn btn-p" onclick="checkVocCCQ()" style="margin-top:10px;">Kiểm Tra Đáp Án CCQ</button>
+          <div id="voc_ccq_fb" class="fb"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. PRONUNCIATION SECTION -->
+    <section id="sec-pro" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>🔊 Pronunciation Mastery: /tʃ/ vs /dʒ/</h2>
+          <p>Phân biệt cặp phụ âm vòm-chân răng: âm vô thanh /tʃ/ (cherry, teacher, children) và âm hữu thanh /dʒ/ (jam, gym, juice, village) trong Unit 6.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'pro-guide')">1. Quy Tắc & Mẹo Nhận Biết</button>
+          <button class="tb" onclick="tab(this, 'pro-sort')">2. Phân Loại Âm /tʃ/ & /dʒ/</button>
+          <button class="tb" onclick="tab(this, 'pro-mc')">3. Trắc Nghiệm Tìm Từ Khác Biệt</button>
+        </div>
+
+        <!-- 2.1 Guide -->
+        <div id="pro-guide" class="tpan on">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:15px;">
+            <div style="background:#EFF6FF; border:1.5px solid #93C5FD; border-radius:10px; padding:15px;">
+              <h3 style="color:#1E3A8A; font-size:1.1rem; margin-bottom:8px;">Âm /tʃ/ (Voiceless - Vô thanh)</h3>
+              <p style="font-size:.88rem; margin-bottom:8px;">• Khẩu hình: Chu môi tròn nhẹ, đầu lưỡi chạm vào phần gờ chân răng hàm trên rồi bật hơi dứt khoát. Dây thanh quản <strong>không rung</strong>.</p>
+              <p style="font-size:.88rem; margin-bottom:8px;">• Dấu hiệu chính tả thường gặp: chữ <strong>ch</strong> (<em>cherry, cheaper, children, teacher, chicken, lunch, chop, chair, chalk, cheese</em>) hoặc đuôi <strong>-tch</strong> (<em>watch, match</em>).</p>
+              <button class="btn btn-o" onclick="playAudioText('cherry cheaper children lunch teacher chicken chop chair')" style="font-size:.8rem; padding:4px 8px;">🔊 Nghe ví dụ /tʃ/</button>
+            </div>
+            <div style="background:#FFFBEB; border:1.5px solid #FCD34D; border-radius:10px; padding:15px;">
+              <h3 style="color:#B45309; font-size:1.1rem; margin-bottom:8px;">Âm /dʒ/ (Voiced - Hữu thanh)</h3>
+              <p style="font-size:.88rem; margin-bottom:8px;">• Khẩu hình: Vị trí môi và lưỡi giống hệt âm /tʃ/ nhưng phát ra tiếng và dây thanh quản <strong>rung mạnh</strong>.</p>
+              <p style="font-size:.88rem; margin-bottom:8px;">• Dấu hiệu chính tả thường gặp: chữ <strong>j</strong> (<em>jam, juice, project</em>), chữ <strong>g/ge</strong> (<em>gym, large, intelligent, village, orange, heritage, engineer, giant</em>).</p>
+              <button class="btn btn-o" onclick="playAudioText('jam gym juice large project intelligent village orange')" style="font-size:.8rem; padding:4px 8px;">🔊 Nghe ví dụ /dʒ/</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2.2 Sorter -->
+        <div id="pro-sort" class="tpan">
+          <div class="al al-i">
+            🎯 <strong>Nhiệm vụ:</strong> Kéo hoặc <strong>nhấp chọn rồi nhấp vào ô</strong> để xếp 24 từ sau vào đúng nhóm âm /tʃ/ hoặc /dʒ/:
+          </div>
+          <div class="zones">
+            <div class="zone" id="z_ch" ondragover="event.preventDefault()" ondrop="proDrop(event,'ch')" onclick="proZoneClick(this,'ch')">
+              <div class="zh bg-blue">Âm /tʃ/ (Vô thanh: cherry, children, teacher, lunch)</div>
+              <div class="zb" id="zb_ch"></div>
+            </div>
+            <div class="zone" id="z_j" ondragover="event.preventDefault()" ondrop="proDrop(event,'j')" onclick="proZoneClick(this,'j')">
+              <div class="zh bg-amber">Âm /dʒ/ (Hữu thanh: jam, gym, juice, village, orange)</div>
+              <div class="zb" id="zb_j"></div>
+            </div>
+          </div>
+          <div style="font-size:.85rem; font-weight:700; color:var(--gray); margin-bottom:6px;">Từ cần xếp:</div>
+          <div class="src-area" id="pro_src"></div>
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-g" onclick="checkProSort()">Kiểm Tra Phát Âm</button>
+            <button class="btn btn-o" onclick="resetProSort()">Làm Lại</button>
+          </div>
+          <div id="pro_sort_fb" class="fb"></div>
+        </div>
+
+        <!-- 2.3 Multiple Choice -->
+        <div id="pro-mc" class="tpan">
+          <div class="al al-j">
+            🎯 <strong>Luyện tập ngữ âm:</strong> Chọn từ có phần gạch chân phát âm khác với các từ còn lại. Nhấp nút <strong>💡 Xem gợi ý phiên âm (Help)</strong> nếu cần hỗ trợ:
+          </div>
+          <div id="pro_mc_c"></div>
+          <button class="btn btn-p" onclick="checkProMC()" style="margin-top:10px;">Chấm Điểm Ngữ Âm</button>
+          <div id="pro_mc_fb" class="fb"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. GRAMMAR SECTION -->
+    <section id="sec-gra" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>📝 Grammar: Prepositions of Time and Place (at, in, on)</h2>
+          <p>Nắm vững quy tắc chiếc phễu (The Funnel Rule) và cách dùng giới từ chỉ thời gian và nơi chốn chuẩn xác trong Unit 6.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'gra-form')">1. Công Thức Trực Quan (Quy Tắc Chiếc Phễu)</button>
+          <button class="tb" onclick="tab(this, 'gra-unscramble')">2. Ghép Câu Giới Từ</button>
+          <button class="tb" onclick="tab(this, 'gra-builder')">3. Biến Đổi Câu (Rewrite)</button>
+        </div>
+
+        <!-- 3.1 Formulas -->
+        <div id="gra-form" class="tpan on">
+          <div class="g-formula-card">
+            <div class="g-formula-title">1. Quy Tắc Chiếc Phễu (The Funnel/Pyramid Rule) Cho Thời Gian & Nơi Chốn</div>
+            <div class="funnel-container">
+              <div class="funnel-level f-in">
+                IN (Lớn nhất, chung chung):<br>
+                • Thời gian: Năm (in 1896, in 2020), Tháng (in December), Thế kỷ (in the 21st century), Mùa (in summer), Buổi trong ngày (in the morning / afternoon / evening).<br>
+                • Nơi chốn: Quốc gia (in Viet Nam), Thành phố (in Hue, in Hanoi), Không gian khép kín (in the classroom, in the school garden, in the playground).
+              </div>
+              <div class="funnel-level f-on">
+                ON (Cụ thể hơn, bề mặt):<br>
+                • Thời gian: Ngày trong tuần (on Monday, on Friday afternoons), Ngày tháng cụ thể (on September 5th), Ngày lễ có chữ 'Day' (on Teachers' Day, on Christmas Day).<br>
+                • Nơi chốn: Bề mặt phẳng (on the board, on the wall), Số tầng nhà (on the third floor, on the second floor), Tên đường phố (on Hung Vuong Street).
+              </div>
+              <div class="funnel-level f-at">
+                AT (Cụ thể nhất, mốc điểm):<br>
+                • Thời gian: Giờ giấc chính xác (at 7 a.m., at 9 o'clock), Thời điểm cố định (at noon, at break time, at recess, at the weekend).<br>
+                • Nơi chốn: Địa chỉ cụ thể, Nơi sinh hoạt làm việc (at school, at home, at work).
+              </div>
+            </div>
+          </div>
+
+          <div class="g-formula-card" style="background:#FFFBEB; border-color:#FDE68A;">
+            <div class="g-formula-title" style="color:#B45309;">💡 Bài Thơ Mẹo Ghi Nhớ Giới Từ Của Học Sinh Việt Nam</div>
+            <p style="font-size:.9rem; line-height:1.6; color:#78350F; font-style:italic;">
+              "<strong>IN</strong> năm, <strong>IN</strong> tháng, <strong>IN</strong> mùa<br>
+              Sáng, chiều, và tối thì vừa ba <strong>IN</strong>.<br>
+              Đổi giờ lấy <strong>AT</strong> làm tin<br>
+              Tính ngày, tính thứ phải rinh đến <strong>ON</strong>.<br>
+              Chính trưa (at noon), đêm tối (at night) hỏi dồn<br>
+              Xin thưa <strong>AT</strong> đúng hoàn toàn cả hai!<br>
+              Còn như ngày tháng (on September 5th) thêm dài<br>
+              Thì <strong>ON</strong> đặt trước không sai chỗ nào!"
+            </p>
+          </div>
+        </div>
+
+        <!-- 3.2 Unscramble -->
+        <div id="gra-unscramble" class="tpan">
+          <div class="al al-i">
+            🧩 <strong>Nhiệm vụ:</strong> Nhấp vào các thẻ từ để sắp xếp thành câu giới từ hoàn chỉnh. <em>(Học sinh tự ghép và bấm Kiểm Tra, hoàn toàn không hiển thị đáp án trước!)</em>:
+          </div>
+          <div id="gun_c"></div>
+        </div>
+
+        <!-- 3.3 Sentence Transformation / Builder -->
+        <div id="gra-builder" class="tpan">
+          <div class="al al-v">
+            ✏️ <strong>Biến đổi câu (Sentence Transformation):</strong> Chọn câu viết lại đúng nhất dựa trên câu gốc đã cho:
+          </div>
+          <div id="gbuilder_c"></div>
+          <button class="btn btn-p" onclick="checkGBuilder()" style="margin-top:10px;">Kiểm Tra Biến Đổi Câu</button>
+          <div id="gbuilder_fb" class="fb"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. WORD FORMS & WORD FORMATION SECTION -->
+    <section id="sec-wf" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>🧩 Word Forms & Word Formation (Gia Đình Từ & Dạng Đúng Của Từ)</h2>
+          <p>Nắm vững 20 họ từ cốt lõi của Unit 6 (educate, intelligence, history, compete, equip...), phân loại từ tính và làm chủ dạng bài điền dạng từ chuẩn đề thi.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'wf-ref')">1. 📚 Bảng Gia Đình Từ Vựng (Word Families Master)</button>
+          <button class="tb" onclick="tab(this, 'wf-sort')">2. 🏷️ Phân Loại Từ Tính (POS Sorter)</button>
+          <button class="tb" onclick="tab(this, 'wf-gap')">3. ✏️ Điền Dạng Đúng Của Từ (Gap-Fill Practice)</button>
+        </div>
+
+        <!-- 4.1 Word Families Master Table & Self-Test -->
+        <div id="wf-ref" class="tpan on">
+          <div class="al al-i" style="margin-bottom:14px;">
+            💡 <strong>Bảng Gia Đình Từ Vựng Cốt Lõi (Word Formation Reference):</strong> Bảng tổng hợp 20 họ từ quan trọng nhất của Unit 6. Đây là bệ phóng kiến thức trực tiếp giúp em làm bài tập <strong>Tab 3 (Điền Dạng Đúng Của Từ)</strong> và làm chủ các câu hỏi phân loại từ loại trong đề thi học kỳ!
+          </div>
+
+          <!-- Controls: Search & Mode Filter -->
+          <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:10px; padding:12px 14px; margin-bottom:15px; display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+              <input id="wfd_search_in" oninput="filterWFDTable(this.value)" placeholder="🔍 Tìm kiếm từ (vd: educate, intelligence, history, equip...)" style="flex:1; min-width:220px; padding:8px 12px; border:1.5px solid #CBD5E1; border-radius:8px; font-size:.9rem; outline:none;">
+              <button class="btn btn-p" onclick="resetWFDFilter()" style="padding:6px 12px; font-size:.85rem;">Hiện Tất Cả (20)</button>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center; font-size:.84rem;">
+              <span style="font-weight:700; color:#475569;">Chế độ hiển thị:</span>
+              <button class="btn btn-p" id="wfd_btn_full" onclick="setWFDMode('full')" style="padding:4px 10px; font-size:.82rem; font-weight:700;">👁️ Bảng Đầy Đủ</button>
+              <button class="btn btn-o" id="wfd_btn_hide_n" onclick="setWFDMode('hide_n')" style="padding:4px 10px; font-size:.82rem;">🙈 Ẩn Cột Noun</button>
+              <button class="btn btn-o" id="wfd_btn_hide_adj" onclick="setWFDMode('hide_adj')" style="padding:4px 10px; font-size:.82rem;">🙈 Ẩn Cột Adj</button>
+              <button class="btn btn-g" id="wfd_btn_test" onclick="setWFDMode('test')" style="padding:4px 10px; font-size:.82rem;">✏️ Tự Gõ Luyện Tập</button>
+            </div>
+          </div>
+
+          <div style="overflow-x:auto;">
+            <table class="wft">
+              <thead>
+                <tr>
+                  <th style="width:35px;">#</th>
+                  <th style="min-width:90px;">Từ gốc (Root)</th>
+                  <th style="min-width:90px;">Động từ (Verb)</th>
+                  <th style="min-width:130px;">Danh từ (Noun)</th>
+                  <th style="min-width:130px;">Tính từ (Adjective)</th>
+                  <th style="min-width:110px;">Trạng từ (Adverb)</th>
+                  <th style="min-width:210px; text-align:left;">Nghĩa & Cụm từ hay gặp Unit 6</th>
+                  <th style="min-width:160px; text-align:left;">Mẹo hậu tố (Suffix Rule)</th>
+                </tr>
+              </thead>
+              <tbody id="wfd_tb"></tbody>
+            </table>
+          </div>
+
+          <div id="wfd_test_actions" style="display:none; gap:10px; margin-top:12px; flex-wrap:wrap;">
+            <button class="btn btn-g" onclick="checkWFDInputs()">Kiểm Tra Bài Điền</button>
+            <button class="btn btn-o" onclick="revealWFDAnswers()">Hiện Đáp Án Mẫu</button>
+            <button class="btn btn-p" onclick="setWFDMode('full')">Quay Về Bảng Tra Cứu</button>
+          </div>
+          <div id="wfd_fb" class="fb"></div>
+        </div>
+
+        <!-- 4.2 Sorter -->
+        <div id="wf-sort" class="tpan">
+          <div class="al al-j">
+            🏷️ <strong>Nhiệm vụ:</strong> Kéo hoặc nhấp chọn từ bên dưới rồi xếp vào đúng 4 nhóm từ tính (Danh từ, Động từ, Tính từ, Trạng từ):
+          </div>
+          <div class="zones" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));">
+            <div class="zone" id="z_wfn" ondragover="event.preventDefault()" ondrop="wfDrop(event,'n')" onclick="wfZoneClick(this,'n')">
+              <div class="zh bg-blue">Danh từ (Noun)</div>
+              <div class="zb" id="zb_wfn"></div>
+            </div>
+            <div class="zone" id="z_wfv" ondragover="event.preventDefault()" ondrop="wfDrop(event,'v')" onclick="wfZoneClick(this,'v')">
+              <div class="zh bg-amber">Động từ (Verb)</div>
+              <div class="zb" id="zb_wfv"></div>
+            </div>
+            <div class="zone" id="z_wfj" ondragover="event.preventDefault()" ondrop="wfDrop(event,'adj')" onclick="wfZoneClick(this,'adj')">
+              <div class="zh bg-green">Tính từ (Adjective)</div>
+              <div class="zb" id="zb_wfj"></div>
+            </div>
+            <div class="zone" id="z_wfadv" ondragover="event.preventDefault()" ondrop="wfDrop(event,'adv')" onclick="wfZoneClick(this,'adv')">
+              <div class="zh bg-purple">Trạng từ (Adverb)</div>
+              <div class="zb" id="zb_wfadv"></div>
+            </div>
+          </div>
+          <div style="font-size:.85rem; font-weight:700; color:var(--gray); margin-bottom:6px;">Từ cần xếp:</div>
+          <div class="src-area" id="wf_src"></div>
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-g" onclick="checkWFS()">Kiểm Tra Phân Loại</button>
+            <button class="btn btn-o" onclick="resetWFS()">Làm Lại</button>
+          </div>
+          <div id="wf_sort_fb" class="fb"></div>
+        </div>
+
+        <!-- 4.3 Contextual Gap-Fill -->
+        <div id="wf-gap" class="tpan">
+          <div class="al al-d" style="margin-bottom:14px;">
+            ✏️ <strong>Nhiệm vụ:</strong> Cho dạng đúng của từ trong ngoặc để hoàn thành câu (trích từ sách giáo khoa, sách bài tập & đề thi học kỳ Unit 6). Em hãy vận dụng bảng ở <strong>Tab 1</strong> để làm bài nhé!
+          </div>
+          <div id="wfg_c"></div>
+          <div style="display:flex; gap:10px; margin-top:14px;">
+            <button class="btn btn-p" onclick="checkWFG()">Chấm Điểm Dạng Từ</button>
+            <button class="btn btn-o" onclick="revealWFG()">Xem Toàn Bộ Đáp Án</button>
+          </div>
+          <div id="wfg_fb" class="fb"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. READING SECTION -->
+    <section id="sec-rea" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>📖 Reading Comprehension (Đọc Hiểu)</h2>
+          <p>Bài đọc về trường Quốc Học - Huế (ngôi trường cổ kính dành cho học sinh năng khiếu) và bảng so sánh các trường học nổi tiếng.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'rea-p1')">1. Quốc Học - Huế: Ngôi Trường Lịch Sử</button>
+          <button class="tb" onclick="tab(this, 'rea-p2')">2. Bảng So Sánh Các Trường Học</button>
+        </div>
+
+        <!-- 5.1 Passage 1 -->
+        <div id="rea-p1" class="tpan on">
+          <div class="al al-i" style="line-height:1.7; font-size:.92rem; background:#EFF6FF; border-color:#BFDBFE; color:#1E293B;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+              <h3 style="color:#1E3A8A; font-size:1.15rem;">🏛️ Quoc Hoc - Hue: A Prestigious Historic School</h3>
+              <button class="btn btn-o" onclick="playAudioText(document.getElementById('read1_text_box').innerText)" style="padding:4px 8px; font-size:.82rem;">🔊 Đọc To Toàn Bài</button>
+            </div>
+            <p id="read1_text_box"></p>
+          </div>
+          <div id="read1_questions_c" style="margin-top:15px;"></div>
+          <button class="btn btn-b" onclick="checkRead1()" style="margin-top:10px;">Kiểm Tra Bài Đọc</button>
+          <div id="read1_fb" class="fb"></div>
+        </div>
+
+        <!-- 5.2 Passage 2 -->
+        <div id="rea-p2" class="tpan">
+          <div class="al al-j" style="line-height:1.6; font-size:.92rem; background:#FFFBEB; border-color:#FDE68A; color:#1E293B;">
+            <h3 style="color:#B45309; font-size:1.15rem; margin-bottom:10px;">🏫 Bảng So Sánh Các Ngôi Trường Nổi Tiếng</h3>
+            <div id="read2_schools_c"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. LISTENING SECTION -->
+    <section id="sec-lis" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>🎧 Listening Comprehension: School Outdoor Activities</h2>
+          <p>Luyện nghe hiểu bài phỏng vấn phóng viên với hai bạn Trang và Phong về các hoạt động ngoài trời của CLB Go Green và Green Garden (Skills 2).</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'lis-audio')">1. Máy Nghe & Nhận Diện Hoạt Động</button>
+          <button class="tb" onclick="tab(this, 'lis-tf')">2. True / False & Thời Gian Biểu</button>
+          <button class="tb" onclick="tab(this, 'lis-script')">3. Lời Thoại Chi Tiết (Tapescript)</button>
+        </div>
+
+        <!-- 6.1 Audio Player & Filter -->
+        <div id="lis-audio" class="tpan on">
+          <div class="audio-card">
+            <div class="audio-title">
+              <span>🎵 Skills 2: An Interview with Trang and Phong on Outdoor Activities</span>
+              <span style="font-size:0.75rem; background:#EFF6FF; color:var(--primary); font-weight:700; padding:2px 8px; border-radius:10px;">✨ Crystal Clear Narration</span>
+            </div>
+            <div class="player-row">
+              <button class="p-btn" id="lis_play_btn" onclick="togglePlayListening()">▶</button>
+              <input type="range" class="p-seek" id="lis_seek" min="0" max="100" value="0" oninput="seekListening(this.value)">
+              <span class="p-time" id="lis_time">0:00 / 0:42</span>
+              <button class="p-speed" id="lis_speed" onclick="cycleSpeedListening()">1.0x</button>
+            </div>
+          </div>
+
+          <div class="al al-i" style="margin-bottom:15px;">
+            📌 <strong>Nhiệm vụ 1:</strong> Nghe bài phỏng vấn và <strong>tích chọn những hoạt động ngoài trời em nghe thấy</strong>:
+          </div>
+
+          <div id="listen_filter_c" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:10px; margin-bottom:15px;"></div>
+
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-p" onclick="checkListenFilter()">Kiểm Tra Bộ Lọc Hoạt Động</button>
+            <button class="btn btn-o" onclick="revealListenFilter()">Hiện Đáp Án</button>
+          </div>
+          <div id="listen_filter_fb" class="fb"></div>
+        </div>
+
+        <!-- 6.2 True / False -->
+        <div id="lis-tf" class="tpan">
+          <div class="al al-j" style="margin-bottom:15px;">
+            📌 <strong>Nhiệm vụ 2:</strong> Nghe lại và xác định mỗi câu là True (Đúng) hay False (Sai):
+          </div>
+
+          <div id="listen_tf_c"></div>
+          <div style="display:flex; gap:10px; margin-top:15px;">
+            <button class="btn btn-g" onclick="checkListenTF()">Kiểm Tra Đáp Án T/F</button>
+            <button class="btn btn-o" onclick="revealListenTF()">Hiện Toàn Bộ Đáp Án</button>
+          </div>
+          <div id="listen_tf_fb" class="fb"></div>
+
+          <!-- Schedule Card -->
+          <div style="margin-top:24px; border-top:2px solid var(--gray-l); padding-top:16px;">
+            <h4 style="font-weight:700; color:var(--primary); font-size:1rem; margin-bottom:8px;">📅 Kế Hoạch Hoạt Động Của 2 CLB Trong Tuần</h4>
+            <table class="wft">
+              <thead>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Câu lạc bộ & Thành viên</th>
+                  <th>Địa điểm</th>
+                  <th>Nhiệm vụ chính</th>
+                </tr>
+              </thead>
+              <tbody id="listen_schedule_tb"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6.3 Tapescript -->
+        <div id="lis-script" class="tpan">
+          <div class="al al-d" style="line-height:1.7; font-size:.92rem; background:#FAF5FF; border-color:#DDD6FE; color:#1E293B;">
+            <h4 style="color:#6D28D9; font-size:1.05rem; margin-bottom:10px;">📜 Lời Thoại Bài Nghe (Tapescript)</h4>
+            <p id="listen_tapescript_box"></p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. SPEAKING SECTION -->
+    <section id="sec-spe" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>💬 Speaking Practice: Asking for Details & School Tour</h2>
+          <p>Mẫu câu hỏi thông tin chi tiết "Can you tell me more?", mô phỏng dẫn khách thăm các phòng chức năng trường học và thẻ thuyết trình.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'spe-detail')">1. Mẫu Câu Hỏi Chi Tiết (Asking for Details)</button>
+          <button class="tb" onclick="tab(this, 'spe-tour')">2. Bản Đồ Dẫn Khách Thăm Trường (School Tour)</button>
+          <button class="tb" onclick="tab(this, 'spe-present')">3. Thuyết Trình Ngôi Trường Yêu Thích</button>
+        </div>
+
+        <!-- 7.1 Asking for details -->
+        <div id="spe-detail" class="tpan on">
+          <div class="al al-i" style="margin-bottom:15px;">
+            🗣️ <strong>Everyday English: Asking for details:</strong> Luyện các mẫu câu hỏi thêm thông tin: <em>"Can you tell me more?", "Can you tell me why?", "Can you tell me how?"</em>
+          </div>
+          <div id="spe_dialogues_c"></div>
+        </div>
+
+        <!-- 7.2 Interactive School Tour -->
+        <div id="spe-tour" class="tpan">
+          <div class="al al-j" style="margin-bottom:15px;">
+            🏫 <strong>MÔ PHỎNG HƯỚNG DẪN VIÊN TRƯỜNG HỌC (Interactive School Tour Guide):</strong> Nhấp vào từng địa điểm trên bản đồ khuôn viên trường để xem thông tin nổi bật và nghe lời giới thiệu mẫu:
+          </div>
+
+          <div class="tour-grid" id="tour_spots_c"></div>
+
+          <div class="card" style="background:#EFF6FF; border-color:#BFDBFE; margin-top:12px;" id="tour_active_detail_box">
+            <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:6px;" id="tour_active_title">Hãy chọn một phòng chức năng ở trên</h4>
+            <p style="font-size:.9rem; color:#1E293B; line-height:1.5;" id="tour_active_desc">Nhấp vào thẻ để đóng vai hướng dẫn viên giới thiệu cơ sở vật chất cho bạn bè quốc tế!</p>
+            <button class="btn btn-p" id="tour_active_audio_btn" style="margin-top:10px; display:none;">🔊 Nghe Thuyết Minh Điểm Này</button>
+          </div>
+        </div>
+
+        <!-- 7.3 Presentation Cards -->
+        <div id="spe-present" class="tpan">
+          <div class="al al-d" style="margin-bottom:15px;">
+            🎤 <strong>Thuyết trình về ngôi trường yêu thích:</strong> Dựa vào các thẻ gợi ý bên dưới để luyện nói giới thiệu trường học:
+          </div>
+          <div id="presentation_cards_c"></div>
+
+          <div class="card" style="margin-top:20px; background:#F0FDF4; border-color:#BBF7D0;">
+            <h4 style="color:#065F46; font-size:.95rem; margin-bottom:8px;">📋 Bảng Tiêu Chí Tự Đánh Giá Nói (Speaking Rubric Checklist)</h4>
+            <label style="display:flex; align-items:center; gap:8px; font-size:.85rem; margin-bottom:6px; cursor:pointer;"><input type="checkbox"> Giới thiệu rõ tên trường, địa điểm, lịch sử hình thành</label>
+            <label style="display:flex; align-items:center; gap:8px; font-size:.85rem; margin-bottom:6px; cursor:pointer;"><input type="checkbox"> Sử dụng từ vựng cơ sở vật chất: science lab, computer room, library, gym, garden...</label>
+            <label style="display:flex; align-items:center; gap:8px; font-size:.85rem; margin-bottom:6px; cursor:pointer;"><input type="checkbox"> Sử dụng đúng giới từ thời gian và nơi chốn: in, on, at</label>
+            <label style="display:flex; align-items:center; gap:8px; font-size:.85rem; margin-bottom:6px; cursor:pointer;"><input type="checkbox"> Sử dụng mẫu câu hỏi chi tiết: "Can you tell me more / why / how?"</label>
+            <label style="display:flex; align-items:center; gap:8px; font-size:.85rem; cursor:pointer;"><input type="checkbox"> Phát âm chuẩn hai phụ âm /tʃ/ và /dʒ/</label>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. WRITING SECTION -->
+    <section id="sec-wri" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>✍️ Writing Skills: Sentence Building & Paragraph Writer</h2>
+          <p>Phần 1: Viết câu từ gợi ý. Phần 2: Hướng dẫn viết đoạn văn mô tả hoạt động ngoài trời ở trường học (~70 từ) từng bước.</p>
+        </div>
+
+        <div class="tabs">
+          <button class="tb on" onclick="tab(this, 'wri-cues')">1. Viết Câu Từ Gợi Ý (Cues)</button>
+          <button class="tb" onclick="tab(this, 'wri-para')">2. Dựng Đoạn Văn 4 Bước (~70 từ)</button>
+        </div>
+
+        <!-- 8.1 Cues -->
+        <div id="wri-cues" class="tpan on">
+          <div class="al al-i">
+            📌 Sử dụng các từ gợi ý để viết thành câu hoàn chỉnh đúng ngữ pháp Unit 6:
+          </div>
+          <div id="write_cues_c"></div>
+          <div style="display:flex; gap:10px; margin-top:15px;">
+            <button class="btn btn-p" onclick="checkWriteCues()">Kiểm Tra Các Câu</button>
+            <button class="btn btn-o" onclick="revealWriteCues()">Xem Gợi Ý Câu Mẫu</button>
+          </div>
+          <div id="write_cues_fb" class="fb"></div>
+        </div>
+
+        <!-- 8.2 Scaffolded Paragraph -->
+        <div id="wri-para" class="tpan">
+          <div class="al al-v">
+            ✉️ <strong>Đề bài:</strong> Viết một đoạn văn khoảng 70 từ về một hoạt động ngoài trời ở trường em (An outdoor activity at your school).<br>
+            👉 Hãy chọn từng ý phù hợp qua <strong>4 bước gợi mở</strong> để hệ thống tự động lắp ghép đoạn văn hoàn chỉnh:
+          </div>
+
+          <div class="para-stepper" id="para_stepper"></div>
+
+          <div id="para_step_content" style="margin-bottom:20px;"></div>
+
+          <div style="font-weight:700; color:var(--primary); font-size:.95rem; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center;">
+            <span>📄 Đoạn Văn Của Em (Live Assembled Paragraph):</span>
+            <span id="para_wc_badge" style="font-size:.82rem; font-weight:700; background:#EFF6FF; color:var(--primary); padding:3px 10px; border-radius:12px;">0 từ (Mục tiêu: 65 - 80 từ)</span>
+          </div>
+
+          <div class="assembled-canvas" id="assembled_para_box">
+            <span style="color:#94A3B8; font-style:italic;">Hãy chọn gợi ý ở các bước trên để đoạn văn của em hiện ra tại đây...</span>
+          </div>
+
+          <div style="display:flex; gap:10px; margin-top:15px; flex-wrap:wrap;">
+            <button class="btn btn-g" onclick="copyParaText()">📋 Sao Chép Đoạn Văn</button>
+            <button class="btn btn-o" onclick="resetParaScaffold()">🔄 Chọn Lại Từ Đầu</button>
+            <button class="btn btn-b" onclick="readParaAloud()">🔊 Đọc To Đoạn Văn</button>
+          </div>
+          <div id="para_copy_fb" class="fb"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. MOCK TESTS SECTION -->
+    <section id="sec-mt" class="sec">
+      <div class="card">
+        <div class="sh">
+          <h2>🏆 Mock Test: Đề Thi Thử Toàn Diện Unit 6</h2>
+          <p>Bộ đề 25 câu chuẩn cấu trúc kiểm tra định kỳ học kỳ 1 (Ngữ âm /tʃ/ - /dʒ/, Từ vựng trường học, Giới từ in/on/at, Tìm lỗi sai, Đọc hiểu & Viết lại câu) với đồng hồ 30 phút.</p>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; flex-wrap:wrap; gap:10px;">
+          <div class="timer-box">
+            <span>⏱️ Thời gian:</span>
+            <span id="mt_timer_display">30:00</span>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-p" id="timer_toggle_btn" onclick="toggleMTTimer()">Bắt đầu tính giờ</button>
+            <button class="btn btn-o" onclick="resetMTTimer()">Đặt lại giờ</button>
+          </div>
+        </div>
+
+        <div class="al al-i">
+          ⏳ Hãy đọc kỹ và chọn đáp án chính xác nhất cho 25 câu hỏi dưới đây:
+        </div>
+
+        <div id="mt_c"></div>
+
+        <div style="display:flex; gap:10px; margin-top:20px;">
+          <button class="btn btn-p" onclick="submitMT()">Nộp Bài Thi</button>
+          <button class="btn btn-o" onclick="resetMT()">Làm Lại Đề Thi</button>
+        </div>
+        <div id="mt_score_box"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="text-align:center; padding:20px; font-size:.82rem; color:var(--gray); border-top:1px solid #E2E8F0; background:#F8FAFC;">
+    Global Success English 7 • Unit 6: A Visit to a School Masterclass • Interactive Learning Platform
+  </footer>
+
+</div>
+
+<script>
+/* ==============================================================================
+   DATA REPOSITORY & HELPER UTILITIES
+============================================================================== */
+function shuf(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function playAudioText(txt) {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(txt);
+    u.lang = 'en-US';
+    u.rate = 0.9;
+    window.speechSynthesis.speak(u);
+  }
+}
+
+var PRE_VOC = [{"word": "school facilities", "ipa": "/skuːl fəˈsɪl.ə.tiz/", "pos": "n (plural)", "sentences": ["Our school has modern <strong>school facilities</strong> including a computer room, two science labs, and a spacious sports gym.", "The local government invested millions of dollars to upgrade the library and other <strong>school facilities</strong>.", "Students feel much more excited to study in an environment with clean and well-equipped <strong>school facilities</strong>."], "options": ["Quy chế thi cử học đường", "Cơ sở vật chất, trang thiết bị trường học", "Các bài tập về nhà", "Sách giáo khoa bổ trợ"], "correct": 1, "vn": "cơ sở vật chất trường học (phòng ốc, thư viện, thiết bị)", "clue": "facilities là các tòa nhà, phòng chức năng, trang thiết bị phục vụ học tập như thư viện, phòng thí nghiệm, sân bãi."}, {"word": "entrance examination", "ipa": "/ˈen.trəns ɪɡˌzæm.ɪˈneɪ.ʃən/", "pos": "n", "sentences": ["Thousands of ambitious students took the tough <strong>entrance examination</strong> to enter Quoc Hoc - Hue high school.", "You need to study hard and review all key subjects to pass the high school <strong>entrance examination</strong>.", "The result of the <strong>entrance examination</strong> will be officially announced on the school website next Monday."], "options": ["Bài kiểm tra 15 phút", "Kỳ thi tuyển sinh / thi đầu vào", "Lễ bế giảng năm học", "Buổi họp phụ huynh"], "correct": 1, "vn": "kỳ thi tuyển sinh, kỳ thi đầu vào", "clue": "entrance (sự vào) + examination (kỳ thi) = kỳ thi để được tuyển chọn vào một trường học."}, {"word": "gifted students", "ipa": "/ˈɡɪf.tɪd ˈstjuː.dənts/", "pos": "n (plural)", "sentences": ["Binh Minh Lower Secondary School is widely famous for nurturing <strong>gifted students</strong> in mathematics and science.", "The special training program helps <strong>gifted students</strong> develop their exceptional natural talents and creativity.", "Many <strong>gifted students</strong> from our school won prestigious national gold medals in the English Olympiad."], "options": ["Học sinh năng khiếu, học sinh chuyên", "Học sinh chuyển trường", "Học sinh cá biệt", "Học sinh tiểu học mới vào"], "correct": 0, "vn": "học sinh năng khiếu, học sinh giỏi xuất sắc", "clue": "gifted bắt nguồn từ 'gift' (món quà trời phú, năng khiếu bẩm sinh), chỉ những bạn có tài năng học tập nổi trội."}, {"word": "outdoor activities", "ipa": "/ˈaʊtˌdɔːr ækˈtɪv.ə.tiz/", "pos": "n (plural)", "sentences": ["Taking part in regular <strong>outdoor activities</strong> such as football and gardening keeps children healthy and cheerful.", "On Friday afternoons, members of the Go Green Club organize exciting <strong>outdoor activities</strong> in the community.", "The teacher encouraged everyone to put away their smartphones and join meaningful <strong>outdoor activities</strong>."], "options": ["Giờ kiểm tra trong lớp", "Các hoạt động ngoài trời", "Tiết học trực tuyến", "Buổi họp chi đoàn"], "correct": 1, "vn": "các hoạt động ngoài trời", "clue": "outdoor (bên ngoài trời) + activities (các hoạt động) như dọn vệ sinh sân trường, trồng cây, chơi thể thao."}, {"word": "midterm test", "ipa": "/ˌmɪdˈtɜːm test/", "pos": "n", "sentences": ["Our English <strong>midterm test</strong> usually covers all vocabulary and grammar from the first three units.", "Nam revised his notes carefully every evening to get a high mark in the upcoming math <strong>midterm test</strong>.", "The teacher returned our <strong>midterm test</strong> papers and gave helpful feedback on our common mistakes."], "options": ["Bài kiểm tra giữa kỳ", "Kỳ thi tốt nghiệp", "Bài tập về nhà hàng ngày", "Đề kiểm tra đầu giờ"], "correct": 0, "vn": "bài kiểm tra giữa học kỳ", "clue": "mid (ở giữa) + term (học kỳ) + test (bài kiểm tra) = bài thi đánh giá kiến thức giữa kỳ."}, {"word": "well-known", "ipa": "/ˌwel ˈnəʊn/", "pos": "adj", "sentences": ["Quoc Hoc - Hue is a <strong>well-known</strong> historic school where many famous Vietnamese leaders studied.", "Doctor Chu Van An is <strong>well-known</strong> as one of the most dedicated and respected teachers in Vietnamese history.", "This secondary school is <strong>well-known</strong> for its excellent sports facilities and green campus."], "options": ["Xa xôi hẻo lánh", "Nổi tiếng, được nhiều người biết đến", "Mới xây dựng gần đây", "Rất nghiêm khắc"], "correct": 1, "vn": "nổi tiếng, được biết đến rộng rãi (= famous)", "clue": "well-known đồng nghĩa với famous / renowned, chỉ địa danh hoặc con người được đông đảo công chúng biết đến."}, {"word": "science laboratory", "ipa": "/ˈsaɪ.əns ləˈbɒr.ə.tri/", "pos": "n", "sentences": ["Students wear white protective coats and safety goggles when doing experiments in the <strong>science laboratory</strong>.", "The newly renovated <strong>science laboratory</strong> is equipped with modern microscopes and test tubes.", "Our physics teacher demonstrated how light reflects through lenses right inside the <strong>science laboratory</strong>."], "options": ["Phòng thực hành / thí nghiệm khoa học", "Sân bóng đá nhân tạo", "Phòng y tế học đường", "Nhà ăn căng tin"], "correct": 0, "vn": "phòng thí nghiệm khoa học (science lab)", "clue": "laboratory (thường viết tắt là lab) là phòng chuyên dụng để thực hiện các thí nghiệm vật lý, hóa học, sinh học."}, {"word": "computer room", "ipa": "/kəmˈpjuː.tər ruːm/", "pos": "n", "sentences": ["We have lessons on Information Technology in the air-conditioned <strong>computer room</strong> twice a week.", "Students can access high-speed Internet in the <strong>computer room</strong> to search for project references.", "Remember to remove your shoes and keep quiet before entering the school <strong>computer room</strong>."], "options": ["Phòng máy tính / tin học", "Phòng hiệu bộ", "Phòng bảo vệ", "Nhà kho dụng cụ"], "correct": 0, "vn": "phòng máy tính, phòng tin học", "clue": "computer room là phòng trang bị hệ thống máy tính để học sinh học môn Tin học và tra cứu thông tin."}, {"word": "school library", "ipa": "/skuːl ˈlaɪ.brər.i/", "pos": "n", "sentences": ["There are thousands of fascinating storybooks, science magazines, and reference materials in our <strong>school library</strong>.", "Whenever it rains at break time, my friends and I love sitting quietly to read novels in the <strong>school library</strong>.", "You can borrow up to three books at a time using your digital <strong>school library</strong> card."], "options": ["Thư viện trường học", "Cửa hàng văn phòng phẩm", "Nhà xe học sinh", "Khu nội trú"], "correct": 0, "vn": "thư viện trường học", "clue": "library là nơi lưu trữ sách báo, tạp chí để học sinh và giáo viên đọc và mượn học tập."}, {"word": "gym", "ipa": "/dʒɪm/", "pos": "n", "sentences": ["When it rains heavily outside, our Physical Education class takes place inside the large school <strong>gym</strong>.", "The basketball tournament between grade 7 classes will be held in the indoor <strong>gym</strong> this Saturday.", "Our school <strong>gym</strong> has volleyball nets, badminton courts, and exercise equipment for students."], "options": ["Phòng tập thể chất / nhà thi đấu thể thao", "Hội trường âm nhạc", "Vườn thực nghiệm sinh học", "Phòng truyền thống"], "correct": 0, "vn": "phòng tập thể dục, nhà thi đấu thể thao trường học", "clue": "gym (viết tắt của gymnasium) là phòng thể thao trong nhà, có sàn gỗ và lưới bóng rổ, cầu lông."}, {"word": "school garden", "ipa": "/skuːl ˈɡɑː.dən/", "pos": "n", "sentences": ["Students in the Green Club water tomatoes and weed the flower beds in the <strong>school garden</strong> every Friday.", "The fresh green vegetables harvested from our <strong>school garden</strong> are supplied directly to the canteen.", "Walking around the lush <strong>school garden</strong> during recess helps students relax their eyes and mind."], "options": ["Vườn trường (trồng rau và hoa)", "Khu vực để xe", "Bể bơi ngoài trời", "Hành lang lớp học"], "correct": 0, "vn": "vườn trường", "clue": "school garden là mảnh đất trong khuôn viên trường nơi giáo viên và học sinh trồng rau xanh, hoa và cây cảnh."}, {"word": "playground", "ipa": "/ˈpleɪ.ɡraʊnd/", "pos": "n", "sentences": ["During recess, the school <strong>playground</strong> is bustling with kids skipping rope, playing shuttlecock, and chatting.", "The primary school renovated its spacious <strong>playground</strong> with safe rubber mats and football goalposts.", "Line up neatly in the central <strong>playground</strong> for the Monday morning flag-raising ceremony."], "options": ["Sân chơi, sân trường", "Phòng ăn bán trú", "Phòng giáo viên", "Cổng bảo vệ"], "correct": 0, "vn": "sân trường, sân chơi", "clue": "playground là khoảng sân rộng ngoài trời để học sinh vui chơi giải trí trong giờ ra chơi."}, {"word": "Imperial Academy", "ipa": "/ɪmˈpɪə.ri.əl əˈkæd.ə.mi/", "pos": "n", "sentences": ["The <strong>Imperial Academy</strong> (Quoc Tu Giam) is regarded as the very first university of Viet Nam.", "Established in 1076, the <strong>Imperial Academy</strong> educated thousands of talented scholars and royal mandarins.", "Visitors from all over the world admire the ancient wooden architecture of the <strong>Imperial Academy</strong> in Ha Noi."], "options": ["Quốc Tử Giám (trường đại học đầu tiên)", "Nhà hát lớn Hà Nội", "Bảo tàng lịch sử quân sự", "Cột cờ Hà Nội"], "correct": 0, "vn": "Quốc Tử Giám (trường đại học đầu tiên của Việt Nam)", "clue": "Imperial (hoàng gia) + Academy (học viện) = Quốc Tử Giám, thành lập năm 1076 thời vua Lý Nhân Tông."}, {"word": "Temple of Literature", "ipa": "/ˈtem.pəl əv ˈlɪt.rə.tʃər/", "pos": "n", "sentences": ["The <strong>Temple of Literature</strong> (Van Mieu) was built in 1070 to honour Confucius and dedicated scholars.", "Before important national exams, thousands of 12th graders visit the <strong>Temple of Literature</strong> to pray for good luck.", "Inside the <strong>Temple of Literature</strong>, you can see 82 doctor's stone tablets carried on the backs of giant tortoises."], "options": ["Văn Miếu", "Chùa Một Cột", "Đền Ngọc Sơn", "Hồ Hoàn Kiếm"], "correct": 0, "vn": "Văn Miếu (nơi thờ Khổng Tử và tôn vinh đạo học)", "clue": "Temple of Literature là Văn Miếu, quần thể di tích văn hóa lịch sử hàng đầu tại thủ đô Hà Nội."}, {"word": "surround", "ipa": "/səˈraʊnd/", "pos": "v", "sentences": ["Tall green pine trees and colourful flower beds <strong>surround</strong> the historic school building.", "The third courtyard of the Temple of Literature <strong>surrounds</strong> a clear pond named the Well of Heavenly Clarity.", "A peaceful ancient brick wall <strong>surrounds</strong> the entire campus of the lower secondary school."], "options": ["Phá hủy hoàn toàn", "Bao quanh, vây quanh", "Dời sang nơi khác", "Sơn sửa lại"], "correct": 1, "vn": "bao quanh, vây quanh", "clue": "surround là động từ chỉ trạng thái bao bọc bốn phía xung quanh một địa điểm hay sự vật."}, {"word": "take part in", "ipa": "/teɪk pɑːt ɪn/", "pos": "phrasal v", "sentences": ["All students are eagerly encouraged to <strong>take part in</strong> the annual sports festival next Friday.", "Do you want to <strong>take part in</strong> our school's Go Green environmental club this semester?", "She loves to <strong>take part in</strong> musical performances and drama plays on Teachers' Day."], "options": ["Từ bỏ, rút lui", "Tham gia vào (= participate in)", "Quan sát từ xa", "Chỉ trích phản đối"], "correct": 1, "vn": "tham gia vào, tham dự (= participate in)", "clue": "take part in là cụm động từ rất thông dụng chỉ hành động gia nhập, hòa mình vào một hoạt động chung."}];
+var VOC = [{"w": "school facilities", "ipa": "/skuːl fəˈsɪl.ə.tiz/", "t": "noun", "v": "cơ sở vật chất trường học", "d": "The buildings, rooms, and equipment provided at a school.", "ex": "Our school has modern facilities such as a library and computer room.", "svg_key": "school_facilities"}, {"w": "entrance exam", "ipa": "/ˈen.trəns ɪɡˌzæm/", "t": "noun", "v": "kỳ thi tuyển sinh / đầu vào", "d": "An examination that you take to be accepted into a school.", "ex": "You must pass the entrance exam to study at Quoc Hoc.", "svg_key": "entrance_exam"}, {"w": "gifted students", "ipa": "/ˈɡɪf.tɪd ˈstjuː.dənts/", "t": "noun", "v": "học sinh năng khiếu, học sinh chuyên", "d": "Students with exceptional natural talent and high intelligence.", "ex": "The school provides advanced training for gifted students.", "svg_key": "gifted_students"}, {"w": "outdoor activities", "ipa": "/ˈaʊtˌdɔːr ækˈtɪv.ə.tiz/", "t": "noun", "v": "hoạt động ngoài trời", "d": "Educational or fun activities done outside the classroom.", "ex": "Students clean the streets and garden during outdoor activities.", "svg_key": "outdoor_activities"}, {"w": "midterm test", "ipa": "/ˌmɪdˈtɜːm test/", "t": "noun", "v": "bài kiểm tra giữa kỳ", "d": "An exam taken in the middle of an academic school term.", "ex": "The English midterm test covers the first three units.", "svg_key": "midterm_test"}, {"w": "well-known", "ipa": "/ˌwel ˈnəʊn/", "t": "adj", "v": "nổi tiếng (= famous)", "d": "Known, recognized, or respected by many people.", "ex": "Chu Van An is a well-known educator in Vietnamese history.", "svg_key": "gifted_students"}, {"w": "science lab", "ipa": "/ˈsaɪ.əns læb/", "t": "noun", "v": "phòng thí nghiệm khoa học", "d": "A special room equipped for scientific experiments.", "ex": "We study biology experiments in the science lab.", "svg_key": "science_lab"}, {"w": "computer room", "ipa": "/kəmˈpjuː.tər ruːm/", "t": "noun", "v": "phòng máy tính / tin học", "d": "A classroom equipped with computers connected to the Internet.", "ex": "We learn how to use the Internet in the computer room.", "svg_key": "computer_room"}, {"w": "school library", "ipa": "/skuːl ˈlaɪ.brər.i/", "t": "noun", "v": "thư viện trường học", "d": "A room holding a collection of books and study resources.", "ex": "There are many books and magazines in the school library.", "svg_key": "school_library"}, {"w": "gym", "ipa": "/dʒɪm/", "t": "noun", "v": "phòng thể dục / nhà thể chất", "d": "A large indoor hall used for sports and physical training.", "ex": "We have school meetings and PE in the gym when it rains.", "svg_key": "gym"}, {"w": "school garden", "ipa": "/skuːl ˈɡɑː.dən/", "t": "noun", "v": "vườn trường", "d": "An area of land in a school used for growing vegetables and flowers.", "ex": "Our club waters the vegetables in the school garden.", "svg_key": "school_garden"}, {"w": "playground", "ipa": "/ˈpleɪ.ɡraʊnd/", "t": "noun", "v": "sân trường, sân chơi", "d": "An outdoor area at a school for children to play during recess.", "ex": "Children play football in the school playground at break time.", "svg_key": "playground"}, {"w": "Imperial Academy", "ipa": "/ɪmˈpɪə.ri.əl əˈkæd.ə.mi/", "t": "noun", "v": "Quốc Tử Giám", "d": "The first national university of Viet Nam established in 1076.", "ex": "Quoc Tu Giam is known as the Imperial Academy.", "svg_key": "imperial_academy"}, {"w": "Temple of Literature", "ipa": "/ˈtem.pəl əv ˈlɪt.rə.tʃər/", "t": "noun", "v": "Văn Miếu", "d": "A historic temple in Hanoi dedicated to Confucius and scholars.", "ex": "The Temple of Literature was originally built in 1070.", "svg_key": "temple_of_literature"}, {"w": "timetable", "ipa": "/ˈtaɪmˌteɪ.bəl/", "t": "noun", "v": "thời khóa biểu", "d": "A schedule showing the times and days subjects take place.", "ex": "Check your timetable to see what classroom you have maths in.", "svg_key": "timetable"}, {"w": "Go Green Club", "ipa": "/ɡəʊ ɡriːn klʌb/", "t": "noun", "v": "Câu lạc bộ Vì Môi Trường", "d": "A school club dedicated to environmental protection and recycling.", "ex": "Members of the Go Green Club clean streets on Saturday.", "svg_key": "go_green_club"}];
+var VOC_CAT = {"items": [{"text": "computer room", "grp": "facilities"}, {"text": "science lab", "grp": "facilities"}, {"text": "school library", "grp": "facilities"}, {"text": "indoor gym", "grp": "facilities"}, {"text": "school garden", "grp": "facilities"}, {"text": "playground", "grp": "facilities"}, {"text": "entrance examination", "grp": "activities"}, {"text": "midterm test", "grp": "activities"}, {"text": "outdoor activities", "grp": "activities"}, {"text": "watering vegetables", "grp": "activities"}, {"text": "recycling bottles", "grp": "activities"}, {"text": "taking school photos", "grp": "activities"}, {"text": "Quoc Hoc - Hue", "grp": "heritage"}, {"text": "Temple of Literature", "grp": "heritage"}, {"text": "Imperial Academy", "grp": "heritage"}, {"text": "Wilson High School", "grp": "heritage"}, {"text": "Binh Minh Secondary School", "grp": "heritage"}, {"text": "Chu Van An School", "grp": "heritage"}]};
+var VMC = [{"q": "To study at Quoc Hoc - Hue or other prestigious schools, students must pass a difficult ________.", "o": ["outdoor activity", "entrance examination", "school timetable", "library card"], "a": 1, "e": "Để vào học tại trường chuyên Quốc Học Huế, học sinh phải vượt qua kỳ thi tuyển sinh (entrance examination)."}, {"q": "Our school has modern ________ including air-conditioned computer rooms and a big swimming pool.", "o": ["facilities", "examinations", "uniforms", "homeworks"], "a": 0, "e": "Cơ sở vật chất của trường học như phòng máy tính, bể bơi được gọi là school facilities."}, {"q": "The English ________ usually covers the vocabulary and grammar of the first three units.", "o": ["midterm test", "playground", "sports hall", "timetable"], "a": 0, "e": "Bài kiểm tra giữa kỳ (midterm test) thường bao quát kiến thức của 3 bài đầu tiên."}, {"q": "Members of the Go Green Club take part in many ________ such as planting trees and cleaning streets.", "o": ["indoor desks", "outdoor activities", "computer games", "maths formulas"], "a": 1, "e": "Trồng cây, dọn vệ sinh đường phố là các hoạt động ngoài trời (outdoor activities)."}, {"q": "Quoc Hoc - Hue is one of the most famous schools for ________ students in Viet Nam.", "o": ["gifted", "lazy", "naughty", "ordinary"], "a": 0, "e": "Trường Quốc Học Huế là trường trung học nổi tiếng dành cho học sinh năng khiếu/học sinh chuyên (gifted students)."}, {"q": "We learn how to write software programs and use the Internet in the ________ twice a week.", "o": ["gym", "computer room", "garden", "canteen"], "a": 1, "e": "Học sinh học Tin học và sử dụng Internet trong phòng máy tính (computer room)."}, {"q": "When it rains heavily, students gather in the indoor ________ for their physical education class.", "o": ["gym", "garden", "pond", "lake"], "a": 0, "e": "Khi trời mưa, các tiết thể dục diễn ra bên trong phòng thể chất/nhà thi đấu (gym)."}, {"q": "Van Mieu - Quoc Tu Giam is regarded as the first ________ of Viet Nam, established in 1076.", "o": ["hospital", "university", "cinema", "railway station"], "a": 1, "e": "Quốc Tử Giám được xem là trường đại học (university) đầu tiên của Việt Nam."}, {"q": "Students can borrow English storybooks and read newspapers in the quiet ________.", "o": ["school library", "playground", "science lab", "stadium"], "a": 0, "e": "Đọc sách và mượn tài liệu diễn ra tại thư viện trường học (school library)."}, {"q": "Doctor Chu Van An was a ________ educator who dedicated his entire life to teaching students.", "o": ["well-known", "careless", "boring", "useless"], "a": 0, "e": "Thầy giáo Chu Văn An là một nhà giáo nổi tiếng, đức cao vọng trọng (well-known educator)."}];
+var VCCQ = [{"q": "What makes a 'gifted student' different from an average student?", "o": ["They only play sports and never read any books.", "They demonstrate exceptional natural talent, high intellect, and strong academic dedication.", "They live very far away from the school campus.", "They are not required to take any exams."], "a": 1, "e": "Gifted students là học sinh năng khiếu, có tố chất trí tuệ vượt trội và đam mê học tập nghiên cứu."}, {"q": "When do you take an 'entrance examination' compared to a 'midterm test'?", "o": ["An entrance exam is taken before being admitted to a school, while a midterm test is taken halfway through a term.", "An entrance exam is only taken during the summer holidays after graduation.", "They are identical tests with the exact same purpose.", "A midterm test is only taken once in a lifetime."], "a": 0, "e": "Entrance exam là kỳ thi tuyển sinh đầu vào (trước khi vào trường), còn Midterm test là bài thi giữa kỳ (trong quá trình học)."}, {"q": "Do 'school facilities' refer to the students and teachers, or the buildings and equipment?", "o": ["They refer only to the teachers and principals.", "They refer to the physical buildings, classrooms, labs, libraries, and educational equipment.", "They refer exclusively to textbooks and notebooks.", "They refer to the school uniform."], "a": 1, "e": "School facilities là toàn bộ cơ sở vật chất, phòng học, trang thiết bị kỹ thuật phục vụ cho việc dạy và học."}, {"q": "Which of the following is considered an 'outdoor activity' at school?", "o": ["Taking a 15-minute multiple choice test at your desk.", "Planting trees in the school garden and cleaning the schoolyard.", "Watching an English documentary video in the computer lab.", "Sleeping in the dormitory room."], "a": 1, "e": "Hoạt động ngoài trời (outdoor activity) diễn ra trong không gian mở như sân trường, vườn trường (trồng cây, dọn dẹp vệ sinh)."}, {"q": "Why is the Imperial Academy (Quoc Tu Giam) celebrated as a historic relic?", "o": ["Because it was the first modern shopping mall in Asia.", "Because it was the first national tertiary training university of Viet Nam, founded in 1076.", "Because it was built just ten years ago.", "Because it only sells souvenirs to foreign tourists."], "a": 1, "e": "Quốc Tử Giám là di tích lịch sử vô giá vì đây là trường đại học đầu tiên của Việt Nam, nơi đào tạo nhân tài cho đất nước từ năm 1076."}];
+var PRON = [{"w": "cherry", "snd": "ch"}, {"w": "cheaper", "snd": "ch"}, {"w": "children", "snd": "ch"}, {"w": "lunch", "snd": "ch"}, {"w": "teacher", "snd": "ch"}, {"w": "chicken", "snd": "ch"}, {"w": "chop", "snd": "ch"}, {"w": "chair", "snd": "ch"}, {"w": "chalk", "snd": "ch"}, {"w": "cheese", "snd": "ch"}, {"w": "much", "snd": "ch"}, {"w": "watch", "snd": "ch"}, {"w": "jam", "snd": "j"}, {"w": "gym", "snd": "j"}, {"w": "juice", "snd": "j"}, {"w": "large", "snd": "j"}, {"w": "project", "snd": "j"}, {"w": "intelligent", "snd": "j"}, {"w": "orange", "snd": "j"}, {"w": "village", "snd": "j"}, {"w": "heritage", "snd": "j"}, {"w": "engineer", "snd": "j"}, {"w": "giant", "snd": "j"}, {"w": "age", "snd": "j"}];
+var PRON_MC = [{"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["<u>ch</u>erry", "tea<u>ch</u>er", "<u>ch</u>ildren", "en<u>g</u>ineer"], "a": 3, "e": "engineer có âm /dʒ/, ba từ còn lại (cherry, teacher, children) có âm /tʃ/.", "help_ipa": "cherry /ˈtʃer.i/, teacher /ˈtiː.tʃər/, children /ˈtʃɪl.drən/, engineer /ˌen.dʒɪˈnɪər/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["<u>j</u>am", "<u>j</u>uice", "<u>ch</u>icken", "<u>g</u>ym"], "a": 2, "e": "chicken có âm /tʃ/, ba từ còn lại (jam, juice, gym) có âm /dʒ/.", "help_ipa": "jam /dʒæm/, juice /dʒuːs/, chicken /ˈtʃɪk.ɪn/, gym /dʒɪm/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["<u>ch</u>eaper", "lun<u>ch</u>", "lar<u>ge</u>", "<u>ch</u>air"], "a": 2, "e": "large có âm /dʒ/, ba từ còn lại (cheaper, lunch, chair) có âm /tʃ/.", "help_ipa": "cheaper /ˈtʃiː.pər/, lunch /lʌntʃ/, large /lɑːdʒ/, chair /tʃeər/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["villa<u>ge</u>", "oran<u>ge</u>", "herita<u>ge</u>", "mu<u>ch</u>"], "a": 3, "e": "much có âm /tʃ/, ba từ còn lại (village, orange, heritage) có âm /dʒ/.", "help_ipa": "village /ˈvɪl.ɪdʒ/, orange /ˈɒr.ɪndʒ/, heritage /ˈher.ɪ.tɪdʒ/, much /mʌtʃ/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["pro<u>j</u>ect", "<u>ch</u>op", "<u>ch</u>eese", "<u>ch</u>alk"], "a": 0, "e": "project có âm /dʒ/, ba từ còn lại (chop, cheese, chalk) có âm /tʃ/.", "help_ipa": "project /ˈprɒdʒ.ekt/, chop /tʃɒp/, cheese /tʃiːz/, chalk /tʃɔːk/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["intelli<u>g</u>ent", "wat<u>ch</u>", "<u>g</u>iant", "a<u>ge</u>"], "a": 1, "e": "watch có âm /tʃ/, ba từ còn lại (intelligent, giant, age) có âm /dʒ/.", "help_ipa": "intelligent /ɪnˈtel.ɪ.dʒənt/, watch /wɒtʃ/, giant /ˈdʒaɪ.ənt/, age /eɪdʒ/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["<u>ch</u>emistry", "<u>ch</u>icken", "<u>ch</u>erry", "<u>ch</u>air"], "a": 0, "e": "chemistry có âm /k/ (/ˈkem.ɪ.stri/), ba từ còn lại có âm /tʃ/.", "help_ipa": "chemistry /ˈkem.ɪ.stri/, chicken /ˈtʃɪk.ɪn/, cherry /ˈtʃer.i/, chair /tʃeər/"}, {"q": "Chọn từ có phần gạch chân phát âm khác với các từ còn lại:", "o": ["s<u>ch</u>ool", "s<u>ch</u>olar", "a<u>ch</u>e", "<u>ch</u>ance"], "a": 3, "e": "chance có âm /tʃ/, ba từ còn lại (school, scholar, ache) chữ ch phát âm là /k/.", "help_ipa": "school /skuːl/, scholar /ˈskɒl.ər/, ache /eɪk/, chance /tʃɑːns/"}];
+var GUN = [{"words": ["The", "school", "year", "usually", "starts", "on", "September", "5th."], "ans": "The school year usually starts on September 5th."}, {"words": ["We", "have", "English", "lessons", "in", "the", "morning."], "ans": "We have English lessons in the morning."}, {"words": ["Her", "classroom", "is", "on", "the", "third", "floor."], "ans": "Her classroom is on the third floor."}, {"words": ["Students", "play", "football", "in", "the", "playground", "at", "recess."], "ans": "Students play football in the playground at recess."}, {"words": ["My", "sister", "usually", "has", "lunch", "at", "school."], "ans": "My sister usually has lunch at school."}, {"words": ["Quoc", "Hoc", "was", "founded", "in", "Hue", "in", "1896."], "ans": "Quoc Hoc was founded in Hue in 1896."}, {"words": ["The", "members", "clean", "the", "streets", "on", "Saturday", "afternoons."], "ans": "The members clean the streets on Saturday afternoons."}, {"words": ["We", "water", "vegetables", "in", "the", "school", "garden."], "ans": "We water vegetables in the school garden."}];
+var GBUILDER = [{"origin": "Schools in England start at 9 a.m. and finish at 4 p.m.", "prompt": "Chọn câu viết lại đúng nhất về thời gian học:", "options": ["In England, school hours are from 9 a.m. to 4 p.m.", "In England, schools start on 9 a.m. and finish on 4 p.m.", "In England, school hours are between 9 a.m. to 4 p.m.", "In England, schools start in 9 a.m. and finish in 4 p.m."], "correct": 0, "rule": "Cấu trúc chỉ khoảng thời gian: from [time] to [time]. Giờ giấc cụ thể dùng giới từ 'at'."}, {"origin": "They founded Quoc Hoc - Hue in the year 1896.", "prompt": "Viết lại câu ở thể bị động (Passive voice):", "options": ["Quoc Hoc - Hue was founded in 1896.", "Quoc Hoc - Hue is founded on 1896.", "Quoc Hoc - Hue were founded at 1896.", "Quoc Hoc - Hue was found in 1896."], "correct": 0, "rule": "Quoc Hoc - Hue là danh từ số ít ở quá khứ: was founded in + năm (1896)."}, {"origin": "When do you celebrate Vietnamese Teachers' Day?", "prompt": "Chọn câu trả lời đúng ngữ pháp nhất:", "options": ["We celebrate it on November 20th.", "We celebrate it in November 20th.", "We celebrate it at November 20th.", "We celebrate it on November."], "correct": 0, "rule": "Có ngày cụ thể (ngày 20 tháng 11) bắt buộc dùng giới từ 'on': on November 20th."}, {"origin": "Her classroom is located on the third floor of that modern building.", "prompt": "Đặt câu hỏi về vị trí tầng của phòng học:", "options": ["Which floor is her classroom on?", "What floor does her classroom on?", "Where floor is her classroom in?", "How many floor is her classroom on?"], "correct": 0, "rule": "Hỏi về số tầng: Which floor is + S + on?"}, {"origin": "Tom is not in his office at the moment because it is his lunch break.", "prompt": "Chọn câu viết lại với giới từ chỉ nơi chốn và thời gian chính xác:", "options": ["Tom is having his lunch break at present.", "Tom is on work in his office right now.", "Tom is in his lunch break at the office.", "Tom is at his office on the moment."], "correct": 0, "rule": "Cụm từ cố định: at the moment = at present (vào lúc này)."}, {"origin": "The school library has a lot of modern books and computers.", "prompt": "Viết lại câu sử dụng cấu trúc 'There are...':", "options": ["There are a lot of modern books and computers in the school library.", "There is a lot of modern books and computers in the school library.", "There are a lot of modern books and computers on the school library.", "There are a lot of modern books and computers at the school library."], "correct": 0, "rule": "Books and computers là danh từ số nhiều -> There are. Trong không gian thư viện dùng giới từ 'in the school library'."}];
+var WFD = [{"root": "educate", "v": "educate", "n": "education, educator", "adj": "educational", "adv": "educationally", "vn": "Giáo dục, đào tạo; nền giáo dục; mang tính giáo dục", "colloc": "higher education, educational institution, physical education (PE)", "clue": "Hậu tố N: -tion | Adj: -al | Adv: -ally"}, {"root": "intelligence", "v": "—", "n": "intelligence", "adj": "intelligent", "adv": "intelligently", "vn": "Trí thông minh; thông minh, sáng dạ", "colloc": "intelligent student, artificial intelligence (AI)", "clue": "Hậu tố N: -ence | Adj: -ent | Adv: -ently"}, {"root": "equip", "v": "equip", "n": "equipment", "adj": "equipped, well-equipped", "adv": "—", "vn": "Trang bị; trang thiết bị (danh từ không đếm được)", "colloc": "modern equipment, well-equipped laboratory", "clue": "Hậu tố N: -ment (không đếm được) | Adj: well-equipped"}, {"root": "history", "v": "—", "n": "history, historian", "adj": "historic, historical", "adv": "historically", "vn": "Lịch sử; nhà sử học; mang tính lịch sử quan trọng", "colloc": "historic school, historical monument, study history", "clue": "Historic: có ý nghĩa trọng đại | Historical: thuộc lịch sử"}, {"root": "fame", "v": "—", "n": "fame", "adj": "famous, well-known", "adv": "famously", "vn": "Danh tiếng, sự nổi tiếng; nổi tiếng vì", "colloc": "be famous for, international fame", "clue": "Tính từ: famous + for + N/V-ing (= renowned for)"}, {"root": "compete", "v": "compete", "n": "competition, competitor", "adj": "competitive", "adv": "competitively", "vn": "Thi đấu, cạnh tranh; cuộc thi; mang tính cạnh tranh", "colloc": "competitive entrance exam, sports competition", "clue": "Hậu tố N: -tion (cuộc thi), -tor (thí sinh) | Adj: -ive"}, {"root": "examine", "v": "examine", "n": "examination, exam, examiner", "adj": "examinable", "adv": "—", "vn": "Kiểm tra, sát hạch; kỳ thi; giám khảo", "colloc": "entrance examination, pass/fail an exam, midterm exam", "clue": "Hậu tố N: -ation (kỳ thi), -er (giám khảo)"}, {"root": "act", "v": "act", "n": "activity, activities, action", "adj": "active", "adv": "actively", "vn": "Hành động; hoạt động; năng động, tích cực", "colloc": "outdoor activities, take an active part in", "clue": "Hậu tố N: -ity (số nhiều: -ities) | Adj: -ive | Adv: -ly"}, {"root": "surround", "v": "surround", "n": "surroundings", "adj": "surrounding, surrounded", "adv": "—", "vn": "Bao quanh; không gian phụ cận; được bao quanh", "colloc": "be surrounded by green trees, peaceful surroundings", "clue": "Bị động: be surrounded by... | N: surroundings (luôn số nhiều)"}, {"root": "locate", "v": "locate", "n": "location", "adj": "located", "adv": "—", "vn": "Định vị; vị trí, địa điểm; tọa lạc ở", "colloc": "picturesque location, be located in/on/at", "clue": "Bị động chỉ vị trí: be located in Hue / on the riverbank"}, {"root": "regard", "v": "regard", "n": "regard", "adj": "regarded", "adv": "regardless", "vn": "Coi là, tôn kính; được xem là", "colloc": "be regarded as the first university of Viet Nam", "clue": "Cấu trúc: be regarded as + N (được xem là...)"}, {"root": "origin", "v": "originate", "n": "origin", "adj": "original", "adv": "originally", "vn": "Nguồn gốc; nguyên bản; ban đầu, khởi đầu", "colloc": "originally founded in 1896, country of origin", "clue": "Trạng từ: originally + founded/built"}, {"root": "nation", "v": "nationalize", "n": "nation, nationality", "adj": "national, international", "adv": "nationally, internationally", "vn": "Quốc gia; quốc tịch; thuộc quốc gia; quốc tế", "colloc": "national curriculum, international school", "clue": "Hậu tố Adj: -al (national), tiền tố inter- (quốc tế)"}, {"root": "culture", "v": "—", "n": "culture", "adj": "cultural", "adv": "culturally", "vn": "Văn hóa; mang tính văn hóa", "colloc": "cultural heritage, cultural exchange, rich culture", "clue": "Hậu tố Adj: -al (cultural) đứng trước danh từ"}, {"root": "tradition", "v": "—", "n": "tradition", "adj": "traditional", "adv": "traditionally", "vn": "Truyền thống; thuộc về truyền thống", "colloc": "traditional school uniform, long-standing tradition", "clue": "Hậu tố Adj: -al (traditional) đứng trước danh từ"}, {"root": "science", "v": "—", "n": "science, scientist", "adj": "scientific", "adv": "scientifically", "vn": "Khoa học; nhà khoa học; mang tính khoa học", "colloc": "science laboratory, scientific experiment", "clue": "Hậu tố N người: -ist (scientist) | Adj: -ific"}, {"root": "celebrate", "v": "celebrate", "n": "celebration", "adj": "celebrated", "adv": "—", "vn": "Kỷ niệm, ăn mừng; lễ kỷ niệm; trứ danh", "colloc": "Teacher's Day celebration, celebrate founding anniversary", "clue": "Hậu tố N: -tion (buổi lễ kỷ niệm)"}, {"root": "differ", "v": "differ", "n": "difference", "adj": "different", "adv": "differently", "vn": "Khác nhau; sự khác biệt; khác biệt", "colloc": "be different from, make a difference", "clue": "Giới từ: different from | Hậu tố N: -ence"}, {"root": "success", "v": "succeed", "n": "success", "adj": "successful", "adv": "successfully", "vn": "Thành công; sự thành công; thành công", "colloc": "Global Success, pass the entrance exam successfully", "clue": "Hậu tố Adj: -ful | Adv: -fully | V: succeed in"}, {"root": "peace", "v": "—", "n": "peace", "adj": "peaceful", "adv": "peacefully", "vn": "Hòa bình, yên bình; thanh bình", "colloc": "peaceful campus, peaceful environment", "clue": "Hậu tố Adj: -ful (peaceful) | Adv: -fully"}];
+var WFS = [{"word": "education", "pos": "n"}, {"word": "intelligence", "pos": "n"}, {"word": "equipment", "pos": "n"}, {"word": "competition", "pos": "n"}, {"word": "educate", "pos": "v"}, {"word": "compete", "pos": "v"}, {"word": "examine", "pos": "v"}, {"word": "surround", "pos": "v"}, {"word": "intelligent", "pos": "adj"}, {"word": "historic", "pos": "adj"}, {"word": "competitive", "pos": "adj"}, {"word": "successful", "pos": "adj"}, {"word": "originally", "pos": "adv"}, {"word": "actively", "pos": "adv"}, {"word": "intelligently", "pos": "adv"}, {"word": "famously", "pos": "adv"}];
+var WFG = [{"sent": "Quoc Hoc - Hue is one of the most prestigious ________ institutions in Viet Nam. (EDUCATE)", "ans": "educational", "hint": "Trước danh từ 'institutions' cần một Tính từ (Adjective): educational (mang tính giáo dục)."}, {"sent": "The students in our gifted school are hard-working and ________. (INTELLIGENCE)", "ans": "intelligent", "hint": "Cần một Tính từ (Adjective) song hành với 'hard-working' qua liên từ 'and': intelligent (thông minh)."}, {"sent": "The new physics and chemistry labs have plenty of modern scientific ________. (EQUIP)", "ans": "equipment", "hint": "Sau tính từ 'scientific' cần một Danh từ không đếm được: equipment (trang thiết bị)."}, {"sent": "Van Mieu - Quoc Tu Giam is a proud ________ symbol of Vietnamese culture and tradition. (HISTORY)", "ans": "historic", "hint": "Trước danh từ 'symbol' cần Tính từ mang nghĩa 'có ý nghĩa lịch sử trọng đại': historic."}, {"sent": "To study at Quoc Hoc - Hue, candidates must pass a very ________ entrance exam. (COMPETE)", "ans": "competitive", "hint": "Trước cụm danh từ 'entrance exam' cần một Tính từ: competitive (cạnh tranh, gắt gao)."}, {"sent": "The nervous students waited silently outside the ________ room. (EXAMINE)", "ans": "examination", "hint": "Cụm danh từ ghép chỉ nơi chốn: examination room (phòng thi / phòng sát hạch)."}, {"sent": "Doctor Chu Van An is widely ________ as one of the greatest educators in our nation. (REGARD)", "ans": "regarded", "hint": "Cấu trúc câu bị động: be regarded as (được coi là, được vinh danh là)."}, {"sent": "Taking an ________ part in outdoor activities helps students stay healthy and energetic. (ACT)", "ans": "active", "hint": "Cụm từ cố định: take an active part in (tham gia một cách tích cực vào...)."}, {"sent": "The ancient school campus is peacefully ________ by century-old shady trees. (SURROUND)", "ans": "surrounded", "hint": "Thể bị động: is surrounded by (được bao quanh bởi...)."}, {"sent": "Our lower secondary school was ________ founded in the late nineteenth century. (ORIGIN)", "ans": "originally", "hint": "Đứng trước động từ quá khứ phân từ 'founded' cần một Trạng từ (Adverb): originally (ban đầu)."}, {"sent": "Students and teachers gathered happily to celebrate Teacher's Day in a joyful ________. (CELEBRATE)", "ans": "celebration", "hint": "Sau mạo từ 'a' và tính từ 'joyful' cần một Danh từ số ít: celebration (buổi lễ kỷ niệm)."}, {"sent": "Wilson High School is a famous ________ secondary school with students from over 30 countries. (NATION)", "ans": "international", "hint": "Trước danh từ 'secondary school' cần Tính từ: international (quốc tế) vì có học sinh từ hơn 30 quốc gia."}];
+var READ1 = {"title": "Quoc Hoc - Hue: A Prestigious Historic School", "text": "Quoc Hoc - Hue is one of the oldest and most prestigious schools in Viet Nam. It is located on the picturesque bank of the Huong River, in Hue City. Founded in 1896, it originally served as a special royal school for children from noble and royal families. Many well-known historical figures and national leaders such as Ho Chi Minh, Vo Nguyen Giap, and poet Xuan Dieu studied there during their youth.\n\nNowadays, the school is a top-ranking secondary school for gifted students. The students are highly intelligent, creative, and study hard. In order to attend Quoc Hoc, candidates have to pass a rigorous entrance examination. The school campus features over 50 spacious classrooms equipped with smart TVs, projectors, and computers. Furthermore, it boasts an Olympic-size swimming pool, a large school library, two modern English labs, four computer rooms, and lush gardens. Quoc Hoc - Hue is rightfully celebrated as one of the largest, oldest, and most beautiful schools in Viet Nam.", "questions": [{"q": "Where is Quoc Hoc - Hue located?", "o": ["In the crowded center of Ha Noi capital", "On the picturesque bank of the Huong River in Hue City", "In the highlands of Da Lat city", "On the coast of Da Nang city"], "a": 1, "clue": "Trích dẫn dòng 2: 'It is located on the picturesque bank of the Huong River, in Hue City.'"}, {"q": "When was Quoc Hoc - Hue founded?", "o": ["In 1070", "In 1076", "In 1896", "In 1990"], "a": 2, "clue": "Trích dẫn dòng 3: 'Founded in 1896, it originally served as a special royal school...'"}, {"q": "Who were some of the well-known figures who studied at the school?", "o": ["Confucius and his disciples", "Ho Chi Minh, Vo Nguyen Giap, and Xuan Dieu", "Foreign exchange students from the UK", "Famous modern football players"], "a": 1, "clue": "Trích dẫn: 'Many well-known historical figures and national leaders such as Ho Chi Minh, Vo Nguyen Giap, and poet Xuan Dieu studied there...'"}, {"q": "What must students do to be accepted into Quoc Hoc - Hue today?", "o": ["They only need to pay high tuition fees", "They have to pass a rigorous entrance examination", "They must be from a royal family", "They have to win an Olympic gold medal"], "a": 1, "clue": "Trích dẫn đoạn 2: 'In order to attend Quoc Hoc, candidates have to pass a rigorous entrance examination.'"}, {"q": "Which modern facilities does the school have?", "o": ["Over 50 classrooms, a swimming pool, a library, 2 English labs, and 4 computer rooms", "Only a small garden and one blackboard", "Only a canteen and two football pitches", "No digital computers or projectors"], "a": 0, "clue": "Trích dẫn đoạn cuối: 'The school campus features over 50 spacious classrooms... an Olympic-size swimming pool, a large school library, two modern English labs, four computer rooms...'"}]};
+var READ2 = {"title": "Bảng So Sánh Các Ngôi Trường Nổi Tiếng (School Comparison Table)", "schools": [{"name": "Quoc Hoc - Hue (Trường Quốc Học Huế)", "loc": "Huong River bank, Hue City, Viet Nam", "founded": "1896 (by Emperor Thanh Thai / French era)", "students": "Gifted students (hard-working, intelligent; pass entrance exam)", "facilities": "Over 50 classrooms with TVs & projectors, swimming pool, library, 2 English labs, 4 computer rooms."}, {"name": "Wilson High School (Trường Trung Học Wilson - Anh Quốc)", "loc": "London, United Kingdom", "founded": "Comprehensive high school for ages 11 - 16", "students": "1,000 students and 100 teachers", "facilities": "Science laboratories, computer rooms, large library, sports hall, activity studio."}, {"name": "Van Mieu - Quoc Tu Giam (Văn Miếu - Quốc Tử Giám)", "loc": "Dong Da District, Ha Noi Capital", "founded": "1070 (Van Mieu) & 1076 (Quoc Tu Giam - First University)", "students": "Royal princes, mandarins, and top scholars nationwide", "facilities": "Khue Van Pavilion, Well of Heavenly Clarity, 82 Doctor's Stone Tablets, Thai Hoc courtyard."}]};
+var LISTEN = {"tapescript": "Reporter: Good morning Trang and Phong. Could you tell our listeners about the outdoor activities at your school?\nTrang: Hello! We are very glad to share. I am a member of the Go Green Club. Our club has about twenty students. We do a lot of things to keep our school and neighbourhood green. For example, we clean the school playground and nearby streets on Saturday afternoons. We also encourage our schoolmates to sort trash and recycle plastic bottles and paper.\nReporter: That's wonderful, Trang! And what about your club, Phong?\nPhong: Well, I belong to the Green Garden Club. We grow fresh vegetables and plant colourful flowers in the school garden every Friday afternoon. Our teachers help us water the plants. We then harvest the green vegetables and give them to our school canteen for healthy student lunches!\nReporter: Fantastic! Both of your clubs do very meaningful outdoor activities for the school and the community.", "filter_items": [{"act": "Cleaning the school playground and streets", "heard": true}, {"act": "Recycling plastic bottles and paper", "heard": true}, {"act": "Growing vegetables in the school garden", "heard": true}, {"act": "Planting colourful flowers", "heard": true}, {"act": "Giving fresh vegetables to the canteen", "heard": true}, {"act": "Playing video games in the computer room", "heard": false}, {"act": "Painting the classroom walls", "heard": false}, {"act": "Cooking lunch at a luxury restaurant", "heard": false}], "tf_items": [{"statement": "Trang and Phong are talking to the reporter about school outdoor activities.", "ans": "T", "clue": "Lời thoại: 'Reporter: Could you tell our listeners about the outdoor activities at your school? - Trang: Hello! We are very glad to share.'"}, {"statement": "Trang and Phong belong to the exact same school club.", "ans": "F", "clue": "Lời thoại: Trang thuộc 'Go Green Club', còn Phong thuộc 'Green Garden Club' (hai câu lạc bộ khác nhau)."}, {"statement": "The Go Green Club cleans the playground and streets on Saturday afternoons.", "ans": "T", "clue": "Lời thoại: '...we clean the school playground and nearby streets on Saturday afternoons.'"}, {"statement": "Phong's club grows vegetables and flowers in the school garden every Friday afternoon.", "ans": "T", "clue": "Lời thoại: 'We grow fresh vegetables and plant colourful flowers in the school garden every Friday afternoon.'"}, {"statement": "Phong's club sells all their vegetables to the local market for cash.", "ans": "F", "clue": "Lời thoại: 'We then harvest the green vegetables and give them to our school canteen for healthy student lunches!'"}], "schedule": [{"day": "Friday afternoon (3:30 - 5:00 PM)", "club": "Green Garden Club (Phong)", "place": "School Garden", "task": "Watering vegetables, weeding, planting flowers, harvesting organic produce for canteen."}, {"day": "Saturday afternoon (2:00 - 4:30 PM)", "club": "Go Green Club (Trang)", "place": "School Playground & Local Streets", "task": "Sweeping playgrounds, picking litter, collecting recyclable bottles & paper."}]};
+var SPEAK = {"dialogues": [{"title": "Mẫu câu 1: Hỏi thêm chi tiết với 'Can you tell me more?'", "lines": [{"spk": "Mi", "text": "Would you like to visit Binh Minh Lower Secondary School with us this Sunday?"}, {"spk": "Tom", "text": "Sounds great! Can you tell me more?"}, {"spk": "Mi", "text": "We'll leave at 7 a.m. We'll tour the computer lab, library, and meet the Go Green Club."}]}, {"title": "Mẫu câu 2: Hỏi lý do với 'Can you tell me why?'", "lines": [{"spk": "Nick", "text": "I'm going to show our foreign guests the school library first."}, {"spk": "Mai", "text": "Sounds good. Can you tell me why?"}, {"spk": "Nick", "text": "Because our library has modern digital resources and over ten thousand books."}]}], "tour_spots": [{"id": "lib", "name": "School Library", "desc": "A quiet sanctuary with over 10,000 books, newspapers, and online research computers.", "highlight": "Digital catalog & reading lounge"}, {"id": "lab", "name": "Science Laboratory", "desc": "Fully equipped with chemical test tubes, microscopes, and safety gear for experiments.", "highlight": "Hands-on physics and biology"}, {"id": "com", "name": "Computer Room", "desc": "40 modern desktop PCs with high-speed Internet for IT lessons and coding projects.", "highlight": "AI and coding clubs"}, {"id": "gym", "name": "Indoor Gymnasium", "desc": "Hardwood sports court for basketball, badminton, and rainy day assemblies.", "highlight": "Inter-class sports tournaments"}, {"id": "gar", "name": "Green School Garden", "desc": "Lush vegetable plots and flowerbeds nurtured by the student Green Club.", "highlight": "Organic farming & environmental care"}], "presentation_cards": [{"school": "Bình Minh Lower Secondary School (Trường THCS Bình Minh)", "loc": "In Phong's neighbourhood, Hanoi", "highlights": "Well-known for gifted students, modern science labs, and active Go Green Club.", "cue": "Introduce school name, location, favorite facility (computer room / garden), and weekend clubs."}, {"school": "Quốc Học - Huế High School (Trường Quốc Học Huế)", "loc": "On the bank of Huong River, Hue City", "highlights": "Founded in 1896, famous alumni (Ho Chi Minh, Vo Nguyen Giap), Olympic pool, over 50 classrooms.", "cue": "Highlight its rich history, French-colonial red architecture, and gifted student entrance exam."}, {"school": "Wilson High School (Trường Trung Học Wilson - London)", "loc": "Suburbs of London, UK", "highlights": "1,000 students (ages 11-16), 100 teachers, activity studio, science laboratories.", "cue": "Describe student age range, teacher-student ratio, and exciting outdoor project trips."}]};
+var WRITE_CUES = [{"cues": "The school year / usually / begin / on / September 5th / .", "sample": "The school year usually begins on September 5th.", "hint": "Thì hiện tại đơn với chủ ngữ số ít 'The school year': begins. Giới từ ngày tháng: on September 5th."}, {"cues": "Students / take part in / outdoor activities / Saturday afternoons / .", "sample": "Students take part in outdoor activities on Saturday afternoons.", "hint": "Cụm 'take part in' (tham gia). Buổi trong ngày cụ thể: on Saturday afternoons."}, {"cues": "Her classroom / be / on / third floor / of / building / .", "sample": "Her classroom is on the third floor of that building.", "hint": "Số tầng dùng mạo từ 'the' và giới từ 'on': on the third floor."}, {"cues": "Quoc Hoc - Hue / be / founded / in / 1896 / in / Hue City / .", "sample": "Quoc Hoc - Hue was founded in 1896 in Hue City.", "hint": "Thể bị động quá khứ đơn: was founded. Giới từ chỉ năm và thành phố: in 1896 in Hue City."}, {"cues": "We / learn / how / use / Internet / in / computer room / .", "sample": "We learn how to use the Internet in the computer room.", "hint": "Cấu trúc: learn how to + V(nguyên thể). Nơi chốn: in the computer room."}];
+var PARAGRAPH_SCAFFOLD = {"steps": [{"step": 1, "title": "Bước 1: Giới thiệu hoạt động ngoài trời (Introduction)", "desc": "Mở đầu giới thiệu hoạt động ngoài trời em tham gia tại trường học:", "options": [{"tag": "CLB Vì Môi Trường (Go Green)", "en": "At my lower secondary school, taking part in outdoor activities is always an exciting and meaningful experience. I am an enthusiastic member of our school's Go Green Club.", "vn": "Tại trường THCS của em, tham gia các hoạt động ngoài trời luôn là trải nghiệm hào hứng và ý nghĩa. Em là thành viên nhiệt tình của CLB Vì Môi Trường trường em."}, {"tag": "CLB Vườn Trường (Green Garden)", "en": "Outdoor activities play an important part in our school life, helping us stay active and connected with nature. Every week, I participate in our Green Garden Club.", "vn": "Các hoạt động ngoài trời đóng vai trò quan trọng trong đời sống học đường, giúp chúng em năng động và gắn kết với thiên nhiên. Hàng tuần, em tham gia CLB Vườn Trường."}]}, {"step": 2, "title": "Bước 2: Thời gian và địa điểm diễn ra (Time & Place)", "desc": "Nêu rõ thời gian và địa điểm thực hiện hoạt động bằng giới từ in, on, at:", "options": [{"tag": "Chiều thứ Bảy tại sân trường & đường phố", "en": "We usually carry out our project on Saturday afternoons from 2 p.m. to 4 p.m. We gather in the school playground before cleaning the nearby streets.", "vn": "Chúng em thường thực hiện dự án vào các chiều thứ Bảy từ 2 giờ đến 4 giờ chiều. Chúng em tập hợp tại sân trường trước khi đi làm sạch các con phố lân cận."}, {"tag": "Chiều thứ Sáu tại vườn sinh học", "en": "Our club meetings take place on Friday afternoons right after class in the school garden. Under the guidance of our science teacher, we work together enthusiastically.", "vn": "Buổi sinh hoạt CLB diễn ra vào các chiều thứ Sáu ngay sau giờ học tại khu vườn trường. Dưới sự hướng dẫn của cô giáo khoa học, chúng em làm việc cùng nhau rất hăng hái."}]}, {"step": 3, "title": "Bước 3: Những công việc cụ thể (Specific Tasks)", "desc": "Mô tả những hành động cụ thể học sinh cùng nhau thực hiện:", "options": [{"tag": "Thu gom rác & Tái chế chai nhựa", "en": "Together with my classmates, we pick up plastic litter, sweep fallen leaves, and sort used paper and plastic bottles into recycling bins.", "vn": "Cùng với các bạn cùng lớp, chúng em nhặt rác thải nhựa, quét lá rụng và phân loại giấy vụn, vỏ chai nhựa vào các thùng tái chế."}, {"tag": "Chăm sóc luống rau & Tưới hoa", "en": "We water the vegetable beds, pull out weeds, and harvest fresh organic tomatoes to contribute to our school canteen for healthy student lunches.", "vn": "Chúng em tưới nước cho các luống rau, nhổ cỏ dại và thu hoạch cà chua hữu cơ tươi ngon để đóng góp cho nhà ăn trường làm bữa trưa cho học sinh."}]}, {"step": 4, "title": "Bước 4: Cảm xúc và ý nghĩa mang lại (Benefits & Conclusion)", "desc": "Kết luận về ý nghĩa, bài học và cảm xúc của bản thân:", "options": [{"tag": "Bảo vệ môi trường & Rèn luyện kỹ năng", "en": "These activities not only keep our campus clean and green, but also help us build great teamwork and love our beloved school even more.", "vn": "Những hoạt động này không chỉ giữ cho khuôn viên trường xanh sạch đẹp mà còn giúp chúng em rèn luyện tinh thần đồng đội và thêm yêu quý ngôi trường của mình."}, {"tag": "Thư giãn tinh thần & Trân trọng thiên nhiên", "en": "Working outdoors helps us relax after stressful exams, teaches us the value of labour, and makes our school days truly memorable and joyful.", "vn": "Lao động ngoài trời giúp chúng em thư giãn sau những kỳ thi căng thẳng, dạy chúng em bài học về giá trị lao động và làm cho tháng ngày đi học trở nên thật đáng nhớ."}]}]};
+var MT = [{"q": "Find the word which has a different sound in the underlined part:", "o": ["<u>ch</u>icken", "<u>ch</u>erry", "<u>ch</u>eap", "<u>ch</u>emist"], "a": 3, "e": "chemist có chữ 'ch' phát âm là /k/ (/ˈkem.ɪst/), ba từ còn lại có âm /tʃ/."}, {"q": "Find the word which has a different sound in the underlined part:", "o": ["<u>j</u>am", "<u>j</u>uice", "<u>g</u>ym", "<u>ch</u>air"], "a": 3, "e": "chair phát âm là /tʃ/ (/tʃeər/), ba từ còn lại (jam, juice, gym) có âm /dʒ/."}, {"q": "Find the word which has a different sound in the underlined part:", "o": ["villa<u>ge</u>", "oran<u>ge</u>", "herita<u>ge</u>", "tea<u>ch</u>er"], "a": 3, "e": "teacher phát âm là /tʃ/ (/ˈtiː.tʃər/), ba từ còn lại đuôi -ge phát âm là /dʒ/."}, {"q": "Find the word which has a different sound in the underlined part:", "o": ["s<u>ch</u>ool", "ar<u>ch</u>itect", "an<u>ch</u>or", "<u>ch</u>ildren"], "a": 3, "e": "children phát âm là /tʃ/, ba từ còn lại phát âm là /k/."}, {"q": "To study at Quoc Hoc - Hue, candidates must pass a very competitive ________ examination.", "o": ["midterm", "entrance", "final", "outdoor"], "a": 1, "e": "Entrance examination: kỳ thi tuyển sinh đầu vào."}, {"q": "Our school has excellent ________ including two computer labs, a large library, and an indoor gym.", "o": ["facilities", "uniforms", "homework", "timetables"], "a": 0, "e": "School facilities: cơ sở vật chất trường học."}, {"q": "Quoc Hoc - Hue is a prestigious school famous for nurturing ________ students in the province.", "o": ["gifted", "lazy", "naughty", "careless"], "a": 0, "e": "Gifted students: học sinh năng khiếu, học sinh chuyên."}, {"q": "In Viet Nam, the new academic school year usually begins ________ September 5th.", "o": ["in", "on", "at", "by"], "a": 1, "e": "Có ngày cụ thể (ngày 5 tháng 9) dùng giới từ 'on': on September 5th."}, {"q": "They built that ancient school building a long time ago, maybe ________ 1896.", "o": ["on", "at", "in", "to"], "a": 2, "e": "Trước năm (1896) dùng giới từ 'in': in 1896."}, {"q": "In England, secondary schools usually start ________ 9 a.m. and finish ________ 4 p.m.", "o": ["at / at", "in / in", "on / on", "from / to"], "a": 0, "e": "Chỉ mốc giờ giấc cụ thể (9 a.m. / 4 p.m.) dùng giới từ 'at'."}, {"q": "Her classroom is located ________ the third floor of the main building.", "o": ["in", "on", "at", "from"], "a": 1, "e": "Chỉ số tầng của tòa nhà dùng giới từ 'on': on the third floor."}, {"q": "During the break time, students love playing football ________ the school playground.", "o": ["in", "on", "at", "under"], "a": 0, "e": "Trong không gian sân trường dùng 'in the school playground'."}, {"q": "My little sister usually has lunch ________ school instead of going home at noon.", "o": ["on", "in", "at", "to"], "a": 2, "e": "Cụm từ chỉ nơi chốn sinh hoạt: at school (ở trường)."}, {"q": "When I am studying at school, my parents are ________ work.", "o": ["in", "at", "on", "into"], "a": 1, "e": "Cụm từ cố định: at work (ở nơi làm việc)."}, {"q": "The students are busy watering the vegetables and flowers in the school ________.", "o": ["garden", "gym", "computer room", "library"], "a": 0, "e": "Tưới rau và hoa diễn ra tại vườn trường (school garden)."}, {"q": "When it rains, our Physical Education class takes place inside the school ________.", "o": ["gym", "pond", "canteen", "garden"], "a": 0, "e": "Học thể dục trong nhà khi trời mưa diễn ra ở phòng thể chất (gym)."}, {"q": "Doctor Chu Van An was a ________ teacher who educated many royal scholars.", "o": ["well-known", "careless", "unknown", "rude"], "a": 0, "e": "Well-known: nổi tiếng, được kính trọng rộng rãi."}, {"q": "The Imperial Academy is regarded as the first ________ of Viet Nam.", "o": ["university", "cinema", "hospital", "supermarket"], "a": 0, "e": "Quốc Tử Giám là trường đại học (university) đầu tiên của Việt Nam."}, {"q": "A: 'Would you like to visit Binh Minh school with us?' - B: 'Sounds great! Can you tell me ________?'", "o": ["more", "many", "much", "lot"], "a": 0, "e": "Mẫu câu hỏi thêm thông tin chi tiết: Can you tell me more?"}, {"q": "Quoc Hoc - Hue is located on the picturesque bank ________ the Huong River.", "o": ["of", "in", "on", "at"], "a": 0, "e": "Cụm từ: on the bank of the Huong River (bên bờ sông Hương)."}, {"q": "Find the mistake: My father <span class=\"u-part\"><u>is</u> (A)</span> <span class=\"u-part\"><u>in</u> (B)</span> work <span class=\"u-part\"><u>at</u> (C)</span> the <span class=\"u-part\"><u>moment</u> (D)</span>.", "o": ["is", "in", "at", "moment"], "a": 1, "e": "Sửa 'in' thành 'at' vì cụm từ đúng là 'at work' (ở chỗ làm việc)."}, {"q": "Find the mistake: The <span class=\"u-part\"><u>entrance</u> (A)</span> exam <span class=\"u-part\"><u>will</u> (B)</span> take place <span class=\"u-part\"><u>in</u> (C)</span> <span class=\"u-part\"><u>Monday</u> (D)</span> morning.", "o": ["entrance", "will", "in", "Monday"], "a": 2, "e": "Sửa 'in' thành 'on' vì có thứ trong tuần 'Monday morning' (on Monday morning)."}, {"q": "Find the mistake: There <span class=\"u-part\"><u>are</u> (A)</span> two <span class=\"u-part\"><u>modern</u> (B)</span> science <span class=\"u-part\"><u>laboratory</u> (C)</span> in our <span class=\"u-part\"><u>school</u> (D)</span>.", "o": ["are", "modern", "laboratory", "school"], "a": 2, "e": "Sửa 'laboratory' thành số nhiều 'laboratories' sau số từ 'two'."}, {"q": "What is the primary purpose of the Go Green Club mentioned in the listening?", "o": ["To play video games after class", "To clean the schoolyard, streets, and recycle plastic bottles", "To organize expensive foreign tours", "To teach advanced chemistry formulas"], "a": 1, "e": "CLB Go Green dọn vệ sinh sân trường, đường phố và thu gom chai nhựa tái chế bảo vệ môi trường."}, {"q": "Choose the best sentence rewrite: 'Quoc Hoc - Hue was built in 1896.'", "o": ["They founded Quoc Hoc - Hue in 1896.", "They found Quoc Hoc - Hue on 1896.", "Quoc Hoc - Hue founded in 1896.", "They were built Quoc Hoc - Hue at 1896."], "a": 0, "e": "Chuyển câu bị động 'was built/founded in 1896' sang chủ động: They founded Quoc Hoc - Hue in 1896."}];
+var SVGS = {"school_facilities": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#EFF6FF\"/><path d=\"M20 65 L20 35 L50 20 L80 35 L80 65 Z\" fill=\"#3B82F6\"/><polygon points=\"50,15 15,35 85,35\" fill=\"#1D4ED8\"/><rect x=\"35\" y=\"45\" width=\"12\" height=\"20\" fill=\"#DBEAFE\"/><rect x=\"53\" y=\"45\" width=\"12\" height=\"20\" fill=\"#DBEAFE\"/><rect x=\"44\" y=\"52\" width=\"12\" height=\"13\" fill=\"#1E40AF\"/><line x1=\"50\" y1=\"15\" x2=\"50\" y2=\"8\" stroke=\"#DC2626\" stroke-width=\"2\"/><polygon points=\"50,8 60,11 50,14\" fill=\"#DC2626\"/></svg>", "entrance_exam": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FEFCE8\"/><rect x=\"25\" y=\"15\" width=\"50\" height=\"55\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#CA8A04\" stroke-width=\"2\"/><line x1=\"33\" y1=\"28\" x2=\"60\" y2=\"28\" stroke=\"#94A3B8\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"38\" x2=\"67\" y2=\"38\" stroke=\"#94A3B8\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"48\" x2=\"55\" y2=\"48\" stroke=\"#94A3B8\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"62\" cy=\"54\" r=\"9\" fill=\"#DC2626\"/><text x=\"62\" y=\"58\" font-size=\"10\" font-weight=\"bold\" fill=\"#FFF\" text-anchor=\"middle\">A+</text></svg>", "gifted_students": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#F0FDF4\"/><circle cx=\"50\" cy=\"38\" r=\"14\" fill=\"#FCD34D\"/><polygon points=\"50,15 26,27 50,34 74,27\" fill=\"#1E3A8A\"/><rect x=\"42\" y=\"30\" width=\"16\" height=\"5\" fill=\"#1E3A8A\"/><circle cx=\"44\" cy=\"37\" r=\"4.5\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"1.5\"/><circle cx=\"56\" cy=\"37\" r=\"4.5\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"1.5\"/><line x1=\"48.5\" y1=\"37\" x2=\"51.5\" y2=\"37\" stroke=\"#1E293B\" stroke-width=\"1.5\"/><path d=\"M46 44 Q50 48 54 44\" stroke=\"#DC2626\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M28 65 Q50 50 72 65\" fill=\"#2563EB\"/></svg>", "outdoor_activities": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#ECFDF5\"/><path d=\"M15 65 Q30 45 50 65 Q70 45 85 65 Z\" fill=\"#10B981\"/><circle cx=\"50\" cy=\"32\" r=\"10\" fill=\"#F59E0B\"/><circle cx=\"68\" cy=\"48\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1.5\"/><polygon points=\"68,43 72,46 70,51 66,51 64,46\" fill=\"#0F172A\"/><path d=\"M25 45 Q30 30 35 45\" stroke=\"#047857\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M30 40 L30 55\" stroke=\"#78350F\" stroke-width=\"2.5\"/></svg>", "midterm_test": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FFF7ED\"/><rect x=\"22\" y=\"18\" width=\"42\" height=\"50\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#F97316\" stroke-width=\"2\"/><line x1=\"30\" y1=\"30\" x2=\"52\" y2=\"30\" stroke=\"#FDBA74\" stroke-width=\"2\"/><line x1=\"30\" y1=\"40\" x2=\"56\" y2=\"40\" stroke=\"#FDBA74\" stroke-width=\"2\"/><line x1=\"30\" y1=\"50\" x2=\"48\" y2=\"50\" stroke=\"#FDBA74\" stroke-width=\"2\"/><circle cx=\"68\" cy=\"42\" r=\"14\" fill=\"#F97316\"/><circle cx=\"68\" cy=\"42\" r=\"11\" fill=\"#FFF\"/><line x1=\"68\" y1=\"42\" x2=\"68\" y2=\"35\" stroke=\"#F97316\" stroke-width=\"1.5\"/><line x1=\"68\" y1=\"42\" x2=\"73\" y2=\"42\" stroke=\"#F97316\" stroke-width=\"1.5\"/></svg>", "science_lab": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#F5F3FF\"/><path d=\"M42 22 L58 22 L58 35 L70 58 Q73 64 64 64 L36 64 Q27 64 30 58 L42 35 Z\" fill=\"#C4B5FD\" stroke=\"#7C3AED\" stroke-width=\"2\"/><path d=\"M33 54 L67 54 L65 60 Q63 64 56 64 L44 64 Q37 64 35 60 Z\" fill=\"#8B5CF6\"/><circle cx=\"45\" cy=\"58\" r=\"2\" fill=\"#FFF\"/><circle cx=\"52\" cy=\"50\" r=\"2.5\" fill=\"#FFF\"/><circle cx=\"56\" cy=\"57\" r=\"1.5\" fill=\"#FFF\"/><rect x=\"40\" y=\"18\" width=\"20\" height=\"4\" rx=\"1\" fill=\"#7C3AED\"/></svg>", "computer_room": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#EFF6FF\"/><rect x=\"25\" y=\"20\" width=\"50\" height=\"34\" rx=\"4\" fill=\"#1E293B\"/><rect x=\"28\" y=\"23\" width=\"44\" height=\"26\" rx=\"2\" fill=\"#38BDF8\"/><polygon points=\"46,54 54,54 57,62 43,62\" fill=\"#64748B\"/><rect x=\"38\" y=\"62\" width=\"24\" height=\"3\" rx=\"1\" fill=\"#475569\"/><line x1=\"33\" y1=\"32\" x2=\"48\" y2=\"32\" stroke=\"#FFF\" stroke-width=\"2\"/><line x1=\"33\" y1=\"38\" x2=\"42\" y2=\"38\" stroke=\"#FFF\" stroke-width=\"2\"/></svg>", "school_library": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FFFBEB\"/><rect x=\"20\" y=\"20\" width=\"60\" height=\"45\" rx=\"3\" fill=\"#D97706\"/><line x1=\"20\" y1=\"35\" x2=\"80\" y2=\"35\" stroke=\"#FEF3C7\" stroke-width=\"2\"/><line x1=\"20\" y1=\"50\" x2=\"80\" y2=\"50\" stroke=\"#FEF3C7\" stroke-width=\"2\"/><rect x=\"26\" y=\"23\" width=\"6\" height=\"12\" fill=\"#EF4444\"/><rect x=\"34\" y=\"23\" width=\"7\" height=\"12\" fill=\"#3B82F6\"/><rect x=\"43\" y=\"23\" width=\"6\" height=\"12\" fill=\"#10B981\"/><rect x=\"58\" y=\"38\" width=\"6\" height=\"12\" fill=\"#F59E0B\"/><rect x=\"66\" y=\"38\" width=\"7\" height=\"12\" fill=\"#8B5CF6\"/><path d=\"M50 56 L35 52 L35 62 L50 64 L65 62 L65 52 Z\" fill=\"#FFF\" stroke=\"#CA8A04\"/></svg>", "gym": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FEF2F2\"/><ellipse cx=\"50\" cy=\"45\" rx=\"28\" ry=\"14\" fill=\"#F87171\"/><path d=\"M30 45 Q50 35 70 45\" stroke=\"#FFF\" stroke-width=\"2\" fill=\"none\"/><line x1=\"22\" y1=\"45\" x2=\"78\" y2=\"45\" stroke=\"#DC2626\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"22\" r=\"10\" fill=\"#EA580C\"/><path d=\"M43 15 Q50 22 57 15\" stroke=\"#FFF\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M43 29 Q50 22 57 29\" stroke=\"#FFF\" stroke-width=\"1.5\" fill=\"none\"/><line x1=\"40\" y1=\"22\" x2=\"60\" y2=\"22\" stroke=\"#FFF\" stroke-width=\"1.5\"/></svg>", "school_garden": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#F0FDF4\"/><path d=\"M15 65 Q30 50 50 65 Q70 50 85 65 Z\" fill=\"#86EFAC\"/><rect x=\"25\" y=\"48\" width=\"50\" height=\"15\" rx=\"3\" fill=\"#B45309\"/><circle cx=\"36\" cy=\"42\" r=\"6\" fill=\"#F87171\"/><circle cx=\"50\" cy=\"38\" r=\"7\" fill=\"#FBBF24\"/><circle cx=\"64\" cy=\"42\" r=\"6\" fill=\"#F472B6\"/><path d=\"M36 44 L36 50\" stroke=\"#15803D\" stroke-width=\"2\"/><path d=\"M50 42 L50 50\" stroke=\"#15803D\" stroke-width=\"2\"/><path d=\"M64 44 L64 50\" stroke=\"#15803D\" stroke-width=\"2\"/></svg>", "playground": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#ECFDF5\"/><rect x=\"15\" y=\"40\" width=\"70\" height=\"25\" rx=\"4\" fill=\"#22C55E\"/><path d=\"M30 65 L40 45 L50 65\" stroke=\"#E2E8F0\" stroke-width=\"2\" fill=\"none\"/><rect x=\"60\" y=\"42\" width=\"16\" height=\"12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"48\" cy=\"55\" r=\"5\" fill=\"#FFFFFF\" stroke=\"#0F172A\" stroke-width=\"1\"/><path d=\"M25 35 Q28 25 35 25 Q42 25 45 35 Z\" fill=\"#15803D\"/><line x1=\"35\" y1=\"35\" x2=\"35\" y2=\"42\" stroke=\"#78350F\" stroke-width=\"3\"/></svg>", "temple_of_literature": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FEF3C7\"/><rect x=\"35\" y=\"32\" width=\"30\" height=\"28\" fill=\"#B91C1C\"/><rect x=\"42\" y=\"44\" width=\"16\" height=\"16\" rx=\"8\" fill=\"#FDE047\"/><polygon points=\"50,18 25,32 75,32\" fill=\"#991B1B\"/><polygon points=\"50,12 28,22 72,22\" fill=\"#7F1D1D\"/><line x1=\"30\" y1=\"60\" x2=\"30\" y2=\"66\" stroke=\"#991B1B\" stroke-width=\"4\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"66\" stroke=\"#991B1B\" stroke-width=\"4\"/><line x1=\"20\" y1=\"66\" x2=\"80\" y2=\"66\" stroke=\"#78350F\" stroke-width=\"3\"/></svg>", "imperial_academy": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FFFBEB\"/><ellipse cx=\"50\" cy=\"62\" rx=\"26\" ry=\"10\" fill=\"#047857\"/><ellipse cx=\"26\" cy=\"62\" rx=\"6\" ry=\"4\" fill=\"#065F46\"/><rect x=\"42\" y=\"24\" width=\"16\" height=\"34\" rx=\"2\" fill=\"#E2E8F0\" stroke=\"#64748B\" stroke-width=\"1.5\"/><path d=\"M42 24 Q50 18 58 24\" fill=\"#CBD5E1\"/><line x1=\"45\" y1=\"30\" x2=\"55\" y2=\"30\" stroke=\"#94A3B8\" stroke-width=\"1\"/><line x1=\"45\" y1=\"35\" x2=\"55\" y2=\"35\" stroke=\"#94A3B8\" stroke-width=\"1\"/><line x1=\"45\" y1=\"40\" x2=\"55\" y2=\"40\" stroke=\"#94A3B8\" stroke-width=\"1\"/><line x1=\"45\" y1=\"45\" x2=\"55\" y2=\"45\" stroke=\"#94A3B8\" stroke-width=\"1\"/><line x1=\"45\" y1=\"50\" x2=\"53\" y2=\"50\" stroke=\"#94A3B8\" stroke-width=\"1\"/></svg>", "quoc_hoc_hue": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#FFF1F2\"/><rect x=\"22\" y=\"30\" width=\"56\" height=\"35\" rx=\"3\" fill=\"#B91C1C\"/><rect x=\"42\" y=\"44\" width=\"16\" height=\"21\" rx=\"8\" fill=\"#FEE2E2\"/><polygon points=\"50,16 18,30 82,30\" fill=\"#881337\"/><polygon points=\"50,12 25,22 75,22\" fill=\"#701A75\"/><path d=\"M15 65 Q35 62 50 65 Q65 68 85 65\" stroke=\"#38BDF8\" stroke-width=\"3\" fill=\"none\"/></svg>", "timetable": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#EFF6FF\"/><rect x=\"22\" y=\"16\" width=\"56\" height=\"50\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"22\" y1=\"28\" x2=\"78\" y2=\"28\" stroke=\"#3B82F6\" stroke-width=\"2\"/><line x1=\"38\" y1=\"16\" x2=\"38\" y2=\"66\" stroke=\"#DBEAFE\" stroke-width=\"1.5\"/><line x1=\"56\" y1=\"16\" x2=\"56\" y2=\"66\" stroke=\"#DBEAFE\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"22\" r=\"3\" fill=\"#EF4444\"/><circle cx=\"47\" cy=\"22\" r=\"3\" fill=\"#F59E0B\"/><circle cx=\"67\" cy=\"22\" r=\"3\" fill=\"#10B981\"/></svg>", "go_green_club": "<svg viewBox=\"0 0 100 80\" class=\"fc-svg\" width=\"90\" height=\"70\"><rect width=\"100\" height=\"80\" rx=\"10\" fill=\"#ECFDF5\"/><circle cx=\"50\" cy=\"40\" r=\"22\" fill=\"none\" stroke=\"#10B981\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/><path d=\"M50 48 L50 32 Q50 25 58 26 Q56 34 50 34\" fill=\"#059669\"/><path d=\"M50 40 Q42 38 44 30 Q50 30 50 38\" fill=\"#10B981\"/><path d=\"M42 56 Q50 52 58 56\" stroke=\"#047857\" stroke-width=\"2\" fill=\"none\"/></svg>"};
+
+/* NAVIGATION LOGIC */
+function nav(id) {
+  document.querySelectorAll('.nb').forEach(function(b) { b.classList.remove('on'); });
+  document.querySelectorAll('.sec').forEach(function(s) { s.classList.remove('on'); });
+  if (event && event.currentTarget) event.currentTarget.classList.add('on');
+  var target = document.getElementById('sec-' + id);
+  if (target) target.classList.add('on');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function tab(btn, panId) {
+  var parent = btn.parentElement;
+  parent.querySelectorAll('.tb').forEach(function(b) { b.classList.remove('on'); });
+  btn.classList.add('on');
+  var container = parent.parentElement;
+  container.querySelectorAll('.tpan').forEach(function(p) { p.classList.remove('on'); });
+  var target = document.getElementById(panId);
+  if (target) target.classList.add('on');
+}
+
+function toggleClueBox(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.style.display = (el.style.display === 'none' ? 'block' : 'none');
+}
+
+/* ==============================================================================
+   1.1 PRE-VOCAB CONTEXT DISCOVERY ENGINE
+============================================================================== */
+var curPVIdx = 0;
+var pvSolved = {};
+
+function initPreVocab() {
+  var sel = document.getElementById('pv_select');
+  if (!sel) return;
+  sel.innerHTML = '';
+  PRE_VOC.forEach(function(item, idx) {
+    var opt = document.createElement('option');
+    opt.value = idx;
+    opt.textContent = (idx + 1) + '. ' + item.word;
+    sel.appendChild(opt);
+  });
+  renderPreVocWord();
+}
+
+function renderPreVocWord() {
+  var item = PRE_VOC[curPVIdx];
+  var cardBox = document.getElementById('pv_card_box');
+  var sel = document.getElementById('pv_select');
+  if (sel) sel.value = curPVIdx;
+
+  updatePVProgress();
+
+  var sentsHtml = item.sentences.map(function(s, i) {
+    return '<div class="pv-sent"><div class="pv-sent-num">' + (i + 1) + '</div><div>' + s + '</div></div>';
+  }).join('');
+
+  var optsHtml = item.options.map(function(optText, oIdx) {
+    var isSolved = pvSolved[curPVIdx] !== undefined;
+    var extraClass = '';
+    if (isSolved) {
+      if (oIdx === item.correct) extraClass = ' ok';
+      else if (pvSolved[curPVIdx] === oIdx) extraClass = ' no';
+    }
+    return '<button class="pv-opt' + extraClass + '" onclick="choosePVOption(' + oIdx + ')" ' + (isSolved ? 'disabled' : '') + '>' + optText + '</button>';
+  }).join('');
+
+  var fbStyle = 'display:none;';
+  var fbClass = 'pv-feedback';
+  var fbContent = '';
+  if (pvSolved[curPVIdx] !== undefined) {
+    fbStyle = 'display:block;';
+    if (pvSolved[curPVIdx] === item.correct) {
+      fbClass += ' ok';
+      fbContent = '🎉 <strong>Chính xác!</strong> <em>' + item.word + '</em>: ' + item.vn + '<br><small>💡 ' + item.clue + '</small>';
+    } else {
+      fbClass += ' no';
+      fbContent = '❌ <strong>Chưa chính xác.</strong> Em hãy đọc kỹ lại các câu ngữ cảnh nhé! <br><small>💡 ' + item.clue + '</small>';
+    }
+  }
+
+  cardBox.innerHTML = 
+    '<div class="pv-card">' +
+      '<div class="pv-word-hdr">' +
+        '<div class="pv-word">' +
+          '<span>' + (curPVIdx + 1) + '. ' + item.word + '</span>' +
+          '<button class="btn btn-o" onclick="playAudioText(\'' + item.word + '\')" style="padding:3px 8px; font-size:.85rem;">🔊 Phát Âm</button>' +
+        '</div>' +
+        '<div style="display:flex; align-items:center; gap:8px;">' +
+          '<span class="pv-ipa">' + item.ipa + '</span>' +
+          '<span class="pv-pos">' + item.pos + '</span>' +
+        '</div>' +
+      '</div>' +
+      '<div style="font-size:.85rem; font-weight:700; color:var(--primary); margin-bottom:6px;">📖 Ngữ cảnh mẫu (Contextual Sentences):</div>' +
+      '<div class="pv-sentences-box">' + sentsHtml + '</div>' +
+      '<div style="font-weight:700; font-size:.92rem; margin-bottom:10px; color:#1E293B;">❓ Dựa vào 3 câu trên, theo em từ này có nghĩa là gì?</div>' +
+      '<div class="pv-opts">' + optsHtml + '</div>' +
+      '<div id="pv_feedback_box" class="' + fbClass + '" style="' + fbStyle + '">' + fbContent + '</div>' +
+    '</div>';
+}
+
+function choosePVOption(optIdx) {
+  var item = PRE_VOC[curPVIdx];
+  pvSolved[curPVIdx] = optIdx;
+  renderPreVocWord();
+}
+
+function updatePVProgress() {
+  var count = 0;
+  for (var k in pvSolved) {
+    if (pvSolved[k] === PRE_VOC[k].correct) count++;
+  }
+  var pct = Math.round((count / PRE_VOC.length) * 100);
+  var bar = document.getElementById('pv_progress_bar');
+  if (bar) bar.style.width = pct + '%';
+  var txt = document.getElementById('pv_counter_txt');
+  if (txt) txt.textContent = 'Đã khám phá đúng: ' + count + ' / ' + PRE_VOC.length + ' từ';
+  var pctTxt = document.getElementById('pv_pct_txt');
+  if (pctTxt) pctTxt.textContent = pct + '%';
+}
+
+function pvNextWord() {
+  if (curPVIdx < PRE_VOC.length - 1) {
+    curPVIdx++;
+    renderPreVocWord();
+  } else {
+    alert('🎉 Tuyệt vời! Em đã hoàn thành toàn bộ 16 từ ngữ cảnh. Hãy chuyển sang Tab 2 (Flashcards 3D) để ôn tập với tranh minh họa nhé!');
+  }
+}
+
+function pvPrevWord() {
+  if (curPVIdx > 0) {
+    curPVIdx--;
+    renderPreVocWord();
+  }
+}
+
+function pvJump(val) {
+  curPVIdx = parseInt(val, 10);
+  renderPreVocWord();
+}
+
+/* ==============================================================================
+   1.2 FLASHCARDS 3D ENGINE
+============================================================================== */
+function initFlashcards() {
+  var c = document.getElementById('voc_fc_c');
+  if (!c) return;
+  c.innerHTML = VOC.map(function(item) {
+    var svg = SVGS[item.svg_key] || '';
+    return '<div class="fc" onclick="this.classList.toggle(\'flip\')">' +
+      '<div class="fc-in">' +
+        '<div class="fc-f">' +
+          '<span class="fc-badge">Unit 6</span>' +
+          '<button class="fc-btn" onclick="event.stopPropagation(); playAudioText(\'' + item.w + '\')" title="Nghe phát âm">🔊</button>' +
+          svg +
+          '<div class="fc-w">' + item.w + '</div>' +
+          '<div class="fc-ipa">' + item.ipa + '</div>' +
+          '<div class="fc-type">' + item.t + '</div>' +
+        '</div>' +
+        '<div class="fc-b">' +
+          '<div style="font-weight:800; font-size:1.05rem; margin-bottom:6px;">' + item.v + '</div>' +
+          '<div style="font-size:.82rem; margin-bottom:8px; opacity:.95; line-height:1.35;">' + item.d + '</div>' +
+          '<div style="font-size:.78rem; font-style:italic; border-top:1px solid rgba(255,255,255,.3); padding-top:6px; line-height:1.3;">"' + item.ex + '"</div>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }).join('');
+}
+
+/* ==============================================================================
+   1.3 VOCABULARY CATEGORIZATION ENGINE
+============================================================================== */
+var selTileElem = null;
+
+function initVocCat() {
+  var src = document.getElementById('voc_drag_src');
+  if (!src) return;
+  src.innerHTML = '';
+  document.getElementById('zb_facilities').innerHTML = '';
+  document.getElementById('zb_activities').innerHTML = '';
+  document.getElementById('zb_heritage').innerHTML = '';
+
+  var items = shuf(VOC_CAT.items);
+  items.forEach(function(item, idx) {
+    var t = document.createElement('div');
+    t.className = 'tile';
+    t.draggable = true;
+    t.id = 'vt_' + idx;
+    t.dataset.grp = item.grp;
+    t.textContent = item.text;
+    t.ondragstart = function(e) { e.dataTransfer.setData('text/plain', t.id); };
+    t.onclick = function(e) {
+      e.stopPropagation();
+      playAudioText(item.text);
+      if (selTileElem === t) {
+        t.classList.remove('sel-tile');
+        selTileElem = null;
+      } else {
+        if (selTileElem) selTileElem.classList.remove('sel-tile');
+        selTileElem = t;
+        t.classList.add('sel-tile');
+      }
+    };
+    src.appendChild(t);
+  });
+}
+
+function vdDrop(e, grp) {
+  e.preventDefault();
+  var id = e.dataTransfer.getData('text/plain');
+  var tile = document.getElementById(id);
+  var zb = document.getElementById('zb_' + grp);
+  if (tile && zb) zb.appendChild(tile);
+}
+
+function vdZoneClick(zoneElem, grp) {
+  if (selTileElem) {
+    var zb = document.getElementById('zb_' + grp);
+    if (zb) zb.appendChild(selTileElem);
+    selTileElem.classList.remove('sel-tile');
+    selTileElem = null;
+  }
+}
+
+function checkVocCat() {
+  var allTiles = document.querySelectorAll('#sec-voc .tile');
+  var correct = 0;
+  allTiles.forEach(function(t) {
+    t.classList.remove('ok', 'no');
+    var parentZone = t.closest('.zone');
+    if (parentZone) {
+      var targetGrp = parentZone.id.replace('z_', '');
+      if (t.dataset.grp === targetGrp) {
+        t.classList.add('ok');
+        correct++;
+      } else {
+        t.classList.add('no');
+      }
+    }
+  });
+  var fb = document.getElementById('voc_cat_fb');
+  fb.style.display = 'block';
+  if (correct === allTiles.length) {
+    fb.className = 'fb ok';
+    fb.innerHTML = '🎉 Xuất sắc! Em đã phân loại đúng toàn bộ ' + correct + '/' + allTiles.length + ' từ vựng trường học!';
+  } else {
+    fb.className = 'fb no';
+    fb.innerHTML = 'Em đã phân loại đúng ' + correct + '/' + allTiles.length + ' từ. Hãy xem lại các từ màu đỏ nhé!';
+  }
+}
+
+function resetVocCat() {
+  initVocCat();
+  var fb = document.getElementById('voc_cat_fb');
+  if (fb) fb.style.display = 'none';
+}
+
+/* ==============================================================================
+   1.4 VOCABULARY MULTIPLE CHOICE ENGINE
+============================================================================== */
+var userVMC = {};
+
+function initVocMC() {
+  var c = document.getElementById('voc_mc_c');
+  if (!c) return;
+  c.innerHTML = VMC.map(function(q, qIdx) {
+    var optsHtml = q.o.map(function(opt, oIdx) {
+      return '<div class="opt" id="vmc_' + qIdx + '_' + oIdx + '" onclick="chooseVocMC(' + qIdx + ',' + oIdx + ')">' +
+        String.fromCharCode(65 + oIdx) + '. ' + opt +
+      '</div>';
+    }).join('');
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (qIdx + 1) + '</div>' +
+      '<div class="qt">' + q.q + '</div>' +
+      '<div class="opts">' + optsHtml + '</div>' +
+      '<div class="fb" id="vmc_fb_' + qIdx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function chooseVocMC(qIdx, oIdx) {
+  userVMC[qIdx] = oIdx;
+  var parent = document.getElementById('vmc_' + qIdx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('vmc_' + qIdx + '_' + oIdx).classList.add('sel');
+}
+
+function checkVocMC() {
+  var score = 0;
+  VMC.forEach(function(q, qIdx) {
+    var fb = document.getElementById('vmc_fb_' + qIdx);
+    var chosen = userVMC[qIdx];
+    fb.style.display = 'block';
+    if (chosen === q.a) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Đúng! ' + q.e;
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án: ' + String.fromCharCode(65 + q.a) + '. ' + q.o[q.a] + '<br>' + q.e;
+    }
+  });
+  var overall = document.getElementById('voc_mc_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 8 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Kết quả: ' + score + '/' + VMC.length + ' câu đúng.';
+}
+
+/* ==============================================================================
+   1.5 CONCEPT CHECKING QUESTIONS (CCQ) ENGINE
+============================================================================== */
+var userVCCQ = {};
+
+function initVocCCQ() {
+  var c = document.getElementById('voc_ccq_c');
+  if (!c) return;
+  c.innerHTML = VCCQ.map(function(q, qIdx) {
+    var optsHtml = q.o.map(function(opt, oIdx) {
+      return '<div class="opt" id="vccq_' + qIdx + '_' + oIdx + '" onclick="chooseVocCCQ(' + qIdx + ',' + oIdx + ')">' +
+        String.fromCharCode(65 + oIdx) + '. ' + opt +
+      '</div>';
+    }).join('');
+    return '<div class="qq">' +
+      '<div class="qn">Tình huống ' + (qIdx + 1) + '</div>' +
+      '<div class="qt">' + q.q + '</div>' +
+      '<div class="opts">' + optsHtml + '</div>' +
+      '<div class="fb" id="vccq_fb_' + qIdx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function chooseVocCCQ(qIdx, oIdx) {
+  userVCCQ[qIdx] = oIdx;
+  var parent = document.getElementById('vccq_' + qIdx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('vccq_' + qIdx + '_' + oIdx).classList.add('sel');
+}
+
+function checkVocCCQ() {
+  var score = 0;
+  VCCQ.forEach(function(q, qIdx) {
+    var fb = document.getElementById('vccq_fb_' + qIdx);
+    var chosen = userVCCQ[qIdx];
+    fb.style.display = 'block';
+    if (chosen === q.a) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Chính xác! ' + q.e;
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án chuẩn: ' + String.fromCharCode(65 + q.a) + '. ' + q.o[q.a] + '<br>' + q.e;
+    }
+  });
+  var overall = document.getElementById('voc_ccq_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 4 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Kết quả CCQ: ' + score + '/' + VCCQ.length + ' câu trả lời đúng.';
+}
+
+/* ==============================================================================
+   2. PRONUNCIATION /tʃ/ VS /dʒ/ ENGINES
+============================================================================== */
+var selProTile = null;
+
+function initProSort() {
+  var src = document.getElementById('pro_src');
+  if (!src) return;
+  src.innerHTML = '';
+  document.getElementById('zb_ch').innerHTML = '';
+  document.getElementById('zb_j').innerHTML = '';
+
+  var words = shuf(PRON);
+  words.forEach(function(w, idx) {
+    var t = document.createElement('div');
+    t.className = 'tile';
+    t.draggable = true;
+    t.id = 'pt_' + idx;
+    t.dataset.snd = w.snd;
+    t.textContent = w.w;
+    t.ondragstart = function(e) { e.dataTransfer.setData('text/plain', t.id); };
+    t.onclick = function(e) {
+      e.stopPropagation();
+      playAudioText(w.w);
+      if (selProTile === t) {
+        t.classList.remove('sel-tile');
+        selProTile = null;
+      } else {
+        if (selProTile) selProTile.classList.remove('sel-tile');
+        selProTile = t;
+        t.classList.add('sel-tile');
+      }
+    };
+    src.appendChild(t);
+  });
+}
+
+function proDrop(e, snd) {
+  e.preventDefault();
+  var id = e.dataTransfer.getData('text/plain');
+  var tile = document.getElementById(id);
+  var zb = document.getElementById('zb_' + snd);
+  if (tile && zb) zb.appendChild(tile);
+}
+
+function proZoneClick(zoneElem, snd) {
+  if (selProTile) {
+    var zb = document.getElementById('zb_' + snd);
+    if (zb) zb.appendChild(selProTile);
+    selProTile.classList.remove('sel-tile');
+    selProTile = null;
+  }
+}
+
+function checkProSort() {
+  var allTiles = document.querySelectorAll('#sec-pro .tile');
+  var correct = 0;
+  allTiles.forEach(function(t) {
+    t.classList.remove('ok', 'no');
+    var parentZone = t.closest('.zone');
+    if (parentZone) {
+      var targetSnd = parentZone.id.replace('z_', '');
+      if (t.dataset.snd === targetSnd) {
+        t.classList.add('ok');
+        correct++;
+      } else {
+        t.classList.add('no');
+      }
+    }
+  });
+  var fb = document.getElementById('pro_sort_fb');
+  fb.style.display = 'block';
+  if (correct === allTiles.length) {
+    fb.className = 'fb ok';
+    fb.innerHTML = '🎉 Tuyệt vời! Em đã phân loại đúng chính xác toàn bộ 24/24 từ âm /tʃ/ và /dʒ/!';
+  } else {
+    fb.className = 'fb no';
+    fb.innerHTML = 'Em đã xếp đúng ' + correct + '/' + allTiles.length + ' từ. Hãy nghe kỹ lại các từ bị sai nhé!';
+  }
+}
+
+function resetProSort() {
+  initProSort();
+  var fb = document.getElementById('pro_sort_fb');
+  if (fb) fb.style.display = 'none';
+}
+
+/* Pronunciation MC */
+var userProMC = {};
+
+function initProMC() {
+  var c = document.getElementById('pro_mc_c');
+  if (!c) return;
+  c.innerHTML = PRON_MC.map(function(q, qIdx) {
+    var optsHtml = q.o.map(function(opt, oIdx) {
+      return '<div class="opt" id="pmc_' + qIdx + '_' + oIdx + '" onclick="chooseProMC(' + qIdx + ',' + oIdx + ')">' +
+        String.fromCharCode(65 + oIdx) + '. ' + opt +
+      '</div>';
+    }).join('');
+
+    var helpBtn = q.help_ipa ? 
+      '<button class="clue-btn" onclick="toggleClueBox(\'pmc_help_' + qIdx + '\')">💡 Xem gợi ý phiên âm (Help)</button>' +
+      '<div class="clue-box" id="pmc_help_' + qIdx + '" style="display:none;">' + q.help_ipa + '</div>' : '';
+
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (qIdx + 1) + '</div>' +
+      '<div class="qt">' + q.q + '</div>' +
+      '<div class="opts">' + optsHtml + '</div>' +
+      helpBtn +
+      '<div class="fb" id="pmc_fb_' + qIdx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function chooseProMC(qIdx, oIdx) {
+  userProMC[qIdx] = oIdx;
+  var parent = document.getElementById('pmc_' + qIdx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('pmc_' + qIdx + '_' + oIdx).classList.add('sel');
+}
+
+function checkProMC() {
+  var score = 0;
+  PRON_MC.forEach(function(q, qIdx) {
+    var fb = document.getElementById('pmc_fb_' + qIdx);
+    var chosen = userProMC[qIdx];
+    fb.style.display = 'block';
+    if (chosen === q.a) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Chính xác! ' + q.e;
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án: ' + String.fromCharCode(65 + q.a) + '. ' + q.o[q.a] + '<br>' + q.e;
+    }
+  });
+  var overall = document.getElementById('pro_mc_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 6 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Kết quả ngữ âm: ' + score + '/' + PRON_MC.length + ' câu đúng.';
+}
+
+/* ==============================================================================
+   3. GRAMMAR PREPOSITIONS & UNSCRAMBLE ENGINES
+============================================================================== */
+var gunState = [];
+
+function initGrammarUnscramble() {
+  var c = document.getElementById('gun_c');
+  if (!c) return;
+  gunState = GUN.map(function(item) {
+    return {
+      ans: item.ans,
+      original: item.words,
+      shuffled: shuf(item.words),
+      current: []
+    };
+  });
+
+  renderGun();
+}
+
+function renderGun() {
+  var c = document.getElementById('gun_c');
+  c.innerHTML = gunState.map(function(state, sIdx) {
+    var srcChips = state.shuffled.map(function(w, wIdx) {
+      return '<button class="tile" onclick="gunPick(' + sIdx + ',' + wIdx + ')">' + w + '</button>';
+    }).join('');
+
+    var ansChips = state.current.map(function(w, wIdx) {
+      return '<button class="tile sel-tile" onclick="gunUnpick(' + sIdx + ',' + wIdx + ')">' + w + '</button>';
+    }).join('');
+
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (sIdx + 1) + '</div>' +
+      '<div style="font-size:.85rem; color:var(--gray); margin-bottom:6px;">Nhấp vào từ để ghép vào câu:</div>' +
+      '<div class="src-area" style="min-height:45px; margin-bottom:8px;">' + (srcChips || '<span style="color:#94A3B8; font-style:italic;">(Đã xếp hết các từ vào câu)</span>') + '</div>' +
+      '<div style="font-size:.85rem; font-weight:700; color:var(--primary); margin-bottom:4px;">Câu của em:</div>' +
+      '<div class="assembled-canvas" style="min-height:45px; display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;">' + (ansChips || '<span style="color:#94A3B8; font-style:italic;">(Chưa có từ nào được chọn)</span>') + '</div>' +
+      '<div style="display:flex; gap:8px;">' +
+        '<button class="btn btn-g" onclick="checkGunItem(' + sIdx + ')" style="padding:4px 10px; font-size:.82rem;">Kiểm Tra</button>' +
+        '<button class="btn btn-o" onclick="resetGunItem(' + sIdx + ')" style="padding:4px 10px; font-size:.82rem;">Đặt Lại</button>' +
+      '</div>' +
+      '<div class="fb" id="gun_fb_' + sIdx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function gunPick(sIdx, wIdx) {
+  var w = gunState[sIdx].shuffled.splice(wIdx, 1)[0];
+  gunState[sIdx].current.push(w);
+  renderGun();
+}
+
+function gunUnpick(sIdx, wIdx) {
+  var w = gunState[sIdx].current.splice(wIdx, 1)[0];
+  gunState[sIdx].shuffled.push(w);
+  renderGun();
+}
+
+function checkGunItem(sIdx) {
+  var s = gunState[sIdx];
+  var built = s.current.join(' ');
+  var fb = document.getElementById('gun_fb_' + sIdx);
+  fb.style.display = 'block';
+  if (built.trim() === s.ans.trim()) {
+    fb.className = 'fb ok';
+    fb.innerHTML = '🎉 Chính xác: <em>' + s.ans + '</em>';
+  } else {
+    fb.className = 'fb no';
+    fb.innerHTML = '❌ Chưa đúng thứ tự. Em hãy nhấp lại từ để điều chỉnh hoặc kiểm tra từ viết hoa đầu câu nhé!';
+  }
+}
+
+function resetGunItem(sIdx) {
+  gunState[sIdx].shuffled = shuf(gunState[sIdx].original);
+  gunState[sIdx].current = [];
+  var fb = document.getElementById('gun_fb_' + sIdx);
+  if (fb) fb.style.display = 'none';
+  renderGun();
+}
+
+/* Grammar Builder (Rewrite) */
+var userGBuilder = {};
+
+function initGBuilder() {
+  var c = document.getElementById('gbuilder_c');
+  if (!c) return;
+  c.innerHTML = GBUILDER.map(function(item, idx) {
+    var optsHtml = item.options.map(function(opt, oIdx) {
+      return '<div class="opt" id="gb_' + idx + '_' + oIdx + '" onclick="chooseGBuilder(' + idx + ',' + oIdx + ')">' +
+        String.fromCharCode(65 + oIdx) + '. ' + opt +
+      '</div>';
+    }).join('');
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (idx + 1) + '</div>' +
+      '<div style="font-size:.9rem; color:var(--gray); margin-bottom:4px;">Câu gốc: <strong>' + item.origin + '</strong></div>' +
+      '<div class="qt">' + item.prompt + '</div>' +
+      '<div class="opts">' + optsHtml + '</div>' +
+      '<div class="fb" id="gb_fb_' + idx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function chooseGBuilder(idx, oIdx) {
+  userGBuilder[idx] = oIdx;
+  var parent = document.getElementById('gb_' + idx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('gb_' + idx + '_' + oIdx).classList.add('sel');
+}
+
+function checkGBuilder() {
+  var score = 0;
+  GBUILDER.forEach(function(item, idx) {
+    var fb = document.getElementById('gb_fb_' + idx);
+    var chosen = userGBuilder[idx];
+    fb.style.display = 'block';
+    if (chosen === item.correct) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Hoàn toàn chính xác! ' + item.rule;
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án: ' + item.options[item.correct] + '<br>' + item.rule;
+    }
+  });
+  var overall = document.getElementById('gbuilder_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 5 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Kết quả biến đổi câu: ' + score + '/' + GBUILDER.length + ' câu đúng.';
+}
+
+/* ==============================================================================
+   4. WORD FORMS & WORD FORMATION ENGINES
+============================================================================== */
+var curWFDMode = 'full'; // 'full', 'hide_n', 'hide_adj', 'test'
+var wfdSearchQuery = '';
+
+function initWFDTable() {
+  renderWFDTable();
+}
+
+function setWFDMode(mode) {
+  curWFDMode = mode;
+  ['full', 'hide_n', 'hide_adj', 'test'].forEach(function(m) {
+    var btn = document.getElementById('wfd_btn_' + m);
+    if (btn) {
+      if (m === mode) {
+        btn.className = 'btn btn-p';
+        btn.style.fontWeight = '700';
+      } else {
+        btn.className = (m === 'test' ? 'btn btn-g' : 'btn btn-o');
+        btn.style.fontWeight = 'normal';
+      }
+    }
+  });
+
+  var actions = document.getElementById('wfd_test_actions');
+  if (actions) {
+    actions.style.display = (mode === 'test' || mode === 'hide_n' || mode === 'hide_adj') ? 'flex' : 'none';
+  }
+  var fb = document.getElementById('wfd_fb');
+  if (fb) fb.style.display = 'none';
+
+  renderWFDTable();
+}
+
+function filterWFDTable(q) {
+  wfdSearchQuery = q.trim().toLowerCase();
+  renderWFDTable();
+}
+
+function resetWFDFilter() {
+  var inp = document.getElementById('wfd_search_in');
+  if (inp) inp.value = '';
+  wfdSearchQuery = '';
+  renderWFDTable();
+}
+
+function renderWFDTable() {
+  var tb = document.getElementById('wfd_tb');
+  if (!tb) return;
+
+  var items = WFD.filter(function(r) {
+    if (!wfdSearchQuery) return true;
+    return r.root.toLowerCase().indexOf(wfdSearchQuery) !== -1 ||
+           r.n.toLowerCase().indexOf(wfdSearchQuery) !== -1 ||
+           r.adj.toLowerCase().indexOf(wfdSearchQuery) !== -1 ||
+           r.v.toLowerCase().indexOf(wfdSearchQuery) !== -1 ||
+           r.vn.toLowerCase().indexOf(wfdSearchQuery) !== -1;
+  });
+
+  if (items.length === 0) {
+    tb.innerHTML = '<tr><td colspan="8" style="padding:16px; color:#94A3B8; font-style:italic;">Không tìm thấy họ từ nào phù hợp với từ khóa "' + wfdSearchQuery + '".</td></tr>';
+    return;
+  }
+
+  tb.innerHTML = items.map(function(r, idx) {
+    // Verb cell
+    var vHtml = (r.v === '—') ? '<span style="color:#CBD5E1;">—</span>' : '<span class="pos-tag v">' + r.v + '</span>';
+
+    // Noun cell
+    var nHtml = '';
+    if (curWFDMode === 'hide_n') {
+      nHtml = '<input class="wfi-cell" id="wfi_n_' + idx + '" placeholder="Gõ Noun..." data-ans="' + r.n + '">';
+    } else if (curWFDMode === 'test' && idx % 2 === 0) {
+      nHtml = '<input class="wfi-cell" id="wfi_n_' + idx + '" placeholder="Gõ Noun..." data-ans="' + r.n + '">';
+    } else {
+      nHtml = (r.n === '—') ? '<span style="color:#CBD5E1;">—</span>' : '<span class="pos-tag n">' + r.n + '</span>';
+    }
+
+    // Adj cell
+    var adjHtml = '';
+    if (curWFDMode === 'hide_adj') {
+      adjHtml = '<input class="wfi-cell" id="wfi_adj_' + idx + '" placeholder="Gõ Adj..." data-ans="' + r.adj + '">';
+    } else if (curWFDMode === 'test' && idx % 2 === 1) {
+      adjHtml = '<input class="wfi-cell" id="wfi_adj_' + idx + '" placeholder="Gõ Adj..." data-ans="' + r.adj + '">';
+    } else {
+      adjHtml = (r.adj === '—') ? '<span style="color:#CBD5E1;">—</span>' : '<span class="pos-tag adj">' + r.adj + '</span>';
+    }
+
+    // Adv cell
+    var advHtml = (r.adv === '—') ? '<span style="color:#CBD5E1;">—</span>' : '<span class="pos-tag adv">' + r.adv + '</span>';
+
+    return '<tr>' +
+      '<td style="color:#64748B; font-weight:700;">' + (idx + 1) + '</td>' +
+      '<td class="rt">' +
+        '<div style="font-weight:800; color:var(--primary);">' + r.root + '</div>' +
+        '<button onclick="playAudioText(this.dataset.w)" data-w="' + r.root + '" style="background:none; border:none; cursor:pointer; font-size:.95rem; opacity:.7; margin-top:2px;" title="Nghe phát âm">🔊</button>' +
+      '</td>' +
+      '<td>' + vHtml + '</td>' +
+      '<td>' + nHtml + '</td>' +
+      '<td>' + adjHtml + '</td>' +
+      '<td>' + advHtml + '</td>' +
+      '<td style="text-align:left;">' +
+        '<div style="font-weight:600; font-size:.84rem; color:#1E293B;">' + r.vn + '</div>' +
+        '<div class="colloc-box"><strong>Cụm từ:</strong> <em>' + r.colloc + '</em></div>' +
+      '</td>' +
+      '<td style="text-align:left;">' +
+        '<div class="clue-rule">' + r.clue + '</div>' +
+      '</td>' +
+    '</tr>';
+  }).join('');
+}
+
+function checkWFDInputs() {
+  var inputs = document.querySelectorAll('#wfd_tb input.wfi-cell');
+  if (inputs.length === 0) return;
+
+  var correct = 0;
+  inputs.forEach(function(inp) {
+    var rawAns = inp.dataset.ans || '';
+    var expectedWords = rawAns.toLowerCase().split(',').map(function(w) { return w.trim(); });
+    var val = inp.value.trim().toLowerCase();
+
+    var isMatch = false;
+    for (var i = 0; i < expectedWords.length; i++) {
+      if (val === expectedWords[i] || (expectedWords[i].indexOf(val) !== -1 && val.length >= 3)) {
+        isMatch = true;
+        break;
+      }
+    }
+
+    if (isMatch && val !== '') {
+      inp.className = 'wfi-cell ok';
+      correct++;
+    } else {
+      inp.className = 'wfi-cell no';
+    }
+  });
+
+  var fb = document.getElementById('wfd_fb');
+  fb.style.display = 'block';
+  fb.className = (correct === inputs.length) ? 'fb ok' : 'fb no';
+  fb.innerHTML = '🎯 Kết quả kiểm tra: ' + correct + '/' + inputs.length + ' ô chính xác. ' +
+    (correct === inputs.length ? 'Tuyệt vời! Em đã nhớ chính xác các dạng từ!' : 'Em hãy nhấp nút "Hiện Đáp Án Mẫu" để xem lại các dạng từ chưa nhớ nhé!');
+}
+
+function revealWFDAnswers() {
+  var inputs = document.querySelectorAll('#wfd_tb input.wfi-cell');
+  inputs.forEach(function(inp) {
+    inp.value = (inp.dataset.ans || '').split(',')[0].trim();
+    inp.className = 'wfi-cell ok';
+  });
+}
+
+/* POS Sorter */
+var selWFTile = null;
+
+function initWFS() {
+  var src = document.getElementById('wf_src');
+  if (!src) return;
+  src.innerHTML = '';
+  document.getElementById('zb_wfn').innerHTML = '';
+  document.getElementById('zb_wfv').innerHTML = '';
+  document.getElementById('zb_wfj').innerHTML = '';
+  document.getElementById('zb_wfadv').innerHTML = '';
+
+  var words = shuf(WFS);
+  words.forEach(function(w, idx) {
+    var t = document.createElement('div');
+    t.className = 'tile';
+    t.draggable = true;
+    t.id = 'wft_' + idx;
+    t.dataset.pos = w.pos;
+    t.textContent = w.word;
+    t.ondragstart = function(e) { e.dataTransfer.setData('text/plain', t.id); };
+    t.onclick = function(e) {
+      e.stopPropagation();
+      playAudioText(w.word);
+      if (selWFTile === t) {
+        t.classList.remove('sel-tile');
+        selWFTile = null;
+      } else {
+        if (selWFTile) selWFTile.classList.remove('sel-tile');
+        selWFTile = t;
+        t.classList.add('sel-tile');
+      }
+    };
+    src.appendChild(t);
+  });
+}
+
+function wfDrop(e, pos) {
+  e.preventDefault();
+  var id = e.dataTransfer.getData('text/plain');
+  var tile = document.getElementById(id);
+  var zb = document.getElementById('zb_wf' + (pos === 'adj' ? 'j' : pos === 'adv' ? 'adv' : pos));
+  if (tile && zb) zb.appendChild(tile);
+}
+
+function wfZoneClick(zoneElem, pos) {
+  if (selWFTile) {
+    var zb = document.getElementById('zb_wf' + (pos === 'adj' ? 'j' : pos === 'adv' ? 'adv' : pos));
+    if (zb) zb.appendChild(selWFTile);
+    selWFTile.classList.remove('sel-tile');
+    selWFTile = null;
+  }
+}
+
+function checkWFS() {
+  var allTiles = document.querySelectorAll('#sec-wf .tile');
+  var correct = 0;
+  allTiles.forEach(function(t) {
+    t.classList.remove('ok', 'no');
+    var parentZone = t.closest('.zone');
+    if (parentZone) {
+      var targetPos = parentZone.id.replace('z_wf', '');
+      var normTarget = (targetPos === 'j' ? 'adj' : targetPos === 'adv' ? 'adv' : targetPos);
+      if (t.dataset.pos === normTarget) {
+        t.classList.add('ok');
+        correct++;
+      } else {
+        t.classList.add('no');
+      }
+    }
+  });
+  var fb = document.getElementById('wf_sort_fb');
+  fb.style.display = 'block';
+  fb.className = correct === allTiles.length ? 'fb ok' : 'fb no';
+  fb.innerHTML = 'Kết quả: ' + correct + '/' + allTiles.length + ' từ phân loại đúng.';
+}
+
+function resetWFS() {
+  initWFS();
+  var fb = document.getElementById('wf_sort_fb');
+  if (fb) fb.style.display = 'none';
+}
+
+/* Contextual Gap-Fill */
+function initWFG() {
+  var c = document.getElementById('wfg_c');
+  if (!c) return;
+  c.innerHTML = WFG.map(function(item, idx) {
+    var promptWithInp = item.sent.replace('________', 
+      '<input id="wfg_in_' + idx + '" placeholder="Gõ dạng đúng..." style="padding:5px 10px; border-radius:6px; border:1.5px solid #CBD5E1; font-weight:700; color:var(--primary); width:150px; text-align:center; outline:none; font-size:.9rem;">'
+    );
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (idx + 1) + '</div>' +
+      '<div class="qt">' + promptWithInp + '</div>' +
+      '<div style="display:flex; gap:8px; margin-top:6px;">' +
+        '<button class="clue-btn" onclick="toggleWFGHint(' + idx + ')">💡 Mẹo vị trí ngữ pháp</button>' +
+      '</div>' +
+      '<div class="clue-box" id="wfg_hint_' + idx + '" style="display:none; margin-top:6px;">' +
+        '📌 ' + item.hint +
+      '</div>' +
+      '<div class="fb" id="wfg_fb_' + idx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function toggleWFGHint(idx) {
+  var box = document.getElementById('wfg_hint_' + idx);
+  if (!box) return;
+  box.style.display = (box.style.display === 'none' || !box.style.display) ? 'block' : 'none';
+}
+
+function checkWFG() {
+  var score = 0;
+  WFG.forEach(function(item, idx) {
+    var input = document.getElementById('wfg_in_' + idx);
+    var fb = document.getElementById('wfg_fb_' + idx);
+    fb.style.display = 'block';
+    var userAns = input.value.trim().toLowerCase();
+    var expectedAns = item.ans.trim().toLowerCase();
+    if (userAns === expectedAns) {
+      score++;
+      input.style.borderColor = 'var(--green)';
+      input.style.backgroundColor = 'var(--green-l)';
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Chính xác! ' + item.hint;
+    } else {
+      input.style.borderColor = 'var(--red)';
+      input.style.backgroundColor = 'var(--red-l)';
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Đáp án: <strong>' + item.ans + '</strong>. ' + item.hint;
+    }
+  });
+  var overall = document.getElementById('wfg_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 9 ? 'fb ok' : 'fb no';
+  overall.innerHTML = '🎯 Kết quả bài tập điền dạng từ: ' + score + '/' + WFG.length + ' câu đúng. ' +
+    (score >= 9 ? 'Xuất sắc! Em đã nắm rất chắc dạng thức của từ!' : 'Em hãy xem lại các câu sai và tham khảo bảng ở Tab 1 nhé!');
+}
+
+function revealWFG() {
+  WFG.forEach(function(item, idx) {
+    var input = document.getElementById('wfg_in_' + idx);
+    var fb = document.getElementById('wfg_fb_' + idx);
+    input.value = item.ans;
+    input.style.borderColor = 'var(--green)';
+    input.style.backgroundColor = 'var(--green-l)';
+    fb.style.display = 'block';
+    fb.className = 'fb ok';
+    fb.innerHTML = '✓ Đáp án mẫu: <strong>' + item.ans + '</strong>. ' + item.hint;
+  });
+}
+
+/* ==============================================================================
+   5. READING COMPREHENSION ENGINES
+============================================================================== */
+var userR1 = {};
+
+function initReading() {
+  var textBox = document.getElementById('read1_text_box');
+  if (textBox) {
+    var t = READ1.text;
+    t = t.replace(/Huong River, in Hue City/g, '<mark style="background:#DBEAFE; padding:1px 4px; border-radius:4px; font-weight:700;">Huong River, in Hue City</mark>');
+    t = t.replace(/Founded in 1896/g, '<mark style="background:#FEF3C7; padding:1px 4px; border-radius:4px; font-weight:700;">Founded in 1896</mark>');
+    t = t.replace(/Ho Chi Minh, Vo Nguyen Giap, and poet Xuan Dieu/g, '<mark style="background:#DCFCE7; padding:1px 4px; border-radius:4px; font-weight:700;">Ho Chi Minh, Vo Nguyen Giap, and poet Xuan Dieu</mark>');
+    t = t.replace(/entrance examination/g, '<mark style="background:#FEE2E2; padding:1px 4px; border-radius:4px; font-weight:700;">entrance examination</mark>');
+    t = t.replace(/over 50 spacious classrooms/g, '<mark style="background:#EDE9FE; padding:1px 4px; border-radius:4px; font-weight:700;">over 50 spacious classrooms</mark>');
+    textBox.innerHTML = t.replace(/\\n\\n/g, '<br><br>');
+  }
+
+  var c1 = document.getElementById('read1_questions_c');
+  if (c1) {
+    c1.innerHTML = READ1.questions.map(function(q, qIdx) {
+      var optsHtml = q.o.map(function(opt, oIdx) {
+        return '<div class="opt" id="r1_' + qIdx + '_' + oIdx + '" onclick="chooseR1(' + qIdx + ',' + oIdx + ')">' +
+          String.fromCharCode(65 + oIdx) + '. ' + opt +
+        '</div>';
+      }).join('');
+      return '<div class="qq">' +
+        '<div class="qn">Câu hỏi ' + (qIdx + 1) + '</div>' +
+        '<div class="qt">' + q.q + '</div>' +
+        '<div class="opts">' + optsHtml + '</div>' +
+        '<button class="clue-btn" onclick="toggleClueBox(\'r1_clue_' + qIdx + '\')">💡 Gợi ý đoạn văn</button>' +
+        '<div class="clue-box" id="r1_clue_' + qIdx + '" style="display:none;">' + q.clue + '</div>' +
+        '<div class="fb" id="r1_fb_' + qIdx + '"></div>' +
+      '</div>';
+    }).join('');
+  }
+
+  // Render Schools Comparison
+  var schoolsC = document.getElementById('read2_schools_c');
+  if (schoolsC) {
+    schoolsC.innerHTML = READ2.schools.map(function(s) {
+      return '<div class="card" style="margin-bottom:14px; border-left:4px solid var(--primary);">' +
+        '<h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:6px;">' + s.name + '</h4>' +
+        '<div style="font-size:.88rem; margin-bottom:4px;"><strong>Địa điểm (Location):</strong> ' + s.loc + '</div>' +
+        '<div style="font-size:.88rem; margin-bottom:4px;"><strong>Lịch sử / Thành lập (Founded):</strong> ' + s.founded + '</div>' +
+        '<div style="font-size:.88rem; margin-bottom:4px;"><strong>Học sinh (Students):</strong> ' + s.students + '</div>' +
+        '<div style="font-size:.88rem; color:#065F46;"><strong>Cơ sở vật chất (Facilities):</strong> ' + s.facilities + '</div>' +
+      '</div>';
+    }).join('');
+  }
+}
+
+function chooseR1(qIdx, oIdx) {
+  userR1[qIdx] = oIdx;
+  var parent = document.getElementById('r1_' + qIdx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('r1_' + qIdx + '_' + oIdx).classList.add('sel');
+}
+
+function checkRead1() {
+  var score = 0;
+  READ1.questions.forEach(function(q, qIdx) {
+    var fb = document.getElementById('r1_fb_' + qIdx);
+    var chosen = userR1[qIdx];
+    fb.style.display = 'block';
+    if (chosen === q.a) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Chính xác!';
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án: ' + String.fromCharCode(65 + q.a) + '. ' + q.o[q.a];
+    }
+  });
+  var overall = document.getElementById('read1_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 4 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Kết quả bài đọc: ' + score + '/' + READ1.questions.length + ' câu đúng.';
+}
+
+/* ==============================================================================
+   6. LISTENING PLAYER & ENGINES (OUTDOOR ACTIVITIES)
+============================================================================== */
+var lisIsPlaying = false;
+var lisCurrentTime = 0;
+var lisDuration = 42;
+var lisTimer = null;
+var lisRate = 1.0;
+var rates = [1.0, 1.25, 0.8];
+var rateIdx = 0;
+
+function initListening() {
+  document.getElementById('listen_tapescript_box').innerHTML = LISTEN.tapescript.replace(/\\n/g, '<br>');
+
+  // Render Filter Items
+  var filterC = document.getElementById('listen_filter_c');
+  if (filterC) {
+    filterC.innerHTML = LISTEN.filter_items.map(function(item, idx) {
+      return '<label style="background:#fff; border:1px solid #E2E8F0; border-radius:8px; padding:10px 12px; display:flex; align-items:center; gap:8px; cursor:pointer; font-weight:600; font-size:.88rem;">' +
+        '<input type="checkbox" id="lis_chk_' + idx + '" value="' + item.act + '"> ' +
+        item.act +
+      '</label>';
+    }).join('');
+  }
+
+  // Render True/False
+  var tfC = document.getElementById('listen_tf_c');
+  if (tfC) {
+    tfC.innerHTML = LISTEN.tf_items.map(function(item, idx) {
+      return '<div class="qq" style="padding-bottom:12px; margin-bottom:12px;">' +
+        '<div style="font-weight:600; font-size:.92rem; margin-bottom:8px;">' + (idx + 1) + '. ' + item.statement + '</div>' +
+        '<div style="display:flex; gap:16px;">' +
+          '<label style="cursor:pointer; display:flex; align-items:center; gap:4px; font-weight:700; font-size:.88rem; color:#065F46;"><input type="radio" name="lis_tf_' + idx + '" value="T"> True</label>' +
+          '<label style="cursor:pointer; display:flex; align-items:center; gap:4px; font-weight:700; font-size:.88rem; color:#991B1B;"><input type="radio" name="lis_tf_' + idx + '" value="F"> False</label>' +
+        '</div>' +
+        '<button class="clue-btn" onclick="toggleClueBox(\'lis_clue_' + idx + '\')">💡 Gợi ý lời thoại</button>' +
+        '<div class="clue-box" id="lis_clue_' + idx + '" style="display:none;">' + item.clue + '</div>' +
+        '<div class="fb" id="lis_tf_fb_' + idx + '"></div>' +
+      '</div>';
+    }).join('');
+  }
+
+  // Render Schedule
+  var schedTb = document.getElementById('listen_schedule_tb');
+  if (schedTb) {
+    schedTb.innerHTML = LISTEN.schedule.map(function(row) {
+      return '<tr>' +
+        '<td class="rt">' + row.day + '</td>' +
+        '<td style="font-weight:700; color:var(--primary);">' + row.club + '</td>' +
+        '<td style="font-weight:600; color:var(--secondary);">' + row.place + '</td>' +
+        '<td style="text-align:left; font-size:.85rem;">' + row.task + '</td>' +
+      '</tr>';
+    }).join('');
+  }
+}
+
+function togglePlayListening() {
+  var btn = document.getElementById('lis_play_btn');
+  if (lisIsPlaying) {
+    lisIsPlaying = false;
+    btn.textContent = '▶';
+    if (lisTimer) clearInterval(lisTimer);
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  } else {
+    lisIsPlaying = true;
+    btn.textContent = '⏸';
+    playListeningTTS();
+    if (lisTimer) clearInterval(lisTimer);
+    lisTimer = setInterval(function() {
+      if (lisCurrentTime < lisDuration) {
+        lisCurrentTime += 0.5 * lisRate;
+        updateListeningUI();
+      } else {
+        lisCurrentTime = 0;
+        lisIsPlaying = false;
+        btn.textContent = '▶';
+        clearInterval(lisTimer);
+        updateListeningUI();
+      }
+    }, 500);
+  }
+}
+
+function playListeningTTS() {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+    var cleanText = LISTEN.tapescript.replace(/\\n/g, ' ');
+    var u = new SpeechSynthesisUtterance(cleanText);
+    u.lang = 'en-US';
+    u.rate = 0.9 * lisRate;
+    u.onend = function() {
+      lisIsPlaying = false;
+      document.getElementById('lis_play_btn').textContent = '▶';
+      lisCurrentTime = 0;
+      updateListeningUI();
+    };
+    window.speechSynthesis.speak(u);
+  }
+}
+
+function updateListeningUI() {
+  var seek = document.getElementById('lis_seek');
+  var time = document.getElementById('lis_time');
+  var pct = (lisCurrentTime / lisDuration) * 100;
+  if (seek) seek.value = pct;
+  var curS = Math.floor(lisCurrentTime % 60);
+  var curM = Math.floor(lisCurrentTime / 60);
+  if (time) time.textContent = curM + ':' + (curS < 10 ? '0' : '') + curS + ' / 0:42';
+}
+
+function seekListening(val) {
+  lisCurrentTime = (val / 100) * lisDuration;
+  updateListeningUI();
+}
+
+function cycleSpeedListening() {
+  rateIdx = (rateIdx + 1) % rates.length;
+  lisRate = rates[rateIdx];
+  document.getElementById('lis_speed').textContent = lisRate + 'x';
+  if (lisIsPlaying) {
+    playListeningTTS();
+  }
+}
+
+function checkListenFilter() {
+  var score = 0, total = LISTEN.filter_items.length;
+  LISTEN.filter_items.forEach(function(item, idx) {
+    var chk = document.getElementById('lis_chk_' + idx);
+    var parent = chk.parentElement;
+    parent.style.borderColor = '#E2E8F0';
+    if ((chk.checked && item.heard) || (!chk.checked && !item.heard)) {
+      score++;
+      parent.style.borderColor = 'var(--green)';
+      parent.style.backgroundColor = 'var(--green-l)';
+    } else {
+      parent.style.borderColor = 'var(--red)';
+      parent.style.backgroundColor = 'var(--red-l)';
+    }
+  });
+  var fb = document.getElementById('listen_filter_fb');
+  fb.style.display = 'block';
+  fb.className = score === total ? 'fb ok' : 'fb no';
+  fb.innerHTML = 'Kết quả bộ lọc hoạt động: ' + score + '/' + total + ' chính xác. Các hoạt động được đề cập: dọn dẹp sân trường/đường phố, phân loại rác tái chế, trồng rau, hoa, và đóng góp rau cho nhà ăn.';
+}
+
+function revealListenFilter() {
+  LISTEN.filter_items.forEach(function(item, idx) {
+    var chk = document.getElementById('lis_chk_' + idx);
+    chk.checked = item.heard;
+    var parent = chk.parentElement;
+    parent.style.borderColor = 'var(--green)';
+    parent.style.backgroundColor = 'var(--green-l)';
+  });
+}
+
+function checkListenTF() {
+  var score = 0;
+  LISTEN.tf_items.forEach(function(item, idx) {
+    var sel = document.querySelector('input[name="lis_tf_' + idx + '"]:checked');
+    var fb = document.getElementById('lis_tf_fb_' + idx);
+    fb.style.display = 'block';
+    if (sel && sel.value === item.ans) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Chính xác! (' + item.ans + ')';
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Đáp án đúng: <strong>' + item.ans + '</strong>';
+    }
+  });
+  var overall = document.getElementById('listen_tf_fb');
+  overall.style.display = 'block';
+  overall.className = score >= 4 ? 'fb ok' : 'fb no';
+  overall.innerHTML = 'Tổng kết bài True/False: ' + score + '/' + LISTEN.tf_items.length + ' câu đúng.';
+}
+
+function revealListenTF() {
+  LISTEN.tf_items.forEach(function(item, idx) {
+    var r = document.querySelector('input[name="lis_tf_' + idx + '"][value="' + item.ans + '"]');
+    if (r) r.checked = true;
+  });
+}
+
+/* ==============================================================================
+   7. SPEAKING ENGINES: ASKING DETAILS & TOUR GUIDE
+============================================================================== */
+function initSpeaking() {
+  // Dialogues
+  var diagC = document.getElementById('spe_dialogues_c');
+  if (diagC) {
+    diagC.innerHTML = SPEAK.dialogues.map(function(d) {
+      var linesHtml = d.lines.map(function(line) {
+        return '<div style="margin-bottom:6px; font-size:.9rem;">' +
+          '<strong>' + line.spk + ':</strong> ' + line.text +
+        '</div>';
+      }).join('');
+
+      var readText = d.lines.map(function(l) { return l.spk + ': ' + l.text; }).join(' ');
+
+      return '<div class="card" style="margin-bottom:12px; border-left:4px solid var(--primary);">' +
+        '<div style="font-weight:700; color:var(--primary); font-size:.95rem; margin-bottom:8px;">' + d.title + '</div>' +
+        linesHtml +
+        '<button class="btn btn-o" onclick="playAudioText(\'' + readText.replace(/'/g, "\\'") + '\')" style="font-size:.78rem; padding:3px 8px; margin-top:4px;">🔊 Nghe đối thoại mẫu</button>' +
+      '</div>';
+    }).join('');
+  }
+
+  // Tour Spots
+  var tourC = document.getElementById('tour_spots_c');
+  if (tourC) {
+    tourC.innerHTML = SPEAK.tour_spots.map(function(spot, idx) {
+      return '<div class="tour-card" id="tc_' + spot.id + '" onclick="selectTourSpot(' + idx + ')">' +
+        '<div class="tour-title">' +
+          '<span>' + spot.name + '</span>' +
+          '<span style="font-size:1.1rem;">📍</span>' +
+        '</div>' +
+        '<div class="tour-desc">' + spot.desc + '</div>' +
+        '<span class="tour-hl">⭐ ' + spot.highlight + '</span>' +
+      '</div>';
+    }).join('');
+  }
+
+  // Presentation Cards
+  var presC = document.getElementById('presentation_cards_c');
+  if (presC) {
+    presC.innerHTML = SPEAK.presentation_cards.map(function(card) {
+      return '<div class="card" style="margin-bottom:12px; border-left:4px solid var(--primary);">' +
+        '<h4 style="color:var(--primary); font-size:1rem; margin-bottom:6px;">' + card.school + '</h4>' +
+        '<div style="font-size:.88rem; margin-bottom:4px;"><strong>Địa điểm:</strong> ' + card.loc + '</div>' +
+        '<div style="font-size:.88rem; margin-bottom:4px;"><strong>Điểm nổi bật:</strong> ' + card.highlights + '</div>' +
+        '<div style="font-size:.88rem; color:#065F46;"><strong>Gợi ý thuyết trình:</strong> ' + card.cue + '</div>' +
+      '</div>';
+    }).join('');
+  }
+}
+
+function selectTourSpot(idx) {
+  var spot = SPEAK.tour_spots[idx];
+  document.querySelectorAll('.tour-card').forEach(function(c) { c.classList.remove('active'); });
+  var activeCard = document.getElementById('tc_' + spot.id);
+  if (activeCard) activeCard.classList.add('active');
+
+  document.getElementById('tour_active_title').textContent = "📍 " + spot.name + " (" + spot.highlight + ")";
+  document.getElementById('tour_active_desc').textContent = "Guide: 'Welcome everyone! Right here is our " + spot.name + ". " + spot.desc + " Visitors are always deeply impressed by this modern facility!'";
+  
+  var btn = document.getElementById('tour_active_audio_btn');
+  btn.style.display = 'inline-flex';
+  btn.onclick = function() {
+    playAudioText("Welcome everyone! Right here is our " + spot.name + ". " + spot.desc);
+  };
+}
+
+/* ==============================================================================
+   8. WRITING ENGINES (CUES & PARAGRAPH SCAFFOLD)
+============================================================================== */
+function initWriteCues() {
+  var c = document.getElementById('write_cues_c');
+  if (!c) return;
+  c.innerHTML = WRITE_CUES.map(function(item, idx) {
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (idx + 1) + '</div>' +
+      '<div style="font-size:.88rem; color:var(--gray); margin-bottom:6px;">Gợi ý: <strong>' + item.cues + '</strong></div>' +
+      '<input id="wcue_in_' + idx + '" placeholder="Viết lại câu hoàn chỉnh..." style="width:100%; padding:8px 12px; border-radius:8px; border:1px solid #CBD5E1; font-family:inherit; font-size:.92rem; outline:none; margin-bottom:4px;">' +
+      '<div class="fb" id="wcue_fb_' + idx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function checkWriteCues() {
+  WRITE_CUES.forEach(function(item, idx) {
+    var input = document.getElementById('wcue_in_' + idx);
+    var fb = document.getElementById('wcue_fb_' + idx);
+    fb.style.display = 'block';
+    var userText = input.value.trim().toLowerCase().replace(/\./g, '').replace(/\?/g, '');
+    var sampleText = item.sample.trim().toLowerCase().replace(/\./g, '').replace(/\?/g, '');
+    if (userText === sampleText || userText.length > 20) {
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Câu tốt! Câu mẫu: <em>' + item.sample + '</em>';
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = 'Gợi ý câu mẫu: <em>' + item.sample + '</em><br><small>' + item.hint + '</small>';
+    }
+  });
+  var overall = document.getElementById('write_cues_fb');
+  overall.style.display = 'block';
+  overall.className = 'fb ok';
+  overall.innerHTML = 'Đã hoàn thành kiểm tra các câu viết.';
+}
+
+function revealWriteCues() {
+  WRITE_CUES.forEach(function(item, idx) {
+    var input = document.getElementById('wcue_in_' + idx);
+    input.value = item.sample;
+  });
+}
+
+/* Paragraph 4-Step Scaffold */
+var curParaStep = 1;
+var selectedParaOptions = [null, null, null, null];
+
+function initParaScaffold() {
+  renderParaStepper();
+  renderParaStepContent(1);
+  updateAssembledPara();
+}
+
+function renderParaStepper() {
+  var stepper = document.getElementById('para_stepper');
+  if (!stepper) return;
+  stepper.innerHTML = PARAGRAPH_SCAFFOLD.steps.map(function(s) {
+    var isDone = selectedParaOptions[s.step - 1] !== null;
+    var isActive = curParaStep === s.step;
+    var cls = 'step-item' + (isActive ? ' active' : '') + (isDone ? ' completed' : '');
+    return '<div class="' + cls + '" onclick="curParaStep=' + s.step + '; renderParaStepper(); renderParaStepContent(' + s.step + ');">' +
+      '<span>' + (isDone ? '✓' : s.step) + '</span>' +
+      '<div>' + s.title.split(':')[0] + '</div>' +
+    '</div>';
+  }).join('');
+}
+
+function renderParaStepContent(stepNum) {
+  var container = document.getElementById('para_step_content');
+  if (!container) return;
+  var sData = PARAGRAPH_SCAFFOLD.steps[stepNum - 1];
+
+  var cardsHtml = sData.options.map(function(opt, oIdx) {
+    var isSelected = selectedParaOptions[stepNum - 1] === oIdx;
+    return '<div class="scaffold-card' + (isSelected ? ' selected' : '') + '" onclick="selectParaOption(' + stepNum + ',' + oIdx + ')">' +
+      '<span class="scaffold-tag">' + opt.tag + '</span>' +
+      '<div class="scaffold-en">' + opt.en + '</div>' +
+      '<div class="scaffold-vn">' + opt.vn + '</div>' +
+    '</div>';
+  }).join('');
+
+  container.innerHTML = 
+    '<div style="font-weight:700; color:var(--primary); font-size:1.05rem; margin-bottom:4px;">' + sData.title + '</div>' +
+    '<div style="font-size:.85rem; color:var(--gray); margin-bottom:12px;">' + sData.desc + '</div>' +
+    cardsHtml;
+}
+
+function selectParaOption(stepNum, oIdx) {
+  selectedParaOptions[stepNum - 1] = oIdx;
+  renderParaStepper();
+  renderParaStepContent(stepNum);
+  updateAssembledPara();
+
+  if (stepNum < 4) {
+    setTimeout(function() {
+      curParaStep = stepNum + 1;
+      renderParaStepper();
+      renderParaStepContent(curParaStep);
+    }, 250);
+  }
+}
+
+function updateAssembledPara() {
+  var canvas = document.getElementById('assembled_para_box');
+  if (!canvas) return;
+
+  var sentences = [];
+  var hasAny = false;
+  PARAGRAPH_SCAFFOLD.steps.forEach(function(s, idx) {
+    var selIdx = selectedParaOptions[idx];
+    if (selIdx !== null) {
+      hasAny = true;
+      var text = s.options[selIdx].en;
+      sentences.push('<span class="para-sentence s' + (idx + 1) + '" onclick="curParaStep=' + (idx + 1) + '; renderParaStepper(); renderParaStepContent(' + (idx + 1) + ');" title="Nhấp để đổi ý này">' + text + '</span>');
+    }
+  });
+
+  if (!hasAny) {
+    canvas.innerHTML = '<span style="color:#94A3B8; font-style:italic;">Hãy chọn gợi ý ở các bước trên để đoạn văn của em hiện ra tại đây...</span>';
+    document.getElementById('para_wc_badge').textContent = '0 từ (Mục tiêu: 65 - 80 từ)';
+    return;
+  }
+
+  var fullText = sentences.join(' ');
+  canvas.innerHTML = fullText;
+
+  var plainText = canvas.textContent || '';
+  var words = plainText.trim().split(/\s+/).filter(function(w) { return w.length > 0; });
+  var wc = words.length;
+  var badge = document.getElementById('para_wc_badge');
+  badge.textContent = wc + ' từ (Mục tiêu: 65 - 80 từ)';
+  badge.style.color = (wc >= 60 && wc <= 85) ? '#065F46' : 'var(--primary)';
+  badge.style.backgroundColor = (wc >= 60 && wc <= 85) ? 'var(--green-l)' : '#EFF6FF';
+}
+
+function copyParaText() {
+  var canvas = document.getElementById('assembled_para_box');
+  var txt = canvas.innerText || canvas.textContent;
+  navigator.clipboard.writeText(txt).then(function() {
+    var fb = document.getElementById('para_copy_fb');
+    fb.style.display = 'block';
+    fb.className = 'fb ok';
+    fb.innerHTML = '📋 Đã sao chép đoạn văn vào clipboard!';
+    setTimeout(function() { fb.style.display = 'none'; }, 3000);
+  });
+}
+
+function resetParaScaffold() {
+  selectedParaOptions = [null, null, null, null];
+  curParaStep = 1;
+  renderParaStepper();
+  renderParaStepContent(1);
+  updateAssembledPara();
+}
+
+function readParaAloud() {
+  var canvas = document.getElementById('assembled_para_box');
+  var txt = canvas.innerText || canvas.textContent;
+  playAudioText(txt);
+}
+
+/* ==============================================================================
+   9. MOCK TEST 25 QUESTIONS & 30-MIN TIMER
+============================================================================== */
+var userMT = {};
+var mtSecondsRemaining = 1800; // 30 mins
+var mtTimerInterval = null;
+var mtTimerRunning = false;
+
+function initMockTest() {
+  var c = document.getElementById('mt_c');
+  if (!c) return;
+  c.innerHTML = MT.map(function(q, qIdx) {
+    var optsHtml = q.o.map(function(opt, oIdx) {
+      return '<div class="opt" id="mt_' + qIdx + '_' + oIdx + '" onclick="chooseMT(' + qIdx + ',' + oIdx + ')">' +
+        String.fromCharCode(65 + oIdx) + '. ' + opt +
+      '</div>';
+    }).join('');
+
+    return '<div class="qq">' +
+      '<div class="qn">Câu ' + (qIdx + 1) + '</div>' +
+      '<div class="qt">' + q.q + '</div>' +
+      '<div class="opts">' + optsHtml + '</div>' +
+      '<div class="fb" id="mt_fb_' + qIdx + '"></div>' +
+    '</div>';
+  }).join('');
+}
+
+function chooseMT(qIdx, oIdx) {
+  userMT[qIdx] = oIdx;
+  var parent = document.getElementById('mt_' + qIdx + '_' + oIdx).parentElement;
+  parent.querySelectorAll('.opt').forEach(function(el) { el.classList.remove('sel'); });
+  document.getElementById('mt_' + qIdx + '_' + oIdx).classList.add('sel');
+}
+
+function toggleMTTimer() {
+  var btn = document.getElementById('timer_toggle_btn');
+  if (mtTimerRunning) {
+    clearInterval(mtTimerInterval);
+    mtTimerRunning = false;
+    btn.textContent = 'Tiếp tục tính giờ';
+  } else {
+    mtTimerRunning = true;
+    btn.textContent = 'Tạm dừng';
+    mtTimerInterval = setInterval(function() {
+      if (mtSecondsRemaining > 0) {
+        mtSecondsRemaining--;
+        updateTimerDisplay();
+      } else {
+        clearInterval(mtTimerInterval);
+        mtTimerRunning = false;
+        alert('⏱️ Hết giờ làm bài! Hệ thống sẽ tự động chấm điểm bài thi của em.');
+        submitMT();
+      }
+    }, 1000);
+  }
+}
+
+function resetMTTimer() {
+  if (mtTimerInterval) clearInterval(mtTimerInterval);
+  mtTimerRunning = false;
+  mtSecondsRemaining = 1800;
+  updateTimerDisplay();
+  document.getElementById('timer_toggle_btn').textContent = 'Bắt đầu tính giờ';
+}
+
+function updateTimerDisplay() {
+  var m = Math.floor(mtSecondsRemaining / 60);
+  var s = mtSecondsRemaining % 60;
+  document.getElementById('mt_timer_display').textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+}
+
+function submitMT() {
+  if (mtTimerInterval) clearInterval(mtTimerInterval);
+  mtTimerRunning = false;
+  document.getElementById('timer_toggle_btn').textContent = 'Đã nộp bài';
+
+  var score = 0;
+  MT.forEach(function(q, qIdx) {
+    var fb = document.getElementById('mt_fb_' + qIdx);
+    fb.style.display = 'block';
+    var chosen = userMT[qIdx];
+    if (chosen === q.a) {
+      score++;
+      fb.className = 'fb ok';
+      fb.innerHTML = '✓ Đúng! ' + q.e;
+    } else {
+      fb.className = 'fb no';
+      fb.innerHTML = '✗ Chưa đúng. Đáp án: ' + String.fromCharCode(65 + q.a) + '. ' + q.o[q.a] + '<br>' + q.e;
+    }
+  });
+
+  var scoreBox = document.getElementById('mt_score_box');
+  var mark10 = ((score / MT.length) * 10).toFixed(1);
+  scoreBox.innerHTML = 
+    '<div class="score-badge">' +
+      '🏆 Điểm số của em: ' + score + ' / ' + MT.length + ' (' + mark10 + ' / 10 điểm)' +
+    '</div>';
+  scoreBox.scrollIntoView({ behavior: 'smooth' });
+}
+
+function resetMT() {
+  userMT = {};
+  initMockTest();
+  resetMTTimer();
+  document.getElementById('mt_score_box').innerHTML = '';
+}
+
+/* ==============================================================================
+   SAFE WINDOW ONLOAD INITIALIZATION
+============================================================================== */
+window.addEventListener('DOMContentLoaded', function() {
+  try { initPreVocab(); } catch(e) { console.error("initPreVocab error:", e); }
+  try { initFlashcards(); } catch(e) { console.error("initFlashcards error:", e); }
+  try { initVocCat(); } catch(e) { console.error("initVocCat error:", e); }
+  try { initVocMC(); } catch(e) { console.error("initVocMC error:", e); }
+  try { initVocCCQ(); } catch(e) { console.error("initVocCCQ error:", e); }
+  try { initProSort(); } catch(e) { console.error("initProSort error:", e); }
+  try { initProMC(); } catch(e) { console.error("initProMC error:", e); }
+  try { initGrammarUnscramble(); } catch(e) { console.error("initGrammarUnscramble error:", e); }
+  try { initGBuilder(); } catch(e) { console.error("initGBuilder error:", e); }
+  try { initWFDTable(); } catch(e) { console.error("initWFDTable error:", e); }
+  try { initWFS(); } catch(e) { console.error("initWFS error:", e); }
+  try { initWFG(); } catch(e) { console.error("initWFG error:", e); }
+  try { initReading(); } catch(e) { console.error("initReading error:", e); }
+  try { initListening(); } catch(e) { console.error("initListening error:", e); }
+  try { initSpeaking(); } catch(e) { console.error("initSpeaking error:", e); }
+  try { initWriteCues(); } catch(e) { console.error("initWriteCues error:", e); }
+  try { initParaScaffold(); } catch(e) { console.error("initParaScaffold error:", e); }
+  try { initMockTest(); } catch(e) { console.error("initMockTest error:", e); }
+});
+</script>
+</body>
+</html>
